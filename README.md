@@ -6,6 +6,12 @@ Kişisel, ücretsiz ve reklamsız YDS hazırlık uygulaması.
 - **Test:** YDS formatında A–E şıklı sorular; bölümlere göre filtre (Kelime-Gramer, Cümle, Okuma, Diyalog)
 - **Yanlışlarım** ve **İstatistik** ekranları, kendi kelimeni ekleme
 
+**Uygulama:** https://ataberkcngx-hub.github.io/pratikyds/
+
+Telefona kurmak için adresi açıp ana ekrana ekle (iPhone: Safari → Paylaş → Ana Ekrana Ekle;
+Android: Chrome → ⋮ → Ana ekrana ekle / Uygulamayı yükle). İlk açılıştan sonra internetsiz de çalışır.
+İlerleme her cihazda o cihazın kendisinde saklanır; oturum açma yoktur.
+
 Derleme adımı yok: düz HTML, CSS ve JavaScript modülleri. Herhangi bir statik sunucuyla açılır
 (ör. `python3 -m http.server`, sonra `http://localhost:8000`).
 
