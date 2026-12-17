@@ -25,8 +25,8 @@ try {
   await page.goto(base + '#home');
   assert.equal(await page.title(), 'PratikYDS');
   assert.equal((await page.locator('.brand').textContent()).trim(), 'PratikYDS');
-  await page.locator('.credit').waitFor();
-  assert.match(await page.locator('.credit').textContent(), /Zafer Hoca Dil Akademisi/);
+  await page.locator('.tiles').waitFor();
+  assert.equal(await page.locator('.credit').count(), 0, 'no credit on home');
   await page.getByRole('button', { name: 'Çalışmaya başla' }).click();
   for (let i = 0; i < 3; i++) {
     await page.locator('.copt').first().waitFor();

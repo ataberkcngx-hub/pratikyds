@@ -96,8 +96,7 @@ function viewHome() {
       <a href="#wrong"><b>Yanlışlarım</b><span>${wrongIds(S.answers).filter(id => S.questions.some(q => q.id === id)).length} soru, ${myCards().filter(c => c.lapses > 0).length} kelime</span></a>
       <a href="#stats"><b>İstatistik</b><span>${learned} kelime öğrenildi</span></a>
       <a href="#add"><b>Kelime ekle</b><span>Kendi kelimelerin</span></a>
-    </div>
-    ${CREDIT}`;
+    </div>`;
   document.getElementById('start')?.addEventListener('click', () => startCards(todayQueue()));
   document.getElementById('extra')?.addEventListener('click', () => startCards(todayQueue(10)));
 }
