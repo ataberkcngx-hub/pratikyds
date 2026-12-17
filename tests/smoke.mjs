@@ -26,7 +26,7 @@ try {
   assert.equal(await page.title(), 'PratikYDS');
   assert.equal((await page.locator('.brand').textContent()).trim(), 'PratikYDS');
   await page.locator('.tiles').waitFor();
-  assert.equal(await page.locator('.credit').count(), 0, 'no credit on home');
+  assert.ok(!(await page.locator('body').textContent()).includes('Zafer Hoca'), 'no credit text');
   await page.getByRole('button', { name: 'Çalışmaya başla' }).click();
   for (let i = 0; i < 3; i++) {
     await page.locator('.copt').first().waitFor();

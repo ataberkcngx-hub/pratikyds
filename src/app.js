@@ -20,7 +20,6 @@ const CHIPS = [
   ['diyalog', 'Diyalog', ['diyalog', 'soru-bulma', 'durum']],
 ];
 const NEW_LIMIT = 20;
-const CREDIT = `<p class="credit">Kelime listesi ve deneme soruları: <b>Zafer Hoca Dil Akademisi</b> (zaferhoca.com.tr) ücretsiz kaynaklarından.</p>`;
 
 function safeLs() { try { const ls = window.localStorage; ls.getItem('x'); return ls; } catch { return null; } }
 
@@ -249,8 +248,7 @@ function viewStats() {
       const a = acc[t]; const pct = a ? Math.round((a.right / a.total) * 100) : 0;
       return `<div class="stat"><span>${TYPE_NAMES[t]}</span><div class="bar"><i style="width:${pct}%"></i></div><span>${a ? `%${pct}` : '—'}</span></div>`;
     }).join('')}
-    <p class="meta">Seri: ${S.meta.streak} gün · Toplam ${S.words.length + S.userWords.length} kelime, ${S.questions.length} soru</p>
-    ${CREDIT}`;
+    <p class="meta">Seri: ${S.meta.streak} gün · Toplam ${S.words.length + S.userWords.length} kelime, ${S.questions.length} soru</p>`;
 }
 
 // ---------- Kelime ekle ----------
