@@ -316,6 +316,12 @@ async function boot() {
   render();
   if (st.source === 'memory') note('Bu tarayıcı ilerlemeyi kaydetmiyor');
 }
+// Uygulama kendi adresinde açıldığında (Claude dışında): çevrimdışı çalışma ve kalıcı kayıt.
+if ('serviceWorker' in navigator && window.top === window && !window.claude) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  navigator.storage?.persist?.().catch(() => {});
+}
+
 boot().catch(err => {
   $view.innerHTML = `<p>Uygulama açılamadı. Sayfayı yenilemeyi dene.</p>`;
   console.error(err);

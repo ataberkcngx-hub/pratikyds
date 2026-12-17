@@ -1,0 +1,16 @@
+{
+  "name": "PratikYDS",
+  "short_name": "PratikYDS",
+  "description": "Ücretsiz ve reklamsız YDS hazırlık: kelime kartları ve YDS formatında testler.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13235b",
+  "theme_color": "#13235b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

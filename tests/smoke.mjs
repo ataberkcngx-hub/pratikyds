@@ -89,6 +89,23 @@ try {
   assert.match(await page.locator('main').textContent(), /Bugünlük bitti/);
   await page.getByRole('button', { name: 'Ekstra 10 kelime' }).click();
   assert.match(await page.locator('#progress').textContent(), /0 \/ 10/);
+  // Ana ekrana eklenebilir uygulama: manifest, simgeler ve internetsiz açılış
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 740 } });
+  const pw = await ctx.newPage();
+  pw.on('pageerror', e => errors.push(e.message));
+  await pw.goto(base + '#home');
+  const man = await (await pw.request.get(new URL('manifest.webmanifest', base).href)).json();
+  assert.equal(man.display, 'standalone');
+  for (const ic of man.icons) assert.ok((await pw.request.get(new URL(ic.src, base).href)).ok(), ic.src);
+  await pw.evaluate(() => navigator.serviceWorker.ready);
+  await pw.reload(); await pw.locator('.tiles').waitFor();
+  await ctx.setOffline(true);
+  await pw.reload();
+  await pw.locator('.tiles').waitFor();
+  await pw.goto(base + '#quiz');
+  await pw.locator('.opt').first().waitFor();
+  await ctx.setOffline(false);
+  await ctx.close();
   assert.deepEqual(errors, []);
   console.log('SMOKE OK');
 } finally { await browser.close(); server.close(); }
