@@ -1,0 +1,2116 @@
+[
+{
+"id": "q001",
+"type": "kelime",
+"stem": "The government has introduced new measures to ---- the spread of the virus, including strict travel restrictions.",
+"options": [
+"curb",
+"boost",
+"foster",
+"accelerate",
+"resemble"
+],
+"answer": 0,
+"exp": "\"curb\" (dizginlemek, frenlemek) seyahat kısıtlamalarıyla uyumludur. \"boost\" ve \"accelerate\" yayılmayı artırmak anlamına gelir, cümlenin mantığına ters düşer."
+},
+{
+"id": "q002",
+"type": "kelime",
+"stem": "Although the two theories seem very different at first glance, they actually ---- each other in many important ways.",
+"options": [
+"complement",
+"abolish",
+"deplete",
+"conceal",
+"disperse"
+],
+"answer": 0,
+"exp": "\"complement\" (tamamlamak): ilk bakışta farklı görünseler de birbirlerini tamamlarlar. \"Although\" zıtlık kurar; diğer fiiller anlamsızdır."
+},
+{
+"id": "q003",
+"type": "kelime",
+"stem": "Since the instructions were rather ----, many participants were unsure about what they were expected to do.",
+"options": [
+"ambiguous",
+"explicit",
+"concise",
+"accurate",
+"straightforward"
+],
+"answer": 0,
+"exp": "Katılımcıların ne yapacaklarından emin olamamaları talimatların \"ambiguous\" (belirsiz) olduğunu gösterir. \"explicit\" ve \"straightforward\" tam tersi anlamdadır."
+},
+{
+"id": "q004",
+"type": "kelime",
+"stem": "The drought was so ---- that farmers in the region lost almost all of their crops.",
+"options": [
+"severe",
+"trivial",
+"negligible",
+"moderate",
+"temporary"
+],
+"answer": 0,
+"exp": "Neredeyse tüm ürünlerin kaybedilmesi kuraklığın \"severe\" (şiddetli) olduğunu gösterir. \"trivial\" ve \"negligible\" (önemsiz) anlamı çelişir."
+},
+{
+"id": "q005",
+"type": "kelime",
+"stem": "Researchers had to ---- the experiment after several participants reported serious side effects.",
+"options": [
+"abandon",
+"accomplish",
+"enhance",
+"verify",
+"sustain"
+],
+"answer": 0,
+"exp": "Ciddi yan etkiler bildirilince deneyden \"vazgeçmek\" (abandon) mantıklıdır. \"sustain\" (sürdürmek) ters anlam verir."
+},
+{
+"id": "q006",
+"type": "kelime",
+"stem": "Smoking is known to ---- existing respiratory problems, making it even harder for patients to breathe.",
+"options": [
+"aggravate",
+"alleviate",
+"cure",
+"mitigate",
+"remedy"
+],
+"answer": 0,
+"exp": "\"even harder to breathe\" ifadesi durumun kötüleştiğini gösterir: \"aggravate\" (ağırlaştırmak). \"alleviate\" ve \"mitigate\" hafifletmek demektir."
+},
+{
+"id": "q007",
+"type": "kelime",
+"stem": "Children ---- language remarkably quickly, often without any formal instruction.",
+"options": [
+"acquire",
+"abolish",
+"discard",
+"suppress",
+"withdraw"
+],
+"answer": 0,
+"exp": "Dil \"edinilir\": \"acquire language\". Diğer seçenekler (kaldırmak, atmak, bastırmak, geri çekmek) bağlama uymaz."
+},
+{
+"id": "q008",
+"type": "kelime",
+"stem": "The new hospital is large enough to ---- more than 800 patients at the same time.",
+"options": [
+"accommodate",
+"eliminate",
+"resemble",
+"exaggerate",
+"contaminate"
+],
+"answer": 0,
+"exp": "\"accommodate\" (barındırmak, kapasitesi olmak) kapasite bildiren bağlama uyar."
+},
+{
+"id": "q009",
+"type": "kelime",
+"stem": "There is ---- evidence that regular physical activity reduces the risk of heart disease.",
+"options": [
+"ample",
+"scarce",
+"obscure",
+"dubious",
+"arbitrary"
+],
+"answer": 0,
+"exp": "Bilimsel bir gerçeği destekleyen cümlede \"ample\" (bol) uygundur. \"scarce\" (kıt) ve \"dubious\" (şüpheli) cümlenin olumlu iddiasıyla çelişir."
+},
+{
+"id": "q010",
+"type": "kelime",
+"stem": "The findings of the study are ---- with those of earlier research, which strengthens the original hypothesis.",
+"options": [
+"consistent",
+"incompatible",
+"irrelevant",
+"inconsistent",
+"hostile"
+],
+"answer": 0,
+"exp": "Önceki araştırmayla uyumlu olması hipotezi güçlendirir: \"consistent with\" (tutarlı). \"inconsistent\" ve \"incompatible\" tersidir."
+},
+{
+"id": "q011",
+"type": "kelime",
+"stem": "Many species are unable to ---- to rapid changes in their environment and eventually become extinct.",
+"options": [
+"adapt",
+"migrate",
+"persist",
+"exceed",
+"emerge"
+],
+"answer": 0,
+"exp": "\"adapt to\" (uyum sağlamak) ve sonunda yok olma mantıklı bir sebep-sonuç kurar."
+},
+{
+"id": "q012",
+"type": "kelime",
+"stem": "Rising temperatures are expected to ---- the melting of polar ice, leading to higher sea levels.",
+"options": [
+"accelerate",
+"halt",
+"delay",
+"inhibit",
+"reverse"
+],
+"answer": 0,
+"exp": "Deniz seviyesinin yükselmesine yol açması için erimenin \"hızlanması\" gerekir: accelerate. halt/delay/inhibit/reverse tersi."
+},
+{
+"id": "q013",
+"type": "kelime",
+"stem": "The company refused to ---- how much it had paid the consultants, claiming the information was confidential.",
+"options": [
+"disclose",
+"conceal",
+"disguise",
+"obscure",
+"suppress"
+],
+"answer": 0,
+"exp": "\"confidential\" (gizli) gerekçesiyle \"açıklamayı\" (disclose) reddetti. Diğerleri gizlemek anlamındadır, \"refused to\" ile çelişir."
+},
+{
+"id": "q014",
+"type": "kelime",
+"stem": "Early diagnosis is ---- for the successful treatment of most types of cancer.",
+"options": [
+"crucial",
+"trivial",
+"superficial",
+"obsolete",
+"redundant"
+],
+"answer": 0,
+"exp": "\"crucial\" (hayati önemde). Diğerleri (önemsiz, yüzeysel, eskimiş, gereksiz) anlamı bozar."
+},
+{
+"id": "q015",
+"type": "kelime",
+"stem": "The minister finally ---- that the policy had not produced the results the government had hoped for.",
+"options": [
+"conceded",
+"denied",
+"rejected",
+"concealed",
+"dismissed"
+],
+"answer": 0,
+"exp": "\"finally\" ve başarısızlığın itirafı \"concede\" (istemeyerek kabul etmek) ile uyumludur. \"denied\" tersidir."
+},
+{
+"id": "q016",
+"type": "kelime",
+"stem": "Lack of sleep can seriously ---- a person's ability to concentrate and make decisions.",
+"options": [
+"impair",
+"enhance",
+"boost",
+"foster",
+"enrich"
+],
+"answer": 0,
+"exp": "Uykusuzluğun olumsuz etkisi: \"impair\" (zayıflatmak, bozmak). Diğerleri olumlu anlam taşır."
+},
+{
+"id": "q017",
+"type": "kelime",
+"stem": "Plastic bags take hundreds of years to ----, which is why they pose such a threat to the environment.",
+"options": [
+"degrade",
+"generate",
+"flourish",
+"accumulate",
+"thrive"
+],
+"answer": 0,
+"exp": "Plastiğin \"bozunması\" (degrade) yüzlerce yıl sürer. \"accumulate\" (birikmek) \"take years to\" yapısıyla anlamlı değildir."
+},
+{
+"id": "q018",
+"type": "kelime",
+"stem": "Thousands of families were ---- by the floods and had to live in temporary shelters for months.",
+"options": [
+"displaced",
+"nourished",
+"installed",
+"promoted",
+"assembled"
+],
+"answer": 0,
+"exp": "Geçici barınaklarda yaşamak zorunda kalmaları yerlerinden edildiklerini gösterir: displaced."
+},
+{
+"id": "q019",
+"type": "kelime",
+"stem": "The rescue operation was ---- by strong winds and heavy rain, which made it impossible for helicopters to fly.",
+"options": [
+"hampered",
+"facilitated",
+"accelerated",
+"expedited",
+"stimulated"
+],
+"answer": 0,
+"exp": "Helikopterlerin uçamaması kurtarma çalışmasını \"engelledi\": hampered. Diğerleri kolaylaştırmak/hızlandırmak anlamındadır."
+},
+{
+"id": "q020",
+"type": "kelime",
+"stem": "It is ---- that some form of conflict will arise when two groups compete for the same limited resources.",
+"options": [
+"inevitable",
+"negligible",
+"reluctant",
+"superficial",
+"deliberate"
+],
+"answer": 0,
+"exp": "Sınırlı kaynak için rekabet edildiğinde çatışma \"kaçınılmazdır\": inevitable."
+},
+{
+"id": "q021",
+"type": "kelime",
+"stem": "Many people ---- on public transport to get to work, so the strike caused widespread disruption.",
+"options": [
+"rely",
+"insist",
+"dwell",
+"persist",
+"object"
+],
+"answer": 0,
+"exp": "\"rely on\" (bağımlı olmak, güvenmek) toplu taşımaya bağımlılığı anlatır; grev bu yüzden aksamaya neden oldu."
+},
+{
+"id": "q022",
+"type": "kelime",
+"stem": "The museum's collection ---- more than 10,000 works of art from different periods.",
+"options": [
+"comprises",
+"eliminates",
+"resembles",
+"deprives",
+"deters"
+],
+"answer": 0,
+"exp": "\"comprise\" (oluşmak, kapsamak). Koleksiyon 10.000 eserden oluşur."
+},
+{
+"id": "q023",
+"type": "kelime",
+"stem": "Scientists have made a major ---- in the development of a vaccine against the disease.",
+"options": [
+"breakthrough",
+"setback",
+"obstacle",
+"flaw",
+"deficiency"
+],
+"answer": 0,
+"exp": "\"major breakthrough\" (önemli buluş) aşı geliştirme bağlamında olumlu ilerlemeyi anlatır. \"setback\" (gerileme) olumsuzdur."
+},
+{
+"id": "q024",
+"type": "kelime",
+"stem": "Older people are more ---- to infections because their immune systems are generally weaker.",
+"options": [
+"susceptible",
+"immune",
+"resistant",
+"indifferent",
+"reluctant"
+],
+"answer": 0,
+"exp": "Bağışıklık sistemi zayıf olanlar enfeksiyonlara \"yatkındır\": susceptible to. \"immune\" ve \"resistant\" tersidir."
+},
+{
+"id": "q025",
+"type": "kelime",
+"stem": "The increase in obesity is often ---- to a combination of poor diet and lack of exercise.",
+"options": [
+"attributed",
+"contributed",
+"distributed",
+"compensated",
+"allocated"
+],
+"answer": 0,
+"exp": "\"attribute A to B\" (A'yı B'ye bağlamak). \"contribute to\" (katkıda bulunmak) edilgen yapıyla bu anlamı vermez."
+},
+{
+"id": "q026",
+"type": "kelime",
+"stem": "To ---- the risk of infection, all surgical instruments are sterilized before use.",
+"options": [
+"minimize",
+"maximize",
+"provoke",
+"exaggerate",
+"trigger"
+],
+"answer": 0,
+"exp": "Aletlerin sterilize edilmesi riski \"en aza indirmek\" (minimize) içindir."
+},
+{
+"id": "q027",
+"type": "kelime",
+"stem": "Although the plan sounded good in theory, it was not economically ---- and was eventually abandoned.",
+"options": [
+"viable",
+"affluent",
+"lucrative",
+"efficient",
+"durable"
+],
+"answer": 0,
+"exp": "\"not economically viable\" (ekonomik olarak uygulanabilir değil) sonunda vazgeçilmesini açıklar."
+},
+{
+"id": "q028",
+"type": "kelime",
+"stem": "The witness's statement ---- the version of events given by the suspect, so the police began to doubt his story.",
+"options": [
+"contradicted",
+"confirmed",
+"verified",
+"endorsed",
+"supported"
+],
+"answer": 0,
+"exp": "Polisin şüphelenmesi ifadenin şüphelinin anlatımıyla \"çeliştiğini\" gösterir: contradicted."
+},
+{
+"id": "q029",
+"type": "kelime",
+"stem": "Unemployment has ---- steadily over the past five years, falling from 12 percent to just under 7 percent.",
+"options": [
+"declined",
+"soared",
+"fluctuated",
+"expanded",
+"accumulated"
+],
+"answer": 0,
+"exp": "%12'den %7'ye düşüş \"decline\" (azalmak) ile ifade edilir. \"fluctuate\" (dalgalanmak) \"steadily\" ile çelişir."
+},
+{
+"id": "q030",
+"type": "kelime",
+"stem": "The two words look very similar, but there is a ---- difference in their meanings that learners often miss.",
+"options": [
+"subtle",
+"conspicuous",
+"obvious",
+"massive",
+"drastic"
+],
+"answer": 0,
+"exp": "Öğrencilerin sıklıkla gözden kaçırdığı fark \"ince, belli belirsiz\" (subtle) bir farktır. \"conspicuous\" ve \"obvious\" göze çarpan anlamında olup çelişir."
+},
+{
+"id": "q031",
+"type": "kelime",
+"stem": "The new law ---- the sale of tobacco products to anyone under the age of eighteen.",
+"options": [
+"prohibits",
+"promotes",
+"encourages",
+"fosters",
+"permits"
+],
+"answer": 0,
+"exp": "Yaş sınırı içeren yasak bağlamı: \"prohibit\" (yasaklamak)."
+},
+{
+"id": "q032",
+"type": "kelime",
+"stem": "The author ---- that social media has made people more isolated, although many critics disagree with this view.",
+"options": [
+"asserts",
+"denies",
+"conceals",
+"overlooks",
+"neglects"
+],
+"answer": 0,
+"exp": "\"critics disagree\" yazarın bir iddiada bulunduğunu gösterir: asserts (ileri sürmek)."
+},
+{
+"id": "q033",
+"type": "kelime",
+"stem": "The patient's condition remained ---- throughout the night, so the doctors decided not to operate immediately.",
+"options": [
+"stable",
+"volatile",
+"erratic",
+"critical",
+"fragile"
+],
+"answer": 0,
+"exp": "Doktorların hemen ameliyat etmemesi durumun \"stable\" (istikrarlı) olmasıyla açıklanır."
+},
+{
+"id": "q034",
+"type": "kelime",
+"stem": "Funding for the project was ----, so the researchers had to limit the number of participants.",
+"options": [
+"inadequate",
+"abundant",
+"ample",
+"sufficient",
+"excessive"
+],
+"answer": 0,
+"exp": "Katılımcı sayısını sınırlamak zorunda kalmaları fonun \"yetersiz\" (inadequate) olduğunu gösterir."
+},
+{
+"id": "q035",
+"type": "kelime",
+"stem": "The aim of the campaign is to ---- awareness of the dangers of drinking and driving.",
+"options": [
+"raise",
+"lower",
+"diminish",
+"cease",
+"deny"
+],
+"answer": 0,
+"exp": "\"raise awareness\" (farkındalık yaratmak) kalıplaşmış bir ifadedir."
+},
+{
+"id": "q036",
+"type": "kelime",
+"stem": "Wind and rain gradually ---- the soft rock, creating the unusual shapes we see today.",
+"options": [
+"eroded",
+"restored",
+"reinforced",
+"assembled",
+"nourished"
+],
+"answer": 0,
+"exp": "Rüzgâr ve yağmurun kayayı \"aşındırması\" (erode) şekilleri oluşturur."
+},
+{
+"id": "q037",
+"type": "kelime",
+"stem": "Although the evidence is not conclusive, it is ---- to suggest that the two events are connected.",
+"options": [
+"plausible",
+"absurd",
+"impossible",
+"irrelevant",
+"arbitrary"
+],
+"answer": 0,
+"exp": "\"Although ... not conclusive\" kesin olmasa da makul olduğunu vurgular: plausible (akla yatkın)."
+},
+{
+"id": "q038",
+"type": "kelime",
+"stem": "Smallpox, which killed millions of people over the centuries, was finally ---- in 1980.",
+"options": [
+"eradicated",
+"spread",
+"transmitted",
+"provoked",
+"induced"
+],
+"answer": 0,
+"exp": "Hastalığın 1980'de \"kökünün kazınması\" (eradicate). \"spread\" ve \"transmitted\" yayılma anlamındadır."
+},
+{
+"id": "q039",
+"type": "kelime",
+"stem": "The report provides a ---- overview of the education system, covering everything from primary schools to universities.",
+"options": [
+"comprehensive",
+"superficial",
+"brief",
+"partial",
+"vague"
+],
+"answer": 0,
+"exp": "İlkokuldan üniversiteye her şeyi kapsaması \"kapsamlı\" (comprehensive) olduğunu gösterir."
+},
+{
+"id": "q040",
+"type": "kelime",
+"stem": "Contrary to what many people believe, bats are not blind; in fact, they can ---- light and movement quite well.",
+"options": [
+"detect",
+"conceal",
+"ignore",
+"emit",
+"distort"
+],
+"answer": 0,
+"exp": "Yarasaların kör olmadığı, ışık ve hareketi \"algılayabildikleri\" anlatılıyor: detect."
+},
+{
+"id": "q041",
+"type": "kelime",
+"stem": "High taxes on imported goods may ---- foreign companies from investing in the country.",
+"options": [
+"deter",
+"encourage",
+"attract",
+"enable",
+"stimulate"
+],
+"answer": 0,
+"exp": "Yüksek vergiler yatırımı \"caydırır\": deter from. Diğerleri teşvik etmek anlamındadır."
+},
+{
+"id": "q042",
+"type": "kelime",
+"stem": "The data were ---- from several national surveys conducted between 2010 and 2020.",
+"options": [
+"compiled",
+"discarded",
+"concealed",
+"distorted",
+"dispersed"
+],
+"answer": 0,
+"exp": "Verilerin birkaç anketten \"derlenmesi\": compiled."
+},
+{
+"id": "q043",
+"type": "kelime",
+"stem": "It is ---- to wear a helmet while riding a motorcycle in most countries; those who fail to do so are fined.",
+"options": [
+"obligatory",
+"optional",
+"voluntary",
+"arbitrary",
+"trivial"
+],
+"answer": 0,
+"exp": "Uymayanların cezalandırılması zorunlu olduğunu gösterir: obligatory. \"optional\" ve \"voluntary\" isteğe bağlıdır."
+},
+{
+"id": "q044",
+"type": "kelime",
+"stem": "The new software is not ---- with older operating systems, so many users will need to upgrade their computers.",
+"options": [
+"compatible",
+"consistent",
+"identical",
+"equivalent",
+"parallel"
+],
+"answer": 0,
+"exp": "\"compatible with\" (uyumlu) yazılım bağlamında kullanılan kalıptır."
+},
+{
+"id": "q045",
+"type": "kelime",
+"stem": "Several factors ---- to the economic crisis, including high inflation and political instability.",
+"options": [
+"contributed",
+"attributed",
+"distributed",
+"consented",
+"conformed"
+],
+"answer": 0,
+"exp": "\"contribute to\" (katkıda bulunmak, sebep olmak)."
+},
+{
+"id": "q046",
+"type": "kelime",
+"stem": "Under ---- circumstances, the journey would take about two hours, but heavy snow doubled the time.",
+"options": [
+"normal",
+"rare",
+"severe",
+"harsh",
+"peculiar"
+],
+"answer": 0,
+"exp": "Kar yolculuğu uzattı; \"normal koşullarda\" iki saat sürerdi."
+},
+{
+"id": "q047",
+"type": "kelime",
+"stem": "The scientist was ---- to publish her results until they had been checked by other experts.",
+"options": [
+"reluctant",
+"eager",
+"keen",
+"willing",
+"anxious"
+],
+"answer": 0,
+"exp": "\"until they had been checked\" kontrol edilene kadar yayımlamaya \"isteksiz\" olduğunu gösterir: reluctant."
+},
+{
+"id": "q048",
+"type": "kelime",
+"stem": "The festival ---- with the national holiday, so the city is expected to be extremely crowded.",
+"options": [
+"coincides",
+"conflicts",
+"competes",
+"contends",
+"contrasts"
+],
+"answer": 0,
+"exp": "\"coincide with\" (aynı zamana denk gelmek) kalabalığı açıklar."
+},
+{
+"id": "q049",
+"type": "kelime",
+"stem": "The difference in price between the two models is ----, so you should choose the one you like best.",
+"options": [
+"negligible",
+"enormous",
+"substantial",
+"considerable",
+"significant"
+],
+"answer": 0,
+"exp": "Beğendiğini seçmeni önermesi fiyat farkının \"önemsiz\" (negligible) olduğunu gösterir."
+},
+{
+"id": "q050",
+"type": "kelime",
+"stem": "In order to ---- the loss of income, the family rented out two rooms in their house.",
+"options": [
+"offset",
+"exceed",
+"exaggerate",
+"provoke",
+"deplete"
+],
+"answer": 0,
+"exp": "Gelir kaybını \"telafi etmek/dengelemek\" (offset) için oda kiraladılar."
+},
+{
+"id": "q051",
+"type": "kelime",
+"stem": "The government ---- a tax on sugary drinks in an attempt to reduce obesity among children.",
+"options": [
+"imposed",
+"exempted",
+"abolished",
+"removed",
+"waived"
+],
+"answer": 0,
+"exp": "Obeziteyi azaltmak için vergi \"koymak\": impose a tax."
+},
+{
+"id": "q052",
+"type": "kelime",
+"stem": "Her performance in the final exam was ----, earning her the highest score in the history of the school.",
+"options": [
+"outstanding",
+"mediocre",
+"inadequate",
+"poor",
+"average"
+],
+"answer": 0,
+"exp": "Okul tarihinin en yüksek puanı \"olağanüstü\" (outstanding) bir performansı gösterir."
+},
+{
+"id": "q053",
+"type": "kelime",
+"stem": "The two countries have agreed to cooperate on the basis of ---- respect and shared interests.",
+"options": [
+"mutual",
+"hostile",
+"dubious",
+"superficial",
+"partial"
+],
+"answer": 0,
+"exp": "\"mutual respect\" (karşılıklı saygı) kalıplaşmış ifadedir."
+},
+{
+"id": "q054",
+"type": "kelime",
+"stem": "Many traditional crafts have become ---- as machines have taken over their functions.",
+"options": [
+"obsolete",
+"prevalent",
+"indispensable",
+"contemporary",
+"innovative"
+],
+"answer": 0,
+"exp": "Makinelerin işlevlerini üstlenmesi geleneksel zanaatların \"modası geçmiş\" (obsolete) olmasına yol açtı."
+},
+{
+"id": "q055",
+"type": "kelime",
+"stem": "The police are still ---- the cause of the fire, which destroyed three buildings last night.",
+"options": [
+"investigating",
+"igniting",
+"neglecting",
+"abandoning",
+"provoking"
+],
+"answer": 0,
+"exp": "\"still investigating the cause\" (hâlâ nedenini araştırıyor)."
+},
+{
+"id": "q056",
+"type": "kelime",
+"stem": "Despite numerous attempts, the scientists could not ---- the results of the original experiment.",
+"options": [
+"reproduce",
+"reject",
+"refute",
+"reverse",
+"restrict"
+],
+"answer": 0,
+"exp": "Bilimde bir deneyin sonuçlarını \"tekrar elde etmek\": reproduce (replicate)."
+},
+{
+"id": "q057",
+"type": "kelime",
+"stem": "Some medicines are ---- from plants that have been used in traditional healing for centuries.",
+"options": [
+"derived",
+"deprived",
+"deviated",
+"detected",
+"deterred"
+],
+"answer": 0,
+"exp": "\"be derived from\" (-den elde edilmek, türemek)."
+},
+{
+"id": "q058",
+"type": "kelime",
+"stem": "Corruption is so ---- in the system that it affects almost every level of government.",
+"options": [
+"pervasive",
+"rare",
+"scarce",
+"negligible",
+"isolated"
+],
+"answer": 0,
+"exp": "Hükümetin hemen her kademesini etkilemesi \"her yere yayılmış\" (pervasive) olduğunu gösterir."
+},
+{
+"id": "q059",
+"type": "kelime",
+"stem": "The committee has not reached a decision yet because the discussions are still ----.",
+"options": [
+"ongoing",
+"obsolete",
+"finished",
+"complete",
+"previous"
+],
+"answer": 0,
+"exp": "Karar henüz verilmediğine göre görüşmeler \"sürüyor\": ongoing."
+},
+{
+"id": "q060",
+"type": "kelime",
+"stem": "The building was designed to ---- strong earthquakes, and it suffered only minor damage in last year's disaster.",
+"options": [
+"withstand",
+"collapse",
+"provoke",
+"succumb",
+"trigger"
+],
+"answer": 0,
+"exp": "Küçük hasar görmesi depreme \"dayanacak\" (withstand) şekilde tasarlandığını gösterir."
+},
+{
+"id": "q061",
+"type": "kelime",
+"stem": "The two groups were kept apart so that the researchers could ---- the effects of the new teaching method.",
+"options": [
+"isolate",
+"ignore",
+"integrate",
+"disguise",
+"merge"
+],
+"answer": 0,
+"exp": "Grupların ayrı tutulması yöntemin etkisini \"ayırt edip incelemek\" (isolate) içindir."
+},
+{
+"id": "q062",
+"type": "gramer-zaman",
+"stem": "By the time the ambulance arrived, the injured man ---- a lot of blood.",
+"options": [
+"had lost",
+"has lost",
+"loses",
+"will lose",
+"was losing"
+],
+"answer": 0,
+"exp": "\"By the time + geçmiş zaman\" yapısında ana cümlede daha önce tamamlanmış eylem için Past Perfect (had lost) kullanılır."
+},
+{
+"id": "q063",
+"type": "gramer-zaman",
+"stem": "Scientists ---- the effects of climate change on coral reefs since the early 1990s.",
+"options": [
+"have been studying",
+"studied",
+"are studying",
+"had studied",
+"study"
+],
+"answer": 0,
+"exp": "\"since + geçmişteki bir başlangıç\" ile hâlâ süren eylem: Present Perfect Continuous (have been studying)."
+},
+{
+"id": "q064",
+"type": "gramer-zaman",
+"stem": "If current trends continue, the world's population ---- nearly 10 billion by 2050.",
+"options": [
+"will have reached",
+"has reached",
+"reached",
+"had reached",
+"is reaching"
+],
+"answer": 0,
+"exp": "\"by + gelecekteki bir zaman\" ile o zamana kadar tamamlanmış olacak eylem: Future Perfect (will have reached)."
+},
+{
+"id": "q065",
+"type": "gramer-zaman",
+"stem": "While the researchers ---- the ruins, they discovered a previously unknown tomb.",
+"options": [
+"were excavating",
+"have excavated",
+"excavate",
+"had been excavated",
+"will excavate"
+],
+"answer": 0,
+"exp": "\"While\" ile geçmişte süren eylem (Past Continuous) ve onu kesen kısa eylem (discovered) yapısı."
+},
+{
+"id": "q066",
+"type": "gramer-zaman",
+"stem": "The first successful heart transplant ---- in South Africa in 1967.",
+"options": [
+"was performed",
+"has been performed",
+"is performed",
+"had performed",
+"performed"
+],
+"answer": 0,
+"exp": "Geçmişte belirli bir tarih (1967) ve edilgen anlam: Simple Past Passive (was performed). \"performed\" etken olup nesne yoktur."
+},
+{
+"id": "q067",
+"type": "gramer-zaman",
+"stem": "Ever since the factory opened, the local residents ---- about the noise and pollution.",
+"options": [
+"have complained",
+"complained",
+"complain",
+"had complained",
+"will complain"
+],
+"answer": 0,
+"exp": "\"Ever since + geçmiş\" ana cümlede Present Perfect gerektirir: have complained."
+},
+{
+"id": "q068",
+"type": "gramer-zaman",
+"stem": "Until the invention of the printing press, books ---- by hand, which made them extremely expensive.",
+"options": [
+"had been copied",
+"have been copied",
+"are copied",
+"were copying",
+"will be copied"
+],
+"answer": 0,
+"exp": "\"Until\" ile geçmişteki bir olaydan önceki süreç ve edilgen anlam: Past Perfect Passive (had been copied)."
+},
+{
+"id": "q069",
+"type": "gramer-zaman",
+"stem": "By the end of this year, the company ---- more than one million electric cars.",
+"options": [
+"will have produced",
+"has produced",
+"produced",
+"had produced",
+"produces"
+],
+"answer": 0,
+"exp": "\"By the end of this year\" gelecekte tamamlanmış eylem: Future Perfect (will have produced)."
+},
+{
+"id": "q070",
+"type": "gramer-zaman",
+"stem": "The number of people living in cities ---- dramatically over the last century.",
+"options": [
+"has increased",
+"increases",
+"had increased",
+"will increase",
+"is increasing"
+],
+"answer": 0,
+"exp": "\"over the last century\" geçmişten bugüne süreç: Present Perfect (has increased)."
+},
+{
+"id": "q071",
+"type": "gramer-zaman",
+"stem": "When I ---- to the station, the train had already left.",
+"options": [
+"got",
+"have got",
+"get",
+"had got",
+"was getting"
+],
+"answer": 0,
+"exp": "\"had already left\" Past Perfect, ondan sonraki olay Simple Past: got."
+},
+{
+"id": "q072",
+"type": "gramer-zaman",
+"stem": "Archaeologists believe that the city ---- by a powerful earthquake around 1200 BC.",
+"options": [
+"was destroyed",
+"has been destroyed",
+"is destroyed",
+"destroyed",
+"will be destroyed"
+],
+"answer": 0,
+"exp": "Geçmişte belirli zaman (MÖ 1200) ve edilgen anlam: was destroyed."
+},
+{
+"id": "q073",
+"type": "gramer-zaman",
+"stem": "Researchers ---- a new drug that may help patients with Alzheimer's disease; clinical trials will begin next year.",
+"options": [
+"have developed",
+"had developed",
+"develop",
+"were developing",
+"will have developed"
+],
+"answer": 0,
+"exp": "Sonucu şimdiyi etkileyen yakın geçmiş eylem (deneyler gelecek yıl başlayacak): Present Perfect (have developed)."
+},
+{
+"id": "q074",
+"type": "gramer-zaman",
+"stem": "The bridge ---- at the moment, so traffic is being diverted through the city centre.",
+"options": [
+"is being repaired",
+"has repaired",
+"is repairing",
+"was repaired",
+"repairs"
+],
+"answer": 0,
+"exp": "\"at the moment\" ve edilgen anlam: Present Continuous Passive (is being repaired)."
+},
+{
+"id": "q075",
+"type": "gramer-zaman",
+"stem": "She ---- in the same company for twenty years when she finally decided to start her own business.",
+"options": [
+"had been working",
+"has been working",
+"was working",
+"works",
+"will have worked"
+],
+"answer": 0,
+"exp": "Geçmişteki bir ana (decided) kadar süren eylem: Past Perfect Continuous (had been working)."
+},
+{
+"id": "q076",
+"type": "gramer-zaman",
+"stem": "Water ---- at 100 degrees Celsius at sea level.",
+"options": [
+"boils",
+"is boiling",
+"has boiled",
+"boiled",
+"will have boiled"
+],
+"answer": 0,
+"exp": "Bilimsel genel gerçekler Simple Present ile anlatılır: boils."
+},
+{
+"id": "q077",
+"type": "gramer-zaman",
+"stem": "The conference ---- next Monday, and more than 500 delegates are expected to attend.",
+"options": [
+"starts",
+"started",
+"has started",
+"had started",
+"was starting"
+],
+"answer": 0,
+"exp": "Programlanmış gelecek olaylar (takvim, tarife) için Simple Present kullanılabilir: starts."
+},
+{
+"id": "q078",
+"type": "gramer-zaman",
+"stem": "It is the first time that such a large number of countries ---- an agreement on climate change.",
+"options": [
+"have signed",
+"signed",
+"sign",
+"had signed",
+"will sign"
+],
+"answer": 0,
+"exp": "\"It is the first time that\" yapısından sonra Present Perfect gelir: have signed."
+},
+{
+"id": "q079",
+"type": "gramer-zaman",
+"stem": "Dinosaurs ---- the Earth for more than 160 million years before they became extinct.",
+"options": [
+"had dominated",
+"have dominated",
+"dominate",
+"are dominating",
+"will dominate"
+],
+"answer": 0,
+"exp": "Geçmişteki bir olaydan (became extinct) önceki süreç: Past Perfect (had dominated)."
+},
+{
+"id": "q080",
+"type": "gramer-zaman",
+"stem": "Since the 1950s, the average life expectancy in most countries ---- significantly.",
+"options": [
+"has risen",
+"rose",
+"rises",
+"had risen",
+"was rising"
+],
+"answer": 0,
+"exp": "\"Since the 1950s\" bugüne uzanan süreç: Present Perfect (has risen)."
+},
+{
+"id": "q081",
+"type": "gramer-zaman",
+"stem": "The results of the survey ---- next week, after all the data have been analysed.",
+"options": [
+"will be announced",
+"were announced",
+"have been announced",
+"announce",
+"had been announced"
+],
+"answer": 0,
+"exp": "\"next week\" gelecek, edilgen anlam: will be announced."
+},
+{
+"id": "q082",
+"type": "gramer-zaman",
+"stem": "Hardly had the meeting begun when the fire alarm ----.",
+"options": [
+"went off",
+"has gone off",
+"goes off",
+"had gone off",
+"will go off"
+],
+"answer": 0,
+"exp": "\"Hardly had ... when\" yapısında ikinci kısım Simple Past olur: went off."
+},
+{
+"id": "q083",
+"type": "gramer-zaman",
+"stem": "In 1990, only a small fraction of households ---- access to the internet.",
+"options": [
+"had",
+"have had",
+"have",
+"has",
+"will have"
+],
+"answer": 0,
+"exp": "Geçmişte belirli bir yıl (1990) ve durum: Simple Past (had)."
+},
+{
+"id": "q084",
+"type": "gramer-zaman",
+"stem": "Once the new metro line ----, travel times across the city will be reduced by half.",
+"options": [
+"is completed",
+"will be completed",
+"was completed",
+"completed",
+"had been completed"
+],
+"answer": 0,
+"exp": "Zaman bağlaçlarından (once, when, after) sonra gelecek anlamda Simple Present kullanılır: is completed."
+},
+{
+"id": "q085",
+"type": "gramer-zaman",
+"stem": "The professor ---- the same lecture for years, so she hardly needs to look at her notes.",
+"options": [
+"has been giving",
+"gave",
+"had given",
+"is giving",
+"will give"
+],
+"answer": 0,
+"exp": "Yıllardır süren ve şimdiyi etkileyen eylem: Present Perfect Continuous (has been giving)."
+},
+{
+"id": "q086",
+"type": "gramer-zaman",
+"stem": "Experts predict that by 2040, renewable sources ---- most of the world's electricity.",
+"options": [
+"will be generating",
+"generated",
+"have generated",
+"had generated",
+"generate"
+],
+"answer": 0,
+"exp": "Gelecekte belirli bir zamanda sürüyor olacak eylem: Future Continuous (will be generating)."
+},
+{
+"id": "q087",
+"type": "gramer-baglac",
+"stem": "---- the evidence against him was overwhelming, the jury found him not guilty.",
+"options": [
+"Although",
+"Because",
+"Since",
+"As long as",
+"Unless"
+],
+"answer": 0,
+"exp": "Kanıtlara rağmen suçsuz bulunması zıtlık gösterir: Although. Because/Since sebep bildirir."
+},
+{
+"id": "q088",
+"type": "gramer-baglac",
+"stem": "You will not be allowed to enter the exam hall ---- you show your identity card.",
+"options": [
+"unless",
+"if",
+"as soon as",
+"whereas",
+"because"
+],
+"answer": 0,
+"exp": "\"unless\" = \"if not\": kimliğini göstermezsen giremezsin."
+},
+{
+"id": "q089",
+"type": "gramer-baglac",
+"stem": "The experiment failed, ---- the researchers decided to repeat it with a larger sample.",
+"options": [
+"so",
+"but",
+"although",
+"unless",
+"whereas"
+],
+"answer": 0,
+"exp": "Başarısızlığın sonucu olarak tekrar etmeye karar verdiler: so (sonuç)."
+},
+{
+"id": "q090",
+"type": "gramer-baglac",
+"stem": "Some people prefer to live in the city, ---- others would rather live in the countryside.",
+"options": [
+"whereas",
+"because",
+"so that",
+"unless",
+"as if"
+],
+"answer": 0,
+"exp": "İki grup arasındaki karşıtlık: whereas (oysa, -iken)."
+},
+{
+"id": "q091",
+"type": "gramer-baglac",
+"stem": "The streets were flooded ---- the heavy rain that fell during the night.",
+"options": [
+"because of",
+"although",
+"despite",
+"in case",
+"so that"
+],
+"answer": 0,
+"exp": "İsim öbeğinden (the heavy rain) önce sebep bildiren edat: because of. \"although\" cümle alır; \"despite\" zıtlık bildirir."
+},
+{
+"id": "q092",
+"type": "gramer-baglac",
+"stem": "---- the bad weather, the football match went ahead as planned.",
+"options": [
+"Despite",
+"Although",
+"Because of",
+"Due to",
+"Since"
+],
+"answer": 0,
+"exp": "İsim öbeğinden önce zıtlık: Despite. \"Although\" cümle gerektirir; \"Because of/Due to\" sebep bildirir."
+},
+{
+"id": "q093",
+"type": "gramer-baglac",
+"stem": "Take an umbrella with you ---- it rains later in the day.",
+"options": [
+"in case",
+"unless",
+"so that",
+"whereas",
+"even though"
+],
+"answer": 0,
+"exp": "\"in case\" (-e karşı, ihtimaline karşı): yağmur yağma ihtimaline karşı şemsiye al."
+},
+{
+"id": "q094",
+"type": "gramer-baglac",
+"stem": "The government lowered interest rates ---- encourage people to spend more money.",
+"options": [
+"in order to",
+"so that",
+"because",
+"although",
+"in case"
+],
+"answer": 0,
+"exp": "Fiil yalın hâli (encourage) ile amaç: in order to. \"so that\" özne + fiil gerektirir."
+},
+{
+"id": "q095",
+"type": "gramer-baglac",
+"stem": "The museum installed new lighting ---- visitors could see the paintings more clearly.",
+"options": [
+"so that",
+"in order to",
+"because of",
+"despite",
+"unless"
+],
+"answer": 0,
+"exp": "Özne + fiil (visitors could see) içeren amaç cümlesi: so that."
+},
+{
+"id": "q096",
+"type": "gramer-baglac",
+"stem": "---- had he finished his speech than the audience began to applaud.",
+"options": [
+"No sooner",
+"Hardly",
+"As soon as",
+"Just as",
+"When"
+],
+"answer": 0,
+"exp": "\"No sooner ... than\" kalıbı. \"Hardly\" ile \"when\" kullanılır, \"than\" değil."
+},
+{
+"id": "q097",
+"type": "gramer-baglac",
+"stem": "The drug is not only effective ---- relatively cheap to produce.",
+"options": [
+"but also",
+"and also",
+"as well",
+"either",
+"nor"
+],
+"answer": 0,
+"exp": "\"not only ... but also\" ilişkili bağlaç kalıbı."
+},
+{
+"id": "q098",
+"type": "gramer-baglac",
+"stem": "---- the patient nor his family was informed about the risks of the operation.",
+"options": [
+"Neither",
+"Either",
+"Both",
+"Whether",
+"Not only"
+],
+"answer": 0,
+"exp": "\"Neither ... nor\" kalıbı. \"Either\" ile \"or\" kullanılır."
+},
+{
+"id": "q099",
+"type": "gramer-baglac",
+"stem": "You can pay ---- in cash or by credit card.",
+"options": [
+"either",
+"neither",
+"both",
+"whether",
+"as"
+],
+"answer": 0,
+"exp": "\"either ... or\" (ya ... ya da) kalıbı."
+},
+{
+"id": "q100",
+"type": "gramer-baglac",
+"stem": "It is not yet clear ---- the new policy will be successful or not.",
+"options": [
+"whether",
+"if only",
+"unless",
+"even if",
+"as though"
+],
+"answer": 0,
+"exp": "\"whether ... or not\" (-ip -mediği) kalıbı."
+},
+{
+"id": "q101",
+"type": "gramer-baglac",
+"stem": "The company has grown rapidly; ----, it now faces serious problems with cash flow.",
+"options": [
+"however",
+"therefore",
+"moreover",
+"thus",
+"consequently"
+],
+"answer": 0,
+"exp": "Hızlı büyümeye rağmen sorun yaşaması zıtlık: however. therefore/thus/consequently sonuç bildirir."
+},
+{
+"id": "q102",
+"type": "gramer-baglac",
+"stem": "Regular exercise strengthens the heart; ----, it improves mental health.",
+"options": [
+"moreover",
+"however",
+"nevertheless",
+"otherwise",
+"instead"
+],
+"answer": 0,
+"exp": "Ek bilgi veriliyor: moreover (ayrıca). however/nevertheless zıtlık bildirir."
+},
+{
+"id": "q103",
+"type": "gramer-baglac",
+"stem": "You must complete the form correctly; ----, your application will be rejected.",
+"options": [
+"otherwise",
+"moreover",
+"therefore",
+"likewise",
+"furthermore"
+],
+"answer": 0,
+"exp": "\"otherwise\" (aksi takdirde): formu doğru doldur, yoksa başvurun reddedilir."
+},
+{
+"id": "q104",
+"type": "gramer-baglac",
+"stem": "---- you leave now, you will miss the last bus.",
+"options": [
+"Unless",
+"If",
+"As long as",
+"Provided that",
+"Whereas"
+],
+"answer": 0,
+"exp": "\"Unless you leave now\" = \"If you don't leave now\": şimdi çıkmazsan son otobüsü kaçırırsın."
+},
+{
+"id": "q105",
+"type": "gramer-baglac",
+"stem": "You can borrow my car ---- you promise to drive carefully.",
+"options": [
+"as long as",
+"unless",
+"even though",
+"whereas",
+"so that"
+],
+"answer": 0,
+"exp": "Koşul: dikkatli süreceğine söz verdiğin sürece: as long as (provided that)."
+},
+{
+"id": "q106",
+"type": "gramer-baglac",
+"stem": "---- he is very rich, he lives in a small and simple house.",
+"options": [
+"Even though",
+"Because",
+"As",
+"Since",
+"So that"
+],
+"answer": 0,
+"exp": "Zenginliğe rağmen basit evde yaşaması zıtlıktır: Even though."
+},
+{
+"id": "q107",
+"type": "gramer-baglac",
+"stem": "The population of the town has decreased ---- many young people have moved to big cities.",
+"options": [
+"since",
+"although",
+"unless",
+"whereas",
+"so that"
+],
+"answer": 0,
+"exp": "\"since\" burada \"çünkü\" anlamında sebep bildirir."
+},
+{
+"id": "q108",
+"type": "gramer-baglac",
+"stem": "---- the economy improves, unemployment is likely to remain high.",
+"options": [
+"Until",
+"Because",
+"Although",
+"As if",
+"So that"
+],
+"answer": 0,
+"exp": "\"Until the economy improves\" (ekonomi düzelene kadar) işsizlik yüksek kalacak."
+},
+{
+"id": "q109",
+"type": "gramer-baglac",
+"stem": "The new model is ---- expensive that few people can afford it.",
+"options": [
+"so",
+"such",
+"too",
+"very",
+"enough"
+],
+"answer": 0,
+"exp": "\"so + sıfat + that\" kalıbı. \"such\" isimle kullanılır (such an expensive car)."
+},
+{
+"id": "q110",
+"type": "gramer-baglac",
+"stem": "It was ---- a difficult exam that most students failed.",
+"options": [
+"such",
+"so",
+"too",
+"very",
+"enough"
+],
+"answer": 0,
+"exp": "\"such a/an + sıfat + isim + that\" kalıbı."
+},
+{
+"id": "q111",
+"type": "gramer-baglac",
+"stem": "He speaks ---- he knew everything about the subject, but in fact he knows very little.",
+"options": [
+"as if",
+"so that",
+"in case",
+"unless",
+"whereas"
+],
+"answer": 0,
+"exp": "\"as if\" (-mış gibi): her şeyi biliyormuş gibi konuşuyor."
+},
+{
+"id": "q112",
+"type": "gramer-edat",
+"stem": "The success of the project depends largely ---- the support of local communities.",
+"options": [
+"on",
+"of",
+"at",
+"with",
+"from"
+],
+"answer": 0,
+"exp": "\"depend on\" (-e bağlı olmak) kalıbı."
+},
+{
+"id": "q113",
+"type": "gramer-edat",
+"stem": "Many children in developing countries are deprived ---- basic education.",
+"options": [
+"of",
+"from",
+"with",
+"by",
+"for"
+],
+"answer": 0,
+"exp": "\"be deprived of\" (-den yoksun bırakılmak) kalıbı."
+},
+{
+"id": "q114",
+"type": "gramer-edat",
+"stem": "Smoking is responsible ---- a large number of deaths from lung cancer.",
+"options": [
+"for",
+"of",
+"to",
+"with",
+"on"
+],
+"answer": 0,
+"exp": "\"be responsible for\" (-den sorumlu olmak) kalıbı."
+},
+{
+"id": "q115",
+"type": "gramer-edat",
+"stem": "Older people are more vulnerable ---- extreme heat than younger adults.",
+"options": [
+"to",
+"of",
+"for",
+"with",
+"at"
+],
+"answer": 0,
+"exp": "\"be vulnerable to\" (-e karşı savunmasız) kalıbı."
+},
+{
+"id": "q116",
+"type": "gramer-edat",
+"stem": "The committee consists ---- twelve members from different countries.",
+"options": [
+"of",
+"in",
+"with",
+"from",
+"by"
+],
+"answer": 0,
+"exp": "\"consist of\" (-den oluşmak). \"consist in\" (-e dayanmak) farklı anlamdadır."
+},
+{
+"id": "q117",
+"type": "gramer-edat",
+"stem": "The new treatment has proved effective ---- reducing the symptoms of the disease.",
+"options": [
+"in",
+"at",
+"on",
+"for",
+"with"
+],
+"answer": 0,
+"exp": "\"effective in + V-ing\" (-de etkili) kalıbı."
+},
+{
+"id": "q118",
+"type": "gramer-edat",
+"stem": "Researchers have found a link ---- poor diet and depression.",
+"options": [
+"between",
+"among",
+"with",
+"of",
+"from"
+],
+"answer": 0,
+"exp": "İki şey arasındaki bağlantı: \"a link between A and B\"."
+},
+{
+"id": "q119",
+"type": "gramer-edat",
+"stem": "Women now account ---- nearly half of the workforce in many countries.",
+"options": [
+"for",
+"of",
+"to",
+"with",
+"on"
+],
+"answer": 0,
+"exp": "\"account for\" (oluşturmak, -i teşkil etmek) kalıbı."
+},
+{
+"id": "q120",
+"type": "gramer-edat",
+"stem": "The decline in bee populations may have serious consequences ---- agriculture.",
+"options": [
+"for",
+"to",
+"with",
+"at",
+"by"
+],
+"answer": 0,
+"exp": "\"consequences for\" (-için sonuçlar) kalıbı."
+},
+{
+"id": "q121",
+"type": "gramer-edat",
+"stem": "The museum is closed to the public ---- renovation work.",
+"options": [
+"due to",
+"despite",
+"in spite of",
+"instead of",
+"regardless of"
+],
+"answer": 0,
+"exp": "Sebep bildiren edat: due to (-den dolayı). despite/in spite of zıtlık bildirir."
+},
+{
+"id": "q122",
+"type": "gramer-edat",
+"stem": "---- his lack of experience, he was offered the job because of his enthusiasm.",
+"options": [
+"In spite of",
+"Because of",
+"Due to",
+"Owing to",
+"Thanks to"
+],
+"answer": 0,
+"exp": "Deneyimsizliğine rağmen işe alınması zıtlık: In spite of."
+},
+{
+"id": "q123",
+"type": "gramer-edat",
+"stem": "All employees, ---- their position, must attend the safety training.",
+"options": [
+"regardless of",
+"because of",
+"thanks to",
+"on behalf of",
+"in favour of"
+],
+"answer": 0,
+"exp": "\"regardless of\" (-e bakılmaksızın)."
+},
+{
+"id": "q124",
+"type": "gramer-edat",
+"stem": "---- the use of new technology, farmers have been able to double their production.",
+"options": [
+"Thanks to",
+"In spite of",
+"Despite",
+"Regardless of",
+"Instead of"
+],
+"answer": 0,
+"exp": "Olumlu sonuca yol açan sebep: Thanks to (sayesinde)."
+},
+{
+"id": "q125",
+"type": "gramer-edat",
+"stem": "The manager spoke ---- all the employees at the annual meeting.",
+"options": [
+"on behalf of",
+"in spite of",
+"regardless of",
+"instead of",
+"in addition"
+],
+"answer": 0,
+"exp": "\"on behalf of\" (adına): tüm çalışanlar adına konuştu."
+},
+{
+"id": "q126",
+"type": "gramer-edat",
+"stem": "---- the high cost of living, many young people choose to live with their parents.",
+"options": [
+"Because of",
+"Despite",
+"Although",
+"In spite of",
+"Instead of"
+],
+"answer": 0,
+"exp": "Yüksek yaşam maliyeti ailesiyle yaşamanın sebebidir: Because of."
+},
+{
+"id": "q127",
+"type": "gramer-edat",
+"stem": "The town is famous ---- its beautiful beaches and historic buildings.",
+"options": [
+"for",
+"of",
+"with",
+"by",
+"at"
+],
+"answer": 0,
+"exp": "\"be famous for\" (ile ünlü) kalıbı."
+},
+{
+"id": "q128",
+"type": "gramer-edat",
+"stem": "Many scientists are opposed ---- the use of animals in medical research.",
+"options": [
+"to",
+"against",
+"with",
+"from",
+"for"
+],
+"answer": 0,
+"exp": "\"be opposed to\" (-e karşı olmak) kalıbı."
+},
+{
+"id": "q129",
+"type": "gramer-edat",
+"stem": "The number of tourists visiting the region has increased ---- 30 percent this year.",
+"options": [
+"by",
+"with",
+"at",
+"of",
+"to"
+],
+"answer": 0,
+"exp": "Artış miktarı \"by\" ile verilir: increased by 30 percent. \"to\" ulaşılan değeri gösterir."
+},
+{
+"id": "q130",
+"type": "gramer-edat",
+"stem": "---- addition to its health benefits, cycling is also good for the environment.",
+"options": [
+"In",
+"On",
+"At",
+"By",
+"With"
+],
+"answer": 0,
+"exp": "\"In addition to\" (-e ek olarak) kalıbı."
+},
+{
+"id": "q131",
+"type": "gramer-edat",
+"stem": "The patients were divided ---- two groups for the purposes of the study.",
+"options": [
+"into",
+"in",
+"to",
+"onto",
+"among"
+],
+"answer": 0,
+"exp": "\"divide into\" (-e bölmek) kalıbı."
+},
+{
+"id": "q132",
+"type": "gramer-diger",
+"stem": "The scientist ---- discovery changed our understanding of the universe received the Nobel Prize.",
+"options": [
+"whose",
+"who",
+"which",
+"whom",
+"that"
+],
+"answer": 0,
+"exp": "İyelik bildiren ilgi zamiri: whose (bilim insanının keşfi)."
+},
+{
+"id": "q133",
+"type": "gramer-diger",
+"stem": "The village ---- I was born has changed completely over the last twenty years.",
+"options": [
+"where",
+"which",
+"who",
+"whose",
+"what"
+],
+"answer": 0,
+"exp": "Yer bildiren ilgi zamiri: where (= in which). \"which\" tek başına \"born\" ile edat olmadan kullanılamaz."
+},
+{
+"id": "q134",
+"type": "gramer-diger",
+"stem": "If the government had acted sooner, many lives ----.",
+"options": [
+"could have been saved",
+"could be saved",
+"can be saved",
+"were saved",
+"will be saved"
+],
+"answer": 0,
+"exp": "Üçüncü tip koşul (had acted): ana cümlede could/would have + V3."
+},
+{
+"id": "q135",
+"type": "gramer-diger",
+"stem": "If I ---- more time, I would learn another foreign language.",
+"options": [
+"had",
+"have",
+"will have",
+"had had",
+"would have"
+],
+"answer": 0,
+"exp": "İkinci tip koşul (would learn): if cümlesinde Simple Past (had)."
+},
+{
+"id": "q136",
+"type": "gramer-diger",
+"stem": "If you heat ice, it ----.",
+"options": [
+"melts",
+"melted",
+"would melt",
+"will have melted",
+"had melted"
+],
+"answer": 0,
+"exp": "Sıfır tip koşul (genel gerçek): her iki tarafta Simple Present."
+},
+{
+"id": "q137",
+"type": "gramer-diger",
+"stem": "The new bridge is expected ---- by the end of next year.",
+"options": [
+"to be completed",
+"to complete",
+"completing",
+"being completed",
+"complete"
+],
+"answer": 0,
+"exp": "\"be expected to\" + edilgen yalın hâl: to be completed."
+},
+{
+"id": "q138",
+"type": "gramer-diger",
+"stem": "The researchers avoided ---- any conclusions until all the data had been analysed.",
+"options": [
+"drawing",
+"to draw",
+"draw",
+"drawn",
+"to drawing"
+],
+"answer": 0,
+"exp": "\"avoid\" fiilinden sonra V-ing gelir: avoiding drawing."
+},
+{
+"id": "q139",
+"type": "gramer-diger",
+"stem": "The professor encouraged her students ---- their own research projects.",
+"options": [
+"to develop",
+"developing",
+"develop",
+"developed",
+"to developing"
+],
+"answer": 0,
+"exp": "\"encourage someone to do something\" kalıbı."
+},
+{
+"id": "q140",
+"type": "gramer-diger",
+"stem": "You ---- have told me about the problem earlier; I could have helped you.",
+"options": [
+"should",
+"must",
+"can",
+"will",
+"may"
+],
+"answer": 0,
+"exp": "Geçmişte yapılmamış bir şeyden duyulan pişmanlık/eleştiri: should have + V3."
+},
+{
+"id": "q141",
+"type": "gramer-diger",
+"stem": "The ground is wet; it ---- have rained during the night.",
+"options": [
+"must",
+"should",
+"can't",
+"would",
+"need"
+],
+"answer": 0,
+"exp": "Geçmişe yönelik güçlü çıkarım: must have + V3 (yağmış olmalı)."
+},
+{
+"id": "q142",
+"type": "gramer-diger",
+"stem": "She ---- have seen him yesterday because he was abroad at the time.",
+"options": [
+"can't",
+"must",
+"should",
+"would",
+"ought to"
+],
+"answer": 0,
+"exp": "Geçmişe yönelik imkânsızlık çıkarımı: can't have + V3 (görmüş olamaz)."
+},
+{
+"id": "q143",
+"type": "gramer-diger",
+"stem": "Rarely ---- such a large number of people attend a scientific conference.",
+"options": [
+"do we see",
+"we see",
+"we do see",
+"see we",
+"have see we"
+],
+"answer": 0,
+"exp": "Olumsuz anlamlı zarflar (rarely, seldom, never) cümle başına gelince devrik yapı kullanılır: do we see."
+},
+{
+"id": "q144",
+"type": "gramer-diger",
+"stem": "Not only ---- the exam, but she also got the highest mark in the class.",
+"options": [
+"did she pass",
+"she passed",
+"she did pass",
+"passed she",
+"has passed she"
+],
+"answer": 0,
+"exp": "\"Not only\" cümle başında devrik yapı gerektirir: did she pass."
+},
+{
+"id": "q145",
+"type": "gramer-diger",
+"stem": "It is essential that every patient ---- informed about the risks of the treatment.",
+"options": [
+"be",
+"is",
+"was",
+"will be",
+"has been"
+],
+"answer": 0,
+"exp": "\"It is essential/vital that\" sonrası subjunctive (yalın fiil): be informed."
+},
+{
+"id": "q146",
+"type": "gramer-diger",
+"stem": "The more you practise, ---- you will become.",
+"options": [
+"the more confident",
+"more confident",
+"the most confident",
+"most confident",
+"the confident"
+],
+"answer": 0,
+"exp": "\"The more ..., the more ...\" karşılaştırma kalıbı."
+},
+{
+"id": "q147",
+"type": "gramer-diger",
+"stem": "This is ---- interesting book I have ever read.",
+"options": [
+"the most",
+"more",
+"most",
+"the more",
+"much more"
+],
+"answer": 0,
+"exp": "\"ever\" ile en üstünlük: the most interesting."
+},
+{
+"id": "q148",
+"type": "gramer-diger",
+"stem": "Having ---- the report, the manager called a meeting to discuss the findings.",
+"options": [
+"read",
+"reading",
+"to read",
+"reads",
+"been read"
+],
+"answer": 0,
+"exp": "\"Having + V3\" (Perfect Participle) ilk eylemin önce tamamlandığını gösterir: Having read."
+},
+{
+"id": "q149",
+"type": "gramer-diger",
+"stem": "The students, most of ---- had never been abroad, were excited about the trip.",
+"options": [
+"whom",
+"who",
+"which",
+"whose",
+"them"
+],
+"answer": 0,
+"exp": "Edattan (of) sonra kişiler için ilgi zamiri: whom. \"them\" iki cümleyi bağlayamaz."
+},
+{
+"id": "q150",
+"type": "gramer-diger",
+"stem": "I wish I ---- harder when I was at university.",
+"options": [
+"had studied",
+"studied",
+"have studied",
+"would study",
+"study"
+],
+"answer": 0,
+"exp": "Geçmişe yönelik pişmanlık: wish + Past Perfect (had studied)."
+},
+{
+"id": "q151",
+"type": "gramer-diger",
+"stem": "The data ---- in the study were collected from over 3,000 participants.",
+"options": [
+"used",
+"using",
+"to use",
+"uses",
+"use"
+],
+"answer": 0,
+"exp": "Edilgen anlamlı kısaltılmış ilgi cümlesi: the data (which were) used → used."
+}
+]

@@ -1,0 +1,20 @@
+gramer-edat|The success of the project depends largely ---- the support of local communities.|on;of;at;with;from|A|"depend on" (-e bağlı olmak) kalıbı.
+gramer-edat|Many children in developing countries are deprived ---- basic education.|of;from;with;by;for|A|"be deprived of" (-den yoksun bırakılmak) kalıbı.
+gramer-edat|Smoking is responsible ---- a large number of deaths from lung cancer.|for;of;to;with;on|A|"be responsible for" (-den sorumlu olmak) kalıbı.
+gramer-edat|Older people are more vulnerable ---- extreme heat than younger adults.|to;of;for;with;at|A|"be vulnerable to" (-e karşı savunmasız) kalıbı.
+gramer-edat|The committee consists ---- twelve members from different countries.|of;in;with;from;by|A|"consist of" (-den oluşmak). "consist in" (-e dayanmak) farklı anlamdadır.
+gramer-edat|The new treatment has proved effective ---- reducing the symptoms of the disease.|in;at;on;for;with|A|"effective in + V-ing" (-de etkili) kalıbı.
+gramer-edat|Researchers have found a link ---- poor diet and depression.|between;among;with;of;from|A|İki şey arasındaki bağlantı: "a link between A and B".
+gramer-edat|Women now account ---- nearly half of the workforce in many countries.|for;of;to;with;on|A|"account for" (oluşturmak, -i teşkil etmek) kalıbı.
+gramer-edat|The decline in bee populations may have serious consequences ---- agriculture.|for;to;with;at;by|A|"consequences for" (-için sonuçlar) kalıbı.
+gramer-edat|The museum is closed to the public ---- renovation work.|due to;despite;in spite of;instead of;regardless of|A|Sebep bildiren edat: due to (-den dolayı). despite/in spite of zıtlık bildirir.
+gramer-edat|---- his lack of experience, he was offered the job because of his enthusiasm.|In spite of;Because of;Due to;Owing to;Thanks to|A|Deneyimsizliğine rağmen işe alınması zıtlık: In spite of.
+gramer-edat|All employees, ---- their position, must attend the safety training.|regardless of;because of;thanks to;on behalf of;in favour of|A|"regardless of" (-e bakılmaksızın).
+gramer-edat|---- the use of new technology, farmers have been able to double their production.|Thanks to;In spite of;Despite;Regardless of;Instead of|A|Olumlu sonuca yol açan sebep: Thanks to (sayesinde).
+gramer-edat|The manager spoke ---- all the employees at the annual meeting.|on behalf of;in spite of;regardless of;instead of;in addition|A|"on behalf of" (adına): tüm çalışanlar adına konuştu.
+gramer-edat|---- the high cost of living, many young people choose to live with their parents.|Because of;Despite;Although;In spite of;Instead of|A|Yüksek yaşam maliyeti ailesiyle yaşamanın sebebidir: Because of.
+gramer-edat|The town is famous ---- its beautiful beaches and historic buildings.|for;of;with;by;at|A|"be famous for" (ile ünlü) kalıbı.
+gramer-edat|Many scientists are opposed ---- the use of animals in medical research.|to;against;with;from;for|A|"be opposed to" (-e karşı olmak) kalıbı.
+gramer-edat|The number of tourists visiting the region has increased ---- 30 percent this year.|by;with;at;of;to|A|Artış miktarı "by" ile verilir: increased by 30 percent. "to" ulaşılan değeri gösterir.
+gramer-edat|---- addition to its health benefits, cycling is also good for the environment.|In;On;At;By;With|A|"In addition to" (-e ek olarak) kalıbı.
+gramer-edat|The patients were divided ---- two groups for the purposes of the study.|into;in;to;onto;among|A|"divide into" (-e bölmek) kalıbı.

@@ -9,7 +9,9 @@ function writeLs(ls, key, value) {
   try { ls?.setItem(key, JSON.stringify(value)); } catch { /* depolama dolu ya da kapalı */ }
 }
 function withTimeout(p, ms) {
-  return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]);
+  let timer;
+  const t = new Promise((_, rej) => { timer = setTimeout(() => rej(new Error('timeout')), ms); });
+  return Promise.race([p, t]).finally(() => clearTimeout(timer));
 }
 const answerKey = a => `${a.t}|${a.qid}`;
 

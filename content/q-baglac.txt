@@ -1,0 +1,25 @@
+gramer-baglac|---- the evidence against him was overwhelming, the jury found him not guilty.|Although;Because;Since;As long as;Unless|A|Kanıtlara rağmen suçsuz bulunması zıtlık gösterir: Although. Because/Since sebep bildirir.
+gramer-baglac|You will not be allowed to enter the exam hall ---- you show your identity card.|unless;if;as soon as;whereas;because|A|"unless" = "if not": kimliğini göstermezsen giremezsin.
+gramer-baglac|The experiment failed, ---- the researchers decided to repeat it with a larger sample.|so;but;although;unless;whereas|A|Başarısızlığın sonucu olarak tekrar etmeye karar verdiler: so (sonuç).
+gramer-baglac|Some people prefer to live in the city, ---- others would rather live in the countryside.|whereas;because;so that;unless;as if|A|İki grup arasındaki karşıtlık: whereas (oysa, -iken).
+gramer-baglac|The streets were flooded ---- the heavy rain that fell during the night.|because of;although;despite;in case;so that|A|İsim öbeğinden (the heavy rain) önce sebep bildiren edat: because of. "although" cümle alır; "despite" zıtlık bildirir.
+gramer-baglac|---- the bad weather, the football match went ahead as planned.|Despite;Although;Because of;Due to;Since|A|İsim öbeğinden önce zıtlık: Despite. "Although" cümle gerektirir; "Because of/Due to" sebep bildirir.
+gramer-baglac|Take an umbrella with you ---- it rains later in the day.|in case;unless;so that;whereas;even though|A|"in case" (-e karşı, ihtimaline karşı): yağmur yağma ihtimaline karşı şemsiye al.
+gramer-baglac|The government lowered interest rates ---- encourage people to spend more money.|in order to;so that;because;although;in case|A|Fiil yalın hâli (encourage) ile amaç: in order to. "so that" özne + fiil gerektirir.
+gramer-baglac|The museum installed new lighting ---- visitors could see the paintings more clearly.|so that;in order to;because of;despite;unless|A|Özne + fiil (visitors could see) içeren amaç cümlesi: so that.
+gramer-baglac|---- had he finished his speech than the audience began to applaud.|No sooner;Hardly;As soon as;Just as;When|A|"No sooner ... than" kalıbı. "Hardly" ile "when" kullanılır, "than" değil.
+gramer-baglac|The drug is not only effective ---- relatively cheap to produce.|but also;and also;as well;either;nor|A|"not only ... but also" ilişkili bağlaç kalıbı.
+gramer-baglac|---- the patient nor his family was informed about the risks of the operation.|Neither;Either;Both;Whether;Not only|A|"Neither ... nor" kalıbı. "Either" ile "or" kullanılır.
+gramer-baglac|You can pay ---- in cash or by credit card.|either;neither;both;whether;as|A|"either ... or" (ya ... ya da) kalıbı.
+gramer-baglac|It is not yet clear ---- the new policy will be successful or not.|whether;if only;unless;even if;as though|A|"whether ... or not" (-ip -mediği) kalıbı.
+gramer-baglac|The company has grown rapidly; ----, it now faces serious problems with cash flow.|however;therefore;moreover;thus;consequently|A|Hızlı büyümeye rağmen sorun yaşaması zıtlık: however. therefore/thus/consequently sonuç bildirir.
+gramer-baglac|Regular exercise strengthens the heart; ----, it improves mental health.|moreover;however;nevertheless;otherwise;instead|A|Ek bilgi veriliyor: moreover (ayrıca). however/nevertheless zıtlık bildirir.
+gramer-baglac|You must complete the form correctly; ----, your application will be rejected.|otherwise;moreover;therefore;likewise;furthermore|A|"otherwise" (aksi takdirde): formu doğru doldur, yoksa başvurun reddedilir.
+gramer-baglac|---- you leave now, you will miss the last bus.|Unless;If;As long as;Provided that;Whereas|A|"Unless you leave now" = "If you don't leave now": şimdi çıkmazsan son otobüsü kaçırırsın.
+gramer-baglac|You can borrow my car ---- you promise to drive carefully.|as long as;unless;even though;whereas;so that|A|Koşul: dikkatli süreceğine söz verdiğin sürece: as long as (provided that).
+gramer-baglac|---- he is very rich, he lives in a small and simple house.|Even though;Because;As;Since;So that|A|Zenginliğe rağmen basit evde yaşaması zıtlıktır: Even though.
+gramer-baglac|The population of the town has decreased ---- many young people have moved to big cities.|since;although;unless;whereas;so that|A|"since" burada "çünkü" anlamında sebep bildirir.
+gramer-baglac|---- the economy improves, unemployment is likely to remain high.|Until;Because;Although;As if;So that|A|"Until the economy improves" (ekonomi düzelene kadar) işsizlik yüksek kalacak.
+gramer-baglac|The new model is ---- expensive that few people can afford it.|so;such;too;very;enough|A|"so + sıfat + that" kalıbı. "such" isimle kullanılır (such an expensive car).
+gramer-baglac|It was ---- a difficult exam that most students failed.|such;so;too;very;enough|A|"such a/an + sıfat + isim + that" kalıbı.
+gramer-baglac|He speaks ---- he knew everything about the subject, but in fact he knows very little.|as if;so that;in case;unless;whereas|A|"as if" (-mış gibi): her şeyi biliyormuş gibi konuşuyor.

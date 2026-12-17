@@ -1,0 +1,111 @@
+cope with|başa çıkmak|deal with;handle|Many students find it hard to cope with stress.
+cut down on|azaltmak|reduce;decrease|Doctors advise people to cut down on salt.
+deal with|ele almak, ilgilenmek|handle;tackle|The government must deal with the crisis.
+do away with|ortadan kaldırmak|abolish;eliminate|They want to do away with the old system.
+figure out|anlamak, çözmek|understand;work out|Scientists are trying to figure out how the virus spreads.
+give rise to|yol açmak|cause;lead to|The policy gave rise to protests.
+keep up with|ayak uydurmak|keep pace with;follow|It is difficult to keep up with technological change.
+look into|araştırmak|investigate;examine|The police are looking into the matter.
+make up for|telafi etmek|compensate for;offset|She worked late to make up for lost time.
+phase out|aşamalı olarak kaldırmak|discontinue;eliminate gradually|The country plans to phase out coal power.
+point out|belirtmek|indicate;mention|The author points out that the data are incomplete.
+put off|ertelemek|postpone;delay|The meeting was put off until next week.
+rule out|olasılık dışı bırakmak|exclude;eliminate|Doctors have ruled out cancer.
+set up|kurmak|establish;found|The company was set up in 1995.
+stem from|kaynaklanmak|originate from;arise from|Many problems stem from poverty.
+take over|devralmak|assume control;acquire|A larger firm took over the company.
+turn down|reddetmek|reject;refuse|She turned down the job offer.
+wipe out|yok etmek|destroy;eradicate|The disease wiped out the entire population.
+adverse|olumsuz, ters|negative;harmful|The drug has no adverse effects.
+affluent|varlıklı, zengin|wealthy;prosperous|They live in an affluent neighbourhood.
+agitate|kışkırtmak; çalkalamak|stir up;disturb|Workers agitated for better pay.
+ailment|rahatsızlık, hastalık|illness;disorder|Colds are a common ailment.
+alleged|iddia edilen|supposed;claimed|The alleged thief was arrested.
+amplify|güçlendirmek, yükseltmek|increase;magnify|The microphone amplifies sound.
+apprehend|tutuklamak; kavramak|arrest;comprehend|Police apprehended the suspect.
+arouse|uyandırmak (duygu vb.)|provoke;stir|The case aroused public interest.
+ascertain|kesin olarak öğrenmek|determine;establish|Investigators are trying to ascertain the cause.
+aspire|arzulamak, hedeflemek|aim;desire|She aspires to become a doctor.
+assemble|toplamak; birleştirmek|gather;put together|The workers assemble cars.
+assist|yardım etmek|help;aid|Nurses assist doctors during operations.
+barely|zar zor, ancak|hardly;scarcely|He could barely walk after the accident.
+benevolent|iyiliksever|kind;charitable|A benevolent donor paid for the new hospital.
+breakthrough|çığır açan buluş|discovery;advance|Scientists have made a breakthrough in cancer research.
+cautious|dikkatli, temkinli|careful;wary|Investors are cautious about the market.
+circumstance|durum, koşul|condition;situation|Under no circumstances should you open the door.
+cite|alıntı yapmak, göstermek|quote;mention|The author cites several studies.
+clarify|açıklığa kavuşturmak|explain;make clear|Could you clarify your point?
+cognitive|bilişsel|mental;intellectual|Sleep improves cognitive function.
+commence|başlamak|begin;start|The ceremony will commence at noon.
+commodity|mal, ürün|product;goods|Oil is a valuable commodity.
+compelling|ikna edici, zorlayıcı|convincing;persuasive|There is compelling evidence of climate change.
+complex|karmaşık|complicated;intricate|The brain is an extremely complex organ.
+component|bileşen|part;element|Trust is a key component of any relationship.
+concentrate|yoğunlaşmak|focus;centre|I can't concentrate with all this noise.
+concur|aynı fikirde olmak|agree;coincide|Most experts concur with this view.
+confront|yüzleşmek|face;tackle|We must confront the problem directly.
+conscious|bilinçli, farkında|aware;mindful|She was conscious of the risks.
+conserve|korumak, tasarruf etmek|preserve;save|We should conserve energy.
+considerate|düşünceli|thoughtful;kind|It was considerate of you to call.
+conspicuous|göze çarpan|noticeable;obvious|He felt conspicuous in his bright suit.
+contend|iddia etmek; mücadele etmek|argue;compete|Some scientists contend that the theory is wrong.
+contrary|aksine, zıt|opposite;contradictory|Contrary to popular belief, bats are not blind.
+counterpart|muadil, karşılık|equivalent;peer|The minister met his French counterpart.
+crude|ham, kaba|raw;rough|The price of crude oil has risen.
+decisive|belirleyici, kararlı|conclusive;determined|The battle was a decisive victory.
+deduce|sonuç çıkarmak|infer;conclude|What can we deduce from these results?
+defect|kusur|flaw;fault|The car was recalled because of a defect.
+degrade|bozmak, değerini düşürmek|deteriorate;demean|Plastics degrade very slowly.
+delay|geciktirmek, ertelemek|postpone;hold up|The flight was delayed by fog.
+denote|belirtmek, anlamına gelmek|indicate;signify|The symbol denotes a dangerous substance.
+depict|tasvir etmek|portray;describe|The painting depicts a battle.
+deprive|yoksun bırakmak|deny;strip|Many children are deprived of education.
+designate|belirlemek, atamak|appoint;specify|The area has been designated a national park.
+detect|tespit etmek|discover;notice|The test can detect the disease early.
+deter|caydırmak|discourage;prevent|High taxes deter investment.
+devastating|yıkıcı|destructive;catastrophic|The storm had a devastating effect on the island.
+dilemma|ikilem|predicament;quandary|She faced the dilemma of choosing between career and family.
+dispute|anlaşmazlık; itiraz etmek|disagreement;challenge|The two countries are in a dispute over the border.
+diverge|ayrılmak, farklılaşmak|separate;differ|Their opinions diverged on this issue.
+domestic|yerli, iç; evcil|internal;household|Domestic demand has increased.
+dubious|şüpheli|doubtful;questionable|The claims are dubious.
+efficient|verimli|effective;productive|LED lights are more energy-efficient.
+elevate|yükseltmek|raise;lift|Stress can elevate blood pressure.
+encompass|kapsamak|include;cover|The course encompasses many topics.
+endorse|onaylamak, desteklemek|approve;support|The plan was endorsed by the committee.
+enrich|zenginleştirmek|enhance;improve|Travel enriches the mind.
+erratic|düzensiz|irregular;unpredictable|His behaviour became increasingly erratic.
+evoke|uyandırmak, çağrıştırmak|arouse;elicit|The music evoked memories of childhood.
+exempt|muaf|free;excused|Children are exempt from the fee.
+expedite|hızlandırmak|speed up;accelerate|We will expedite your order.
+exterminate|yok etmek|destroy;eradicate|They hired someone to exterminate the rats.
+fertile|verimli, bereketli|productive;fruitful|The valley has fertile soil.
+forthcoming|yaklaşan; hazır|upcoming;available|The forthcoming elections will be important.
+fragment|parça|piece;part|Fragments of pottery were found at the site.
+frequent|sık|common;regular|Floods are frequent in this area.
+gradual|aşamalı, kademeli|steady;progressive|There has been a gradual improvement.
+halt|durmak, durdurmak|stop;cease|Production was halted for a week.
+harsh|sert, acımasız|severe;cruel|They live in a harsh climate.
+heritage|miras|legacy;tradition|The city is proud of its cultural heritage.
+hostile|düşmanca|unfriendly;aggressive|The local population was hostile to the plan.
+immune|bağışık|resistant;protected|Some people are immune to the disease.
+impartial|tarafsız|neutral;unbiased|A judge must be impartial.
+incessant|aralıksız|constant;continuous|The incessant noise kept me awake.
+inconsistent|tutarsız|contradictory;incompatible|His story was inconsistent with the evidence.
+indigenous|yerli|native;aboriginal|The indigenous people of the region have their own language.
+ingenious|zekice, yaratıcı|clever;inventive|It was an ingenious solution to the problem.
+inhabit|ikamet etmek, yaşamak|live in;occupy|Polar bears inhabit the Arctic.
+intact|bozulmamış, sağlam|undamaged;whole|The vase survived the move intact.
+intricate|karmaşık, girift|complex;complicated|The carpet has an intricate pattern.
+irrelevant|ilgisiz, konu dışı|unrelated;immaterial|His comments were irrelevant to the discussion.
+lucrative|kârlı, kazançlı|profitable;rewarding|Oil is a lucrative business.
+meticulous|titiz|careful;thorough|She keeps meticulous records.
+mitigate|hafifletmek|alleviate;reduce|Trees help mitigate the effects of pollution.
+nourish|beslemek|feed;sustain|Rain nourishes the crops.
+novel|yeni, alışılmamış; roman|new;original|Researchers proposed a novel approach.
+obstruct|engellemek, tıkamak|block;hinder|A fallen tree obstructed the road.
+peculiar|tuhaf; özgü|strange;particular|There was a peculiar smell in the room.
+perpetual|sürekli, ebedi|constant;eternal|They live in perpetual fear.
+precaution|önlem|safeguard;measure|Take precautions against fire.
+predict|tahmin etmek|forecast;foresee|It is impossible to predict the future.
+preserve|korumak|protect;conserve|We must preserve our natural environment.

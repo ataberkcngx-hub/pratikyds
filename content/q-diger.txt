@@ -1,0 +1,20 @@
+gramer-diger|The scientist ---- discovery changed our understanding of the universe received the Nobel Prize.|whose;who;which;whom;that|A|İyelik bildiren ilgi zamiri: whose (bilim insanının keşfi).
+gramer-diger|The village ---- I was born has changed completely over the last twenty years.|where;which;who;whose;what|A|Yer bildiren ilgi zamiri: where (= in which). "which" tek başına "born" ile edat olmadan kullanılamaz.
+gramer-diger|If the government had acted sooner, many lives ----.|could have been saved;could be saved;can be saved;were saved;will be saved|A|Üçüncü tip koşul (had acted): ana cümlede could/would have + V3.
+gramer-diger|If I ---- more time, I would learn another foreign language.|had;have;will have;had had;would have|A|İkinci tip koşul (would learn): if cümlesinde Simple Past (had).
+gramer-diger|If you heat ice, it ----.|melts;melted;would melt;will have melted;had melted|A|Sıfır tip koşul (genel gerçek): her iki tarafta Simple Present.
+gramer-diger|The new bridge is expected ---- by the end of next year.|to be completed;to complete;completing;being completed;complete|A|"be expected to" + edilgen yalın hâl: to be completed.
+gramer-diger|The researchers avoided ---- any conclusions until all the data had been analysed.|drawing;to draw;draw;drawn;to drawing|A|"avoid" fiilinden sonra V-ing gelir: avoiding drawing.
+gramer-diger|The professor encouraged her students ---- their own research projects.|to develop;developing;develop;developed;to developing|A|"encourage someone to do something" kalıbı.
+gramer-diger|You ---- have told me about the problem earlier; I could have helped you.|should;must;can;will;may|A|Geçmişte yapılmamış bir şeyden duyulan pişmanlık/eleştiri: should have + V3.
+gramer-diger|The ground is wet; it ---- have rained during the night.|must;should;can't;would;need|A|Geçmişe yönelik güçlü çıkarım: must have + V3 (yağmış olmalı).
+gramer-diger|She ---- have seen him yesterday because he was abroad at the time.|can't;must;should;would;ought to|A|Geçmişe yönelik imkânsızlık çıkarımı: can't have + V3 (görmüş olamaz).
+gramer-diger|Rarely ---- such a large number of people attend a scientific conference.|do we see;we see;we do see;see we;have see we|A|Olumsuz anlamlı zarflar (rarely, seldom, never) cümle başına gelince devrik yapı kullanılır: do we see.
+gramer-diger|Not only ---- the exam, but she also got the highest mark in the class.|did she pass;she passed;she did pass;passed she;has passed she|A|"Not only" cümle başında devrik yapı gerektirir: did she pass.
+gramer-diger|It is essential that every patient ---- informed about the risks of the treatment.|be;is;was;will be;has been|A|"It is essential/vital that" sonrası subjunctive (yalın fiil): be informed.
+gramer-diger|The more you practise, ---- you will become.|the more confident;more confident;the most confident;most confident;the confident|A|"The more ..., the more ..." karşılaştırma kalıbı.
+gramer-diger|This is ---- interesting book I have ever read.|the most;more;most;the more;much more|A|"ever" ile en üstünlük: the most interesting.
+gramer-diger|Having ---- the report, the manager called a meeting to discuss the findings.|read;reading;to read;reads;been read|A|"Having + V3" (Perfect Participle) ilk eylemin önce tamamlandığını gösterir: Having read.
+gramer-diger|The students, most of ---- had never been abroad, were excited about the trip.|whom;who;which;whose;them|A|Edattan (of) sonra kişiler için ilgi zamiri: whom. "them" iki cümleyi bağlayamaz.
+gramer-diger|I wish I ---- harder when I was at university.|had studied;studied;have studied;would study;study|A|Geçmişe yönelik pişmanlık: wish + Past Perfect (had studied).
+gramer-diger|The data ---- in the study were collected from over 3,000 participants.|used;using;to use;uses;use|A|Edilgen anlamlı kısaltılmış ilgi cümlesi: the data (which were) used → used.

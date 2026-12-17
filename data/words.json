@@ -1,0 +1,5062 @@
+[
+{
+"id": "w001",
+"en": "abandon",
+"tr": "terk etmek, vazgeçmek",
+"syn": [
+"desert",
+"give up"
+],
+"ex": "The researchers had to abandon the project due to a lack of funding."
+},
+{
+"id": "w002",
+"en": "abolish",
+"tr": "kaldırmak, yürürlükten kaldırmak",
+"syn": [
+"eliminate",
+"do away with"
+],
+"ex": "Many countries abolished the death penalty in the twentieth century."
+},
+{
+"id": "w003",
+"en": "abrupt",
+"tr": "ani, beklenmedik",
+"syn": [
+"sudden",
+"unexpected"
+],
+"ex": "The meeting came to an abrupt end when the fire alarm rang."
+},
+{
+"id": "w004",
+"en": "absorb",
+"tr": "emmek, özümsemek",
+"syn": [
+"soak up",
+"take in"
+],
+"ex": "Plants absorb carbon dioxide from the atmosphere."
+},
+{
+"id": "w005",
+"en": "abstract",
+"tr": "soyut",
+"syn": [
+"theoretical",
+"conceptual"
+],
+"ex": "Justice is an abstract concept that is difficult to define."
+},
+{
+"id": "w006",
+"en": "abundant",
+"tr": "bol, bereketli",
+"syn": [
+"plentiful",
+"ample"
+],
+"ex": "The region has abundant natural resources such as oil and gas."
+},
+{
+"id": "w007",
+"en": "accelerate",
+"tr": "hızlandırmak",
+"syn": [
+"speed up",
+"hasten"
+],
+"ex": "Rising temperatures accelerate the melting of glaciers."
+},
+{
+"id": "w008",
+"en": "accommodate",
+"tr": "barındırmak, uyum sağlamak",
+"syn": [
+"house",
+"adapt to"
+],
+"ex": "The new stadium can accommodate up to 50,000 spectators."
+},
+{
+"id": "w009",
+"en": "accompany",
+"tr": "eşlik etmek",
+"syn": [
+"go with",
+"escort"
+],
+"ex": "Children under twelve must be accompanied by an adult."
+},
+{
+"id": "w010",
+"en": "accomplish",
+"tr": "başarmak, gerçekleştirmek",
+"syn": [
+"achieve",
+"fulfil"
+],
+"ex": "The team accomplished its goals ahead of schedule."
+},
+{
+"id": "w011",
+"en": "accumulate",
+"tr": "biriktirmek, birikmek",
+"syn": [
+"gather",
+"amass"
+],
+"ex": "Toxic chemicals can accumulate in the bodies of fish."
+},
+{
+"id": "w012",
+"en": "accurate",
+"tr": "doğru, kesin",
+"syn": [
+"precise",
+"exact"
+],
+"ex": "Accurate measurements are essential in scientific experiments."
+},
+{
+"id": "w013",
+"en": "acknowledge",
+"tr": "kabul etmek, onaylamak",
+"syn": [
+"admit",
+"recognize"
+],
+"ex": "The government acknowledged that mistakes had been made."
+},
+{
+"id": "w014",
+"en": "acquire",
+"tr": "edinmek, kazanmak",
+"syn": [
+"obtain",
+"gain"
+],
+"ex": "Children acquire language skills remarkably quickly."
+},
+{
+"id": "w015",
+"en": "adapt",
+"tr": "uyarlamak, uyum sağlamak",
+"syn": [
+"adjust",
+"modify"
+],
+"ex": "Species that cannot adapt to new conditions may become extinct."
+},
+{
+"id": "w016",
+"en": "adequate",
+"tr": "yeterli",
+"syn": [
+"sufficient",
+"enough"
+],
+"ex": "Many people in the region lack access to adequate health care."
+},
+{
+"id": "w017",
+"en": "adjacent",
+"tr": "bitişik, yakın",
+"syn": [
+"neighbouring",
+"next to"
+],
+"ex": "The hospital is adjacent to the university campus."
+},
+{
+"id": "w018",
+"en": "advocate",
+"tr": "savunmak, desteklemek",
+"syn": [
+"support",
+"champion"
+],
+"ex": "Many doctors advocate a diet rich in vegetables."
+},
+{
+"id": "w019",
+"en": "affect",
+"tr": "etkilemek",
+"syn": [
+"influence",
+"have an impact on"
+],
+"ex": "Lack of sleep can seriously affect concentration."
+},
+{
+"id": "w020",
+"en": "aggravate",
+"tr": "kötüleştirmek, ağırlaştırmak",
+"syn": [
+"worsen",
+"exacerbate"
+],
+"ex": "Smoking can aggravate breathing problems."
+},
+{
+"id": "w021",
+"en": "allocate",
+"tr": "tahsis etmek, ayırmak",
+"syn": [
+"assign",
+"distribute"
+],
+"ex": "The government allocated more funds to education this year."
+},
+{
+"id": "w022",
+"en": "alter",
+"tr": "değiştirmek",
+"syn": [
+"change",
+"modify"
+],
+"ex": "Climate change may alter the migration patterns of birds."
+},
+{
+"id": "w023",
+"en": "alleviate",
+"tr": "hafifletmek, azaltmak",
+"syn": [
+"relieve",
+"ease"
+],
+"ex": "This drug helps to alleviate pain after surgery."
+},
+{
+"id": "w024",
+"en": "ambiguous",
+"tr": "belirsiz, iki anlamlı",
+"syn": [
+"unclear",
+"vague"
+],
+"ex": "The wording of the contract was ambiguous."
+},
+{
+"id": "w025",
+"en": "amend",
+"tr": "değiştirmek, düzeltmek",
+"syn": [
+"revise",
+"modify"
+],
+"ex": "Parliament voted to amend the constitution."
+},
+{
+"id": "w026",
+"en": "ample",
+"tr": "bol, yeterince",
+"syn": [
+"plenty of",
+"abundant"
+],
+"ex": "There is ample evidence that exercise improves mood."
+},
+{
+"id": "w027",
+"en": "analyse",
+"tr": "incelemek, çözümlemek",
+"syn": [
+"examine",
+"study"
+],
+"ex": "Scientists analysed samples of the water."
+},
+{
+"id": "w028",
+"en": "ancient",
+"tr": "antik, eski",
+"syn": [
+"old",
+"archaic"
+],
+"ex": "Ancient civilizations developed complex systems of writing."
+},
+{
+"id": "w029",
+"en": "anticipate",
+"tr": "beklemek, öngörmek",
+"syn": [
+"expect",
+"foresee"
+],
+"ex": "Economists anticipate a slowdown in growth next year."
+},
+{
+"id": "w030",
+"en": "apparent",
+"tr": "açık, belli; görünürdeki",
+"syn": [
+"obvious",
+"evident"
+],
+"ex": "For no apparent reason, the machine stopped working."
+},
+{
+"id": "w031",
+"en": "appropriate",
+"tr": "uygun",
+"syn": [
+"suitable",
+"proper"
+],
+"ex": "Please wear clothing appropriate for the weather."
+},
+{
+"id": "w032",
+"en": "approximately",
+"tr": "yaklaşık olarak",
+"syn": [
+"roughly",
+"about"
+],
+"ex": "The journey takes approximately three hours."
+},
+{
+"id": "w033",
+"en": "arbitrary",
+"tr": "keyfi, gelişigüzel",
+"syn": [
+"random",
+"capricious"
+],
+"ex": "The decision seemed arbitrary and unfair."
+},
+{
+"id": "w034",
+"en": "assert",
+"tr": "ileri sürmek, iddia etmek",
+"syn": [
+"claim",
+"maintain"
+],
+"ex": "The author asserts that technology has made us lonelier."
+},
+{
+"id": "w035",
+"en": "assess",
+"tr": "değerlendirmek",
+"syn": [
+"evaluate",
+"judge"
+],
+"ex": "Teachers assess students' progress regularly."
+},
+{
+"id": "w036",
+"en": "assign",
+"tr": "görevlendirmek, atamak",
+"syn": [
+"allocate",
+"appoint"
+],
+"ex": "Each student was assigned a research topic."
+},
+{
+"id": "w037",
+"en": "assume",
+"tr": "varsaymak; üstlenmek",
+"syn": [
+"suppose",
+"presume"
+],
+"ex": "We cannot assume that the results will be the same everywhere."
+},
+{
+"id": "w038",
+"en": "attain",
+"tr": "ulaşmak, elde etmek",
+"syn": [
+"achieve",
+"reach"
+],
+"ex": "Few athletes attain such a high level of performance."
+},
+{
+"id": "w039",
+"en": "attribute",
+"tr": "atfetmek, -e bağlamak",
+"syn": [
+"ascribe",
+"credit"
+],
+"ex": "The rise in obesity is often attributed to poor diet."
+},
+{
+"id": "w040",
+"en": "augment",
+"tr": "artırmak, çoğaltmak",
+"syn": [
+"increase",
+"enhance"
+],
+"ex": "He took a second job to augment his income."
+},
+{
+"id": "w041",
+"en": "authentic",
+"tr": "gerçek, orijinal",
+"syn": [
+"genuine",
+"real"
+],
+"ex": "Experts confirmed that the painting was authentic."
+},
+{
+"id": "w042",
+"en": "avert",
+"tr": "önlemek, engel olmak",
+"syn": [
+"prevent",
+"avoid"
+],
+"ex": "Quick action averted a major disaster."
+},
+{
+"id": "w043",
+"en": "beneficial",
+"tr": "faydalı",
+"syn": [
+"advantageous",
+"helpful"
+],
+"ex": "Regular exercise is beneficial to health."
+},
+{
+"id": "w044",
+"en": "bias",
+"tr": "önyargı, taraflılık",
+"syn": [
+"prejudice",
+"partiality"
+],
+"ex": "Researchers must avoid bias when collecting data."
+},
+{
+"id": "w045",
+"en": "boost",
+"tr": "artırmak, desteklemek",
+"syn": [
+"increase",
+"enhance"
+],
+"ex": "The new policy is expected to boost tourism."
+},
+{
+"id": "w046",
+"en": "brief",
+"tr": "kısa",
+"syn": [
+"short",
+"concise"
+],
+"ex": "She gave a brief summary of the findings."
+},
+{
+"id": "w047",
+"en": "burden",
+"tr": "yük",
+"syn": [
+"load",
+"weight"
+],
+"ex": "Rising prices place a heavy burden on low-income families."
+},
+{
+"id": "w048",
+"en": "capacity",
+"tr": "kapasite, yetenek",
+"syn": [
+"ability",
+"volume"
+],
+"ex": "The brain has an enormous capacity for learning."
+},
+{
+"id": "w049",
+"en": "cease",
+"tr": "durmak, sona ermek",
+"syn": [
+"stop",
+"end"
+],
+"ex": "The factory ceased production in 2010."
+},
+{
+"id": "w050",
+"en": "challenge",
+"tr": "meydan okumak; zorluk",
+"syn": [
+"question",
+"difficulty"
+],
+"ex": "Climate change is one of the greatest challenges of our time."
+},
+{
+"id": "w051",
+"en": "coherent",
+"tr": "tutarlı, anlaşılır",
+"syn": [
+"consistent",
+"logical"
+],
+"ex": "The essay presents a coherent argument."
+},
+{
+"id": "w052",
+"en": "coincide",
+"tr": "aynı zamana denk gelmek",
+"syn": [
+"occur simultaneously",
+"concur"
+],
+"ex": "The festival coincides with the national holiday."
+},
+{
+"id": "w053",
+"en": "collapse",
+"tr": "çökmek, yıkılmak",
+"syn": [
+"fall down",
+"break down"
+],
+"ex": "The bridge collapsed during the earthquake."
+},
+{
+"id": "w054",
+"en": "compatible",
+"tr": "uyumlu",
+"syn": [
+"consistent",
+"harmonious"
+],
+"ex": "This software is not compatible with older computers."
+},
+{
+"id": "w055",
+"en": "compel",
+"tr": "zorlamak, mecbur etmek",
+"syn": [
+"force",
+"oblige"
+],
+"ex": "Lack of money compelled him to leave school."
+},
+{
+"id": "w056",
+"en": "compensate",
+"tr": "telafi etmek, tazmin etmek",
+"syn": [
+"make up for",
+"offset"
+],
+"ex": "Nothing can compensate for the loss of a loved one."
+},
+{
+"id": "w057",
+"en": "competent",
+"tr": "yetkin, ehil",
+"syn": [
+"capable",
+"skilled"
+],
+"ex": "She is a highly competent engineer."
+},
+{
+"id": "w058",
+"en": "compile",
+"tr": "derlemek",
+"syn": [
+"collect",
+"assemble"
+],
+"ex": "The data were compiled from several surveys."
+},
+{
+"id": "w059",
+"en": "complement",
+"tr": "tamamlamak",
+"syn": [
+"supplement",
+"complete"
+],
+"ex": "The two approaches complement each other well."
+},
+{
+"id": "w060",
+"en": "comply",
+"tr": "uymak",
+"syn": [
+"obey",
+"conform"
+],
+"ex": "All companies must comply with safety regulations."
+},
+{
+"id": "w061",
+"en": "comprehensive",
+"tr": "kapsamlı",
+"syn": [
+"thorough",
+"extensive"
+],
+"ex": "The report provides a comprehensive analysis of the problem."
+},
+{
+"id": "w062",
+"en": "comprise",
+"tr": "oluşmak, kapsamak",
+"syn": [
+"consist of",
+"include"
+],
+"ex": "The committee comprises ten members."
+},
+{
+"id": "w063",
+"en": "conceal",
+"tr": "gizlemek",
+"syn": [
+"hide",
+"cover up"
+],
+"ex": "He tried to conceal his disappointment."
+},
+{
+"id": "w064",
+"en": "concede",
+"tr": "kabul etmek (istemeyerek)",
+"syn": [
+"admit",
+"acknowledge"
+],
+"ex": "The minister conceded that the plan had failed."
+},
+{
+"id": "w065",
+"en": "conceive",
+"tr": "tasarlamak, düşünmek; gebe kalmak",
+"syn": [
+"devise",
+"imagine"
+],
+"ex": "It is hard to conceive of life without electricity."
+},
+{
+"id": "w066",
+"en": "concise",
+"tr": "kısa ve öz",
+"syn": [
+"brief",
+"succinct"
+],
+"ex": "Write a concise summary of no more than 100 words."
+},
+{
+"id": "w067",
+"en": "conclude",
+"tr": "sonuçlandırmak, sonucuna varmak",
+"syn": [
+"deduce",
+"finish"
+],
+"ex": "The study concluded that the drug was safe."
+},
+{
+"id": "w068",
+"en": "conduct",
+"tr": "yürütmek, yapmak",
+"syn": [
+"carry out",
+"perform"
+],
+"ex": "The survey was conducted among 2,000 adults."
+},
+{
+"id": "w069",
+"en": "confine",
+"tr": "sınırlamak, hapsetmek",
+"syn": [
+"restrict",
+"limit"
+],
+"ex": "Please confine your comments to the topic."
+},
+{
+"id": "w070",
+"en": "conform",
+"tr": "uymak, uygun olmak",
+"syn": [
+"comply",
+"follow"
+],
+"ex": "The building does not conform to safety standards."
+},
+{
+"id": "w071",
+"en": "consecutive",
+"tr": "ardışık",
+"syn": [
+"successive",
+"in a row"
+],
+"ex": "It rained for five consecutive days."
+},
+{
+"id": "w072",
+"en": "consent",
+"tr": "onay, izin",
+"syn": [
+"permission",
+"agreement"
+],
+"ex": "Patients must give their consent before treatment."
+},
+{
+"id": "w073",
+"en": "consequently",
+"tr": "sonuç olarak",
+"syn": [
+"therefore",
+"as a result"
+],
+"ex": "He missed the bus and consequently arrived late."
+},
+{
+"id": "w074",
+"en": "considerable",
+"tr": "önemli, hatırı sayılır",
+"syn": [
+"significant",
+"substantial"
+],
+"ex": "The project required a considerable amount of time."
+},
+{
+"id": "w075",
+"en": "consistent",
+"tr": "tutarlı",
+"syn": [
+"coherent",
+"steady"
+],
+"ex": "The results are consistent with earlier studies."
+},
+{
+"id": "w076",
+"en": "constitute",
+"tr": "oluşturmak, teşkil etmek",
+"syn": [
+"form",
+"make up"
+],
+"ex": "Women constitute nearly half of the workforce."
+},
+{
+"id": "w077",
+"en": "constrain",
+"tr": "kısıtlamak",
+"syn": [
+"restrict",
+"limit"
+],
+"ex": "Lack of funding constrained the research."
+},
+{
+"id": "w078",
+"en": "consume",
+"tr": "tüketmek",
+"syn": [
+"use up",
+"eat"
+],
+"ex": "The average household consumes more energy than ever."
+},
+{
+"id": "w079",
+"en": "contaminate",
+"tr": "kirletmek, bulaştırmak",
+"syn": [
+"pollute",
+"infect"
+],
+"ex": "The river was contaminated with industrial waste."
+},
+{
+"id": "w080",
+"en": "contemporary",
+"tr": "çağdaş, günümüze ait",
+"syn": [
+"modern",
+"current"
+],
+"ex": "The museum specializes in contemporary art."
+},
+{
+"id": "w081",
+"en": "contradict",
+"tr": "çelişmek",
+"syn": [
+"oppose",
+"conflict with"
+],
+"ex": "The new evidence contradicts the earlier theory."
+},
+{
+"id": "w082",
+"en": "contribute",
+"tr": "katkıda bulunmak",
+"syn": [
+"add to",
+"play a part in"
+],
+"ex": "Many factors contributed to the crisis."
+},
+{
+"id": "w083",
+"en": "controversial",
+"tr": "tartışmalı",
+"syn": [
+"debatable",
+"disputed"
+],
+"ex": "Genetic engineering remains a controversial issue."
+},
+{
+"id": "w084",
+"en": "convert",
+"tr": "dönüştürmek",
+"syn": [
+"transform",
+"change"
+],
+"ex": "Solar panels convert sunlight into electricity."
+},
+{
+"id": "w085",
+"en": "convey",
+"tr": "iletmek, aktarmak",
+"syn": [
+"communicate",
+"transmit"
+],
+"ex": "Facial expressions convey emotions."
+},
+{
+"id": "w086",
+"en": "convince",
+"tr": "ikna etmek",
+"syn": [
+"persuade",
+"assure"
+],
+"ex": "She convinced the committee to support the project."
+},
+{
+"id": "w087",
+"en": "crucial",
+"tr": "çok önemli, kritik",
+"syn": [
+"vital",
+"essential"
+],
+"ex": "Early diagnosis is crucial for successful treatment."
+},
+{
+"id": "w088",
+"en": "cumulative",
+"tr": "birikimli, toplam",
+"syn": [
+"accumulated",
+"collective"
+],
+"ex": "The cumulative effect of small changes can be enormous."
+},
+{
+"id": "w089",
+"en": "curb",
+"tr": "dizginlemek, frenlemek",
+"syn": [
+"restrain",
+"control"
+],
+"ex": "The government introduced measures to curb inflation."
+},
+{
+"id": "w090",
+"en": "debate",
+"tr": "tartışma, tartışmak",
+"syn": [
+"discussion",
+"argue"
+],
+"ex": "There is a heated debate over the use of nuclear energy."
+},
+{
+"id": "w091",
+"en": "decay",
+"tr": "çürümek, bozulmak",
+"syn": [
+"rot",
+"decompose"
+],
+"ex": "Sugar causes tooth decay."
+},
+{
+"id": "w092",
+"en": "decline",
+"tr": "azalmak; reddetmek",
+"syn": [
+"decrease",
+"refuse"
+],
+"ex": "The birth rate has declined steadily."
+},
+{
+"id": "w093",
+"en": "dedicate",
+"tr": "adamak",
+"syn": [
+"devote",
+"commit"
+],
+"ex": "She dedicated her life to helping the poor."
+},
+{
+"id": "w094",
+"en": "deficiency",
+"tr": "eksiklik, yetersizlik",
+"syn": [
+"shortage",
+"lack"
+],
+"ex": "Vitamin D deficiency is common in northern countries."
+},
+{
+"id": "w095",
+"en": "define",
+"tr": "tanımlamak",
+"syn": [
+"describe",
+"specify"
+],
+"ex": "It is difficult to define intelligence precisely."
+},
+{
+"id": "w096",
+"en": "deliberate",
+"tr": "kasıtlı; dikkatli",
+"syn": [
+"intentional",
+"careful"
+],
+"ex": "The fire was a deliberate act of vandalism."
+},
+{
+"id": "w097",
+"en": "demonstrate",
+"tr": "göstermek, kanıtlamak",
+"syn": [
+"show",
+"prove"
+],
+"ex": "The experiment demonstrated that the theory was correct."
+},
+{
+"id": "w098",
+"en": "deny",
+"tr": "inkâr etmek, reddetmek",
+"syn": [
+"reject",
+"refute"
+],
+"ex": "The company denied all the allegations."
+},
+{
+"id": "w099",
+"en": "deplete",
+"tr": "tüketmek, azaltmak",
+"syn": [
+"exhaust",
+"use up"
+],
+"ex": "Overfishing has depleted fish stocks."
+},
+{
+"id": "w100",
+"en": "derive",
+"tr": "elde etmek, türemek",
+"syn": [
+"obtain",
+"originate"
+],
+"ex": "Many medicines are derived from plants."
+},
+{
+"id": "w101",
+"en": "deteriorate",
+"tr": "kötüleşmek",
+"syn": [
+"worsen",
+"decline"
+],
+"ex": "His health deteriorated rapidly after the accident."
+},
+{
+"id": "w102",
+"en": "determine",
+"tr": "belirlemek, saptamak",
+"syn": [
+"decide",
+"establish"
+],
+"ex": "Genes partly determine a person's height."
+},
+{
+"id": "w103",
+"en": "deviate",
+"tr": "sapmak",
+"syn": [
+"diverge",
+"depart from"
+],
+"ex": "The pilot was forced to deviate from the planned route."
+},
+{
+"id": "w104",
+"en": "devote",
+"tr": "adamak, ayırmak",
+"syn": [
+"dedicate",
+"commit"
+],
+"ex": "He devoted most of his time to research."
+},
+{
+"id": "w105",
+"en": "diminish",
+"tr": "azalmak, azaltmak",
+"syn": [
+"decrease",
+"reduce"
+],
+"ex": "The pain diminished after a few days."
+},
+{
+"id": "w106",
+"en": "discard",
+"tr": "atmak, ıskartaya çıkarmak",
+"syn": [
+"throw away",
+"dispose of"
+],
+"ex": "Old batteries should not be discarded with household waste."
+},
+{
+"id": "w107",
+"en": "discern",
+"tr": "ayırt etmek, fark etmek",
+"syn": [
+"perceive",
+"detect"
+],
+"ex": "It was hard to discern any difference between the two samples."
+},
+{
+"id": "w108",
+"en": "disclose",
+"tr": "açıklamak, ifşa etmek",
+"syn": [
+"reveal",
+"make known"
+],
+"ex": "The company refused to disclose its profits."
+},
+{
+"id": "w109",
+"en": "discrepancy",
+"tr": "tutarsızlık, farklılık",
+"syn": [
+"inconsistency",
+"difference"
+],
+"ex": "There is a discrepancy between the two reports."
+},
+{
+"id": "w110",
+"en": "discrete",
+"tr": "ayrı, farklı",
+"syn": [
+"separate",
+"distinct"
+],
+"ex": "The process can be divided into discrete stages."
+},
+{
+"id": "w111",
+"en": "disguise",
+"tr": "gizlemek, kılık değiştirmek",
+"syn": [
+"conceal",
+"mask"
+],
+"ex": "She could not disguise her anger."
+},
+{
+"id": "w112",
+"en": "dismiss",
+"tr": "reddetmek; işten çıkarmak",
+"syn": [
+"reject",
+"fire"
+],
+"ex": "The judge dismissed the case for lack of evidence."
+},
+{
+"id": "w113",
+"en": "disperse",
+"tr": "dağıtmak, dağılmak",
+"syn": [
+"scatter",
+"spread"
+],
+"ex": "The police dispersed the crowd."
+},
+{
+"id": "w114",
+"en": "displace",
+"tr": "yerinden etmek",
+"syn": [
+"dislodge",
+"uproot"
+],
+"ex": "Thousands of people were displaced by the floods."
+},
+{
+"id": "w115",
+"en": "dispose of",
+"tr": "elden çıkarmak, atmak",
+"syn": [
+"get rid of",
+"discard"
+],
+"ex": "Hazardous waste must be disposed of safely."
+},
+{
+"id": "w116",
+"en": "disrupt",
+"tr": "bozmak, sekteye uğratmak",
+"syn": [
+"interrupt",
+"disturb"
+],
+"ex": "The strike disrupted public transport."
+},
+{
+"id": "w117",
+"en": "distinct",
+"tr": "farklı, belirgin",
+"syn": [
+"different",
+"separate"
+],
+"ex": "There are two distinct types of the disease."
+},
+{
+"id": "w118",
+"en": "distinguish",
+"tr": "ayırt etmek",
+"syn": [
+"differentiate",
+"tell apart"
+],
+"ex": "Some animals cannot distinguish colours."
+},
+{
+"id": "w119",
+"en": "distort",
+"tr": "çarpıtmak",
+"syn": [
+"twist",
+"misrepresent"
+],
+"ex": "The media sometimes distort the facts."
+},
+{
+"id": "w120",
+"en": "distribute",
+"tr": "dağıtmak",
+"syn": [
+"hand out",
+"allocate"
+],
+"ex": "Food was distributed to the refugees."
+},
+{
+"id": "w121",
+"en": "diverse",
+"tr": "çeşitli, farklı",
+"syn": [
+"varied",
+"various"
+],
+"ex": "The city has a diverse population."
+},
+{
+"id": "w122",
+"en": "dominant",
+"tr": "baskın",
+"syn": [
+"leading",
+"prevailing"
+],
+"ex": "English has become the dominant language of science."
+},
+{
+"id": "w123",
+"en": "drastic",
+"tr": "sert, köklü",
+"syn": [
+"extreme",
+"radical"
+],
+"ex": "The government took drastic measures to reduce spending."
+},
+{
+"id": "w124",
+"en": "durable",
+"tr": "dayanıklı",
+"syn": [
+"long-lasting",
+"sturdy"
+],
+"ex": "The bags are made of durable plastic."
+},
+{
+"id": "w125",
+"en": "dwindle",
+"tr": "azalmak, küçülmek",
+"syn": [
+"decrease",
+"shrink"
+],
+"ex": "The population of the village has dwindled."
+},
+{
+"id": "w126",
+"en": "elaborate",
+"tr": "ayrıntılı; ayrıntıya girmek",
+"syn": [
+"detailed",
+"expand on"
+],
+"ex": "Could you elaborate on your proposal?"
+},
+{
+"id": "w127",
+"en": "elicit",
+"tr": "ortaya çıkarmak, almak (tepki vb.)",
+"syn": [
+"evoke",
+"draw out"
+],
+"ex": "The question elicited a strong response."
+},
+{
+"id": "w128",
+"en": "eliminate",
+"tr": "ortadan kaldırmak, elemek",
+"syn": [
+"remove",
+"get rid of"
+],
+"ex": "The aim is to eliminate poverty by 2030."
+},
+{
+"id": "w129",
+"en": "eloquent",
+"tr": "etkili konuşan, belagatli",
+"syn": [
+"articulate",
+"expressive"
+],
+"ex": "She gave an eloquent speech."
+},
+{
+"id": "w130",
+"en": "embrace",
+"tr": "benimsemek; kucaklamak",
+"syn": [
+"adopt",
+"accept"
+],
+"ex": "Many companies have embraced new technology."
+},
+{
+"id": "w131",
+"en": "emerge",
+"tr": "ortaya çıkmak",
+"syn": [
+"appear",
+"arise"
+],
+"ex": "New evidence has emerged about the causes of the disease."
+},
+{
+"id": "w132",
+"en": "emit",
+"tr": "yaymak, salmak",
+"syn": [
+"release",
+"discharge"
+],
+"ex": "Cars emit harmful gases."
+},
+{
+"id": "w133",
+"en": "emphasize",
+"tr": "vurgulamak",
+"syn": [
+"stress",
+"highlight"
+],
+"ex": "The report emphasizes the need for reform."
+},
+{
+"id": "w134",
+"en": "empirical",
+"tr": "deneysel, gözleme dayalı",
+"syn": [
+"experimental",
+"observational"
+],
+"ex": "There is little empirical evidence to support the theory."
+},
+{
+"id": "w135",
+"en": "enable",
+"tr": "olanak sağlamak",
+"syn": [
+"allow",
+"permit"
+],
+"ex": "The internet enables people to work from home."
+},
+{
+"id": "w136",
+"en": "encounter",
+"tr": "karşılaşmak",
+"syn": [
+"come across",
+"meet"
+],
+"ex": "Researchers encountered several problems."
+},
+{
+"id": "w137",
+"en": "endanger",
+"tr": "tehlikeye atmak",
+"syn": [
+"threaten",
+"jeopardize"
+],
+"ex": "Pollution endangers marine life."
+},
+{
+"id": "w138",
+"en": "endeavour",
+"tr": "çaba, girişim",
+"syn": [
+"effort",
+"attempt"
+],
+"ex": "Scientific research is a collective endeavour."
+},
+{
+"id": "w139",
+"en": "endure",
+"tr": "katlanmak, dayanmak",
+"syn": [
+"tolerate",
+"bear"
+],
+"ex": "The prisoners endured terrible conditions."
+},
+{
+"id": "w140",
+"en": "enhance",
+"tr": "geliştirmek, artırmak",
+"syn": [
+"improve",
+"increase"
+],
+"ex": "Music can enhance concentration."
+},
+{
+"id": "w141",
+"en": "enormous",
+"tr": "muazzam, çok büyük",
+"syn": [
+"huge",
+"immense"
+],
+"ex": "The project was an enormous success."
+},
+{
+"id": "w142",
+"en": "ensure",
+"tr": "sağlamak, garanti etmek",
+"syn": [
+"guarantee",
+"make sure"
+],
+"ex": "Please ensure that all doors are locked."
+},
+{
+"id": "w143",
+"en": "entail",
+"tr": "gerektirmek",
+"syn": [
+"involve",
+"require"
+],
+"ex": "The job entails a lot of travelling."
+},
+{
+"id": "w144",
+"en": "enterprise",
+"tr": "girişim, işletme",
+"syn": [
+"venture",
+"business"
+],
+"ex": "Small enterprises create most new jobs."
+},
+{
+"id": "w145",
+"en": "entire",
+"tr": "bütün, tüm",
+"syn": [
+"whole",
+"complete"
+],
+"ex": "The entire village was destroyed."
+},
+{
+"id": "w146",
+"en": "equivalent",
+"tr": "eşdeğer",
+"syn": [
+"equal",
+"comparable"
+],
+"ex": "A kilometre is roughly equivalent to 0.6 miles."
+},
+{
+"id": "w147",
+"en": "eradicate",
+"tr": "kökünü kazımak",
+"syn": [
+"eliminate",
+"wipe out"
+],
+"ex": "Smallpox was eradicated in 1980."
+},
+{
+"id": "w148",
+"en": "erode",
+"tr": "aşınmak, aşındırmak",
+"syn": [
+"wear away",
+"undermine"
+],
+"ex": "Wind and water erode the rocks."
+},
+{
+"id": "w149",
+"en": "essential",
+"tr": "gerekli, temel",
+"syn": [
+"vital",
+"crucial"
+],
+"ex": "Water is essential for life."
+},
+{
+"id": "w150",
+"en": "establish",
+"tr": "kurmak; kanıtlamak",
+"syn": [
+"found",
+"prove"
+],
+"ex": "The university was established in 1850."
+},
+{
+"id": "w151",
+"en": "estimate",
+"tr": "tahmin etmek",
+"syn": [
+"calculate",
+"assess"
+],
+"ex": "It is estimated that 10 million people are affected."
+},
+{
+"id": "w152",
+"en": "evaluate",
+"tr": "değerlendirmek",
+"syn": [
+"assess",
+"appraise"
+],
+"ex": "We need to evaluate the results carefully."
+},
+{
+"id": "w153",
+"en": "eventually",
+"tr": "sonunda",
+"syn": [
+"finally",
+"ultimately"
+],
+"ex": "He eventually agreed to our proposal."
+},
+{
+"id": "w154",
+"en": "evident",
+"tr": "açık, belli",
+"syn": [
+"obvious",
+"clear"
+],
+"ex": "It was evident that she was nervous."
+},
+{
+"id": "w155",
+"en": "evolve",
+"tr": "evrimleşmek, gelişmek",
+"syn": [
+"develop",
+"progress"
+],
+"ex": "Birds evolved from dinosaurs."
+},
+{
+"id": "w156",
+"en": "exaggerate",
+"tr": "abartmak",
+"syn": [
+"overstate",
+"magnify"
+],
+"ex": "The dangers of the drug have been exaggerated."
+},
+{
+"id": "w157",
+"en": "exceed",
+"tr": "aşmak",
+"syn": [
+"surpass",
+"go beyond"
+],
+"ex": "The cost must not exceed 100 dollars."
+},
+{
+"id": "w158",
+"en": "excessive",
+"tr": "aşırı",
+"syn": [
+"extreme",
+"undue"
+],
+"ex": "Excessive drinking damages the liver."
+},
+{
+"id": "w159",
+"en": "exclude",
+"tr": "hariç tutmak, dışlamak",
+"syn": [
+"omit",
+"leave out"
+],
+"ex": "Children were excluded from the study."
+},
+{
+"id": "w160",
+"en": "exhaust",
+"tr": "tüketmek; yormak",
+"syn": [
+"use up",
+"tire"
+],
+"ex": "We have exhausted all the possibilities."
+},
+{
+"id": "w161",
+"en": "exhibit",
+"tr": "sergilemek, göstermek",
+"syn": [
+"display",
+"show"
+],
+"ex": "Patients exhibited symptoms of the disease."
+},
+{
+"id": "w162",
+"en": "expand",
+"tr": "genişlemek, genişletmek",
+"syn": [
+"enlarge",
+"extend"
+],
+"ex": "The company plans to expand into Asia."
+},
+{
+"id": "w163",
+"en": "explicit",
+"tr": "açık, net",
+"syn": [
+"clear",
+"direct"
+],
+"ex": "He gave explicit instructions."
+},
+{
+"id": "w164",
+"en": "exploit",
+"tr": "sömürmek, faydalanmak",
+"syn": [
+"take advantage of",
+"utilize"
+],
+"ex": "Workers were exploited by their employers."
+},
+{
+"id": "w165",
+"en": "expose",
+"tr": "maruz bırakmak; ortaya çıkarmak",
+"syn": [
+"subject",
+"reveal"
+],
+"ex": "Workers were exposed to dangerous chemicals."
+},
+{
+"id": "w166",
+"en": "extinct",
+"tr": "soyu tükenmiş",
+"syn": [
+"vanished",
+"died out"
+],
+"ex": "Dinosaurs became extinct millions of years ago."
+},
+{
+"id": "w167",
+"en": "extract",
+"tr": "çıkarmak, elde etmek",
+"syn": [
+"remove",
+"obtain"
+],
+"ex": "Oil is extracted from the seeds."
+},
+{
+"id": "w168",
+"en": "facilitate",
+"tr": "kolaylaştırmak",
+"syn": [
+"ease",
+"assist"
+],
+"ex": "New technology facilitates communication."
+},
+{
+"id": "w169",
+"en": "feasible",
+"tr": "yapılabilir, uygulanabilir",
+"syn": [
+"possible",
+"viable"
+],
+"ex": "The plan is technically feasible."
+},
+{
+"id": "w170",
+"en": "flaw",
+"tr": "kusur",
+"syn": [
+"defect",
+"fault"
+],
+"ex": "There is a serious flaw in the argument."
+},
+{
+"id": "w171",
+"en": "flourish",
+"tr": "gelişmek, serpilmek",
+"syn": [
+"thrive",
+"prosper"
+],
+"ex": "Trade flourished in the region."
+},
+{
+"id": "w172",
+"en": "fluctuate",
+"tr": "dalgalanmak",
+"syn": [
+"vary",
+"change"
+],
+"ex": "Prices fluctuate according to demand."
+},
+{
+"id": "w173",
+"en": "foster",
+"tr": "beslemek, teşvik etmek",
+"syn": [
+"encourage",
+"promote"
+],
+"ex": "The programme aims to foster creativity."
+},
+{
+"id": "w174",
+"en": "fragile",
+"tr": "kırılgan",
+"syn": [
+"delicate",
+"frail"
+],
+"ex": "The economy is still fragile."
+},
+{
+"id": "w175",
+"en": "fundamental",
+"tr": "temel",
+"syn": [
+"basic",
+"essential"
+],
+"ex": "There is a fundamental difference between the two approaches."
+},
+{
+"id": "w176",
+"en": "generate",
+"tr": "üretmek, oluşturmak",
+"syn": [
+"produce",
+"create"
+],
+"ex": "Wind farms generate electricity."
+},
+{
+"id": "w177",
+"en": "genuine",
+"tr": "gerçek, samimi",
+"syn": [
+"authentic",
+"sincere"
+],
+"ex": "He showed genuine interest in the project."
+},
+{
+"id": "w178",
+"en": "grant",
+"tr": "vermek, bahşetmek; burs",
+"syn": [
+"give",
+"award"
+],
+"ex": "The government granted them permission."
+},
+{
+"id": "w179",
+"en": "hamper",
+"tr": "engellemek",
+"syn": [
+"hinder",
+"impede"
+],
+"ex": "Bad weather hampered the rescue efforts."
+},
+{
+"id": "w180",
+"en": "hazardous",
+"tr": "tehlikeli",
+"syn": [
+"dangerous",
+"risky"
+],
+"ex": "Hazardous chemicals must be stored carefully."
+},
+{
+"id": "w181",
+"en": "hinder",
+"tr": "engel olmak",
+"syn": [
+"obstruct",
+"impede"
+],
+"ex": "Lack of funds hindered progress."
+},
+{
+"id": "w182",
+"en": "hypothesis",
+"tr": "hipotez",
+"syn": [
+"theory",
+"assumption"
+],
+"ex": "The data support the hypothesis."
+},
+{
+"id": "w183",
+"en": "identical",
+"tr": "aynı, özdeş",
+"syn": [
+"the same",
+"alike"
+],
+"ex": "Identical twins share the same genes."
+},
+{
+"id": "w184",
+"en": "ignore",
+"tr": "görmezden gelmek",
+"syn": [
+"disregard",
+"overlook"
+],
+"ex": "We cannot ignore the warning signs."
+},
+{
+"id": "w185",
+"en": "illustrate",
+"tr": "örneklerle açıklamak",
+"syn": [
+"demonstrate",
+"exemplify"
+],
+"ex": "The graph illustrates the rise in prices."
+},
+{
+"id": "w186",
+"en": "imitate",
+"tr": "taklit etmek",
+"syn": [
+"copy",
+"mimic"
+],
+"ex": "Children imitate their parents."
+},
+{
+"id": "w187",
+"en": "immense",
+"tr": "muazzam",
+"syn": [
+"enormous",
+"huge"
+],
+"ex": "The project was of immense importance."
+},
+{
+"id": "w188",
+"en": "impact",
+"tr": "etki",
+"syn": [
+"effect",
+"influence"
+],
+"ex": "Technology has had a huge impact on education."
+},
+{
+"id": "w189",
+"en": "impair",
+"tr": "zayıflatmak, bozmak",
+"syn": [
+"damage",
+"weaken"
+],
+"ex": "Alcohol impairs judgment."
+},
+{
+"id": "w190",
+"en": "implement",
+"tr": "uygulamak",
+"syn": [
+"carry out",
+"execute"
+],
+"ex": "The new policy will be implemented next year."
+},
+{
+"id": "w191",
+"en": "implication",
+"tr": "sonuç, ima",
+"syn": [
+"consequence",
+"suggestion"
+],
+"ex": "The study has important implications for public health."
+},
+{
+"id": "w192",
+"en": "imply",
+"tr": "ima etmek",
+"syn": [
+"suggest",
+"indicate"
+],
+"ex": "His silence implied agreement."
+},
+{
+"id": "w193",
+"en": "impose",
+"tr": "dayatmak, uygulamak",
+"syn": [
+"enforce",
+"levy"
+],
+"ex": "The government imposed a tax on sugar."
+},
+{
+"id": "w194",
+"en": "inadequate",
+"tr": "yetersiz",
+"syn": [
+"insufficient",
+"deficient"
+],
+"ex": "The facilities are inadequate for the number of students."
+},
+{
+"id": "w195",
+"en": "incentive",
+"tr": "teşvik",
+"syn": [
+"motivation",
+"encouragement"
+],
+"ex": "Tax incentives encourage investment."
+},
+{
+"id": "w196",
+"en": "incidence",
+"tr": "görülme sıklığı",
+"syn": [
+"frequency",
+"rate"
+],
+"ex": "The incidence of heart disease has fallen."
+},
+{
+"id": "w197",
+"en": "incline",
+"tr": "eğilimli olmak",
+"syn": [
+"tend",
+"be disposed"
+],
+"ex": "I am inclined to agree with you."
+},
+{
+"id": "w198",
+"en": "incorporate",
+"tr": "dahil etmek, içermek",
+"syn": [
+"include",
+"integrate"
+],
+"ex": "The design incorporates many new features."
+},
+{
+"id": "w199",
+"en": "indicate",
+"tr": "göstermek, işaret etmek",
+"syn": [
+"show",
+"point to"
+],
+"ex": "Studies indicate that smoking causes cancer."
+},
+{
+"id": "w200",
+"en": "indispensable",
+"tr": "vazgeçilmez",
+"syn": [
+"essential",
+"vital"
+],
+"ex": "Computers have become indispensable in modern offices."
+},
+{
+"id": "w201",
+"en": "induce",
+"tr": "neden olmak, teşvik etmek",
+"syn": [
+"cause",
+"bring about"
+],
+"ex": "Certain drugs can induce sleep."
+},
+{
+"id": "w202",
+"en": "inevitable",
+"tr": "kaçınılmaz",
+"syn": [
+"unavoidable",
+"certain"
+],
+"ex": "Conflict between the two groups seemed inevitable."
+},
+{
+"id": "w203",
+"en": "infer",
+"tr": "sonuç çıkarmak",
+"syn": [
+"deduce",
+"conclude"
+],
+"ex": "From the data we can infer that the trend will continue."
+},
+{
+"id": "w204",
+"en": "inherent",
+"tr": "doğasında olan",
+"syn": [
+"intrinsic",
+"innate"
+],
+"ex": "There are risks inherent in any surgery."
+},
+{
+"id": "w205",
+"en": "inhibit",
+"tr": "engellemek, bastırmak",
+"syn": [
+"restrain",
+"suppress"
+],
+"ex": "The drug inhibits the growth of bacteria."
+},
+{
+"id": "w206",
+"en": "initial",
+"tr": "ilk, başlangıçtaki",
+"syn": [
+"first",
+"early"
+],
+"ex": "The initial results were disappointing."
+},
+{
+"id": "w207",
+"en": "initiate",
+"tr": "başlatmak",
+"syn": [
+"begin",
+"launch"
+],
+"ex": "The government initiated a series of reforms."
+},
+{
+"id": "w208",
+"en": "innovative",
+"tr": "yenilikçi",
+"syn": [
+"original",
+"inventive"
+],
+"ex": "The company is known for its innovative products."
+},
+{
+"id": "w209",
+"en": "inspect",
+"tr": "denetlemek",
+"syn": [
+"examine",
+"check"
+],
+"ex": "Officials inspect restaurants regularly."
+},
+{
+"id": "w210",
+"en": "install",
+"tr": "kurmak, yerleştirmek",
+"syn": [
+"set up",
+"fit"
+],
+"ex": "Solar panels were installed on the roof."
+},
+{
+"id": "w211",
+"en": "instance",
+"tr": "örnek, durum",
+"syn": [
+"example",
+"case"
+],
+"ex": "In some instances, the treatment failed."
+},
+{
+"id": "w212",
+"en": "integrate",
+"tr": "bütünleştirmek",
+"syn": [
+"combine",
+"incorporate"
+],
+"ex": "Immigrants need help to integrate into society."
+},
+{
+"id": "w213",
+"en": "intense",
+"tr": "yoğun, şiddetli",
+"syn": [
+"extreme",
+"severe"
+],
+"ex": "The athletes underwent intense training."
+},
+{
+"id": "w214",
+"en": "interfere",
+"tr": "müdahale etmek; engellemek",
+"syn": [
+"intervene",
+"hinder"
+],
+"ex": "Noise can interfere with sleep."
+},
+{
+"id": "w215",
+"en": "interpret",
+"tr": "yorumlamak",
+"syn": [
+"explain",
+"construe"
+],
+"ex": "The results can be interpreted in different ways."
+},
+{
+"id": "w216",
+"en": "intervene",
+"tr": "müdahale etmek",
+"syn": [
+"interfere",
+"step in"
+],
+"ex": "The government intervened to stop the strike."
+},
+{
+"id": "w217",
+"en": "intrinsic",
+"tr": "esas, yapısında olan",
+"syn": [
+"inherent",
+"essential"
+],
+"ex": "The painting has little intrinsic value."
+},
+{
+"id": "w218",
+"en": "invaluable",
+"tr": "paha biçilmez",
+"syn": [
+"priceless",
+"precious"
+],
+"ex": "Her advice was invaluable."
+},
+{
+"id": "w219",
+"en": "invariably",
+"tr": "her zaman, değişmez şekilde",
+"syn": [
+"always",
+"without exception"
+],
+"ex": "The disease is invariably fatal if untreated."
+},
+{
+"id": "w220",
+"en": "investigate",
+"tr": "araştırmak, soruşturmak",
+"syn": [
+"examine",
+"explore"
+],
+"ex": "Police are investigating the cause of the fire."
+},
+{
+"id": "w221",
+"en": "isolate",
+"tr": "ayırmak, yalıtmak",
+"syn": [
+"separate",
+"segregate"
+],
+"ex": "Patients with the virus were isolated."
+},
+{
+"id": "w222",
+"en": "justify",
+"tr": "haklı çıkarmak",
+"syn": [
+"defend",
+"vindicate"
+],
+"ex": "Nothing can justify violence."
+},
+{
+"id": "w223",
+"en": "launch",
+"tr": "başlatmak; fırlatmak",
+"syn": [
+"start",
+"initiate"
+],
+"ex": "The company launched a new product."
+},
+{
+"id": "w224",
+"en": "legitimate",
+"tr": "meşru, yasal",
+"syn": [
+"legal",
+"lawful"
+],
+"ex": "They had a legitimate reason for being late."
+},
+{
+"id": "w225",
+"en": "likewise",
+"tr": "aynı şekilde",
+"syn": [
+"similarly",
+"in the same way"
+],
+"ex": "Prices rose sharply; likewise, wages increased."
+},
+{
+"id": "w226",
+"en": "linger",
+"tr": "uzun süre kalmak",
+"syn": [
+"persist",
+"remain"
+],
+"ex": "The smell of smoke lingered in the room."
+},
+{
+"id": "w227",
+"en": "maintain",
+"tr": "sürdürmek; iddia etmek",
+"syn": [
+"preserve",
+"claim"
+],
+"ex": "It is important to maintain a healthy weight."
+},
+{
+"id": "w228",
+"en": "manipulate",
+"tr": "yönlendirmek, manipüle etmek",
+"syn": [
+"control",
+"influence"
+],
+"ex": "Advertisers manipulate consumers' emotions."
+},
+{
+"id": "w229",
+"en": "massive",
+"tr": "devasa",
+"syn": [
+"huge",
+"enormous"
+],
+"ex": "The earthquake caused massive damage."
+},
+{
+"id": "w230",
+"en": "mature",
+"tr": "olgun; olgunlaşmak",
+"syn": [
+"adult",
+"develop"
+],
+"ex": "She is very mature for her age."
+},
+{
+"id": "w231",
+"en": "mechanism",
+"tr": "mekanizma",
+"syn": [
+"process",
+"system"
+],
+"ex": "The body has mechanisms to fight infection."
+},
+{
+"id": "w232",
+"en": "mediate",
+"tr": "arabuluculuk yapmak",
+"syn": [
+"negotiate",
+"arbitrate"
+],
+"ex": "The UN mediated between the two countries."
+},
+{
+"id": "w233",
+"en": "merely",
+"tr": "sadece, yalnızca",
+"syn": [
+"only",
+"simply"
+],
+"ex": "It was merely a suggestion."
+},
+{
+"id": "w234",
+"en": "migrate",
+"tr": "göç etmek",
+"syn": [
+"move",
+"relocate"
+],
+"ex": "Birds migrate south in winter."
+},
+{
+"id": "w235",
+"en": "minimize",
+"tr": "en aza indirmek",
+"syn": [
+"reduce",
+"lessen"
+],
+"ex": "We must minimize the risk of infection."
+},
+{
+"id": "w236",
+"en": "moderate",
+"tr": "ılımlı, orta; hafifletmek",
+"syn": [
+"reasonable",
+"temper"
+],
+"ex": "Moderate exercise is good for the heart."
+},
+{
+"id": "w237",
+"en": "modify",
+"tr": "değiştirmek",
+"syn": [
+"alter",
+"adjust"
+],
+"ex": "The plants have been genetically modified."
+},
+{
+"id": "w238",
+"en": "monitor",
+"tr": "izlemek",
+"syn": [
+"observe",
+"track"
+],
+"ex": "Doctors monitored the patient closely."
+},
+{
+"id": "w239",
+"en": "mutual",
+"tr": "karşılıklı",
+"syn": [
+"reciprocal",
+"shared"
+],
+"ex": "The agreement was based on mutual trust."
+},
+{
+"id": "w240",
+"en": "negligible",
+"tr": "önemsiz, ihmal edilebilir",
+"syn": [
+"insignificant",
+"trivial"
+],
+"ex": "The difference in cost is negligible."
+},
+{
+"id": "w241",
+"en": "neglect",
+"tr": "ihmal etmek",
+"syn": [
+"disregard",
+"overlook"
+],
+"ex": "The building has been neglected for years."
+},
+{
+"id": "w242",
+"en": "nevertheless",
+"tr": "yine de",
+"syn": [
+"however",
+"nonetheless"
+],
+"ex": "The task was difficult; nevertheless, they completed it."
+},
+{
+"id": "w243",
+"en": "notable",
+"tr": "kayda değer",
+"syn": [
+"remarkable",
+"noteworthy"
+],
+"ex": "The city is notable for its architecture."
+},
+{
+"id": "w244",
+"en": "notion",
+"tr": "kavram, fikir",
+"syn": [
+"idea",
+"concept"
+],
+"ex": "The notion that money brings happiness is questionable."
+},
+{
+"id": "w245",
+"en": "notwithstanding",
+"tr": "-e rağmen",
+"syn": [
+"despite",
+"in spite of"
+],
+"ex": "Notwithstanding the bad weather, the event was a success."
+},
+{
+"id": "w246",
+"en": "numerous",
+"tr": "çok sayıda",
+"syn": [
+"many",
+"countless"
+],
+"ex": "Numerous studies have confirmed these results."
+},
+{
+"id": "w247",
+"en": "objective",
+"tr": "nesnel; amaç",
+"syn": [
+"impartial",
+"goal"
+],
+"ex": "Scientists try to be objective."
+},
+{
+"id": "w248",
+"en": "obligatory",
+"tr": "zorunlu",
+"syn": [
+"compulsory",
+"mandatory"
+],
+"ex": "Military service is obligatory in some countries."
+},
+{
+"id": "w249",
+"en": "obscure",
+"tr": "belirsiz, anlaşılmaz; gizlemek",
+"syn": [
+"unclear",
+"conceal"
+],
+"ex": "The origins of the custom are obscure."
+},
+{
+"id": "w250",
+"en": "observe",
+"tr": "gözlemlemek",
+"syn": [
+"watch",
+"notice"
+],
+"ex": "Scientists observed the behaviour of the animals."
+},
+{
+"id": "w251",
+"en": "obsolete",
+"tr": "modası geçmiş, eskimiş",
+"syn": [
+"outdated",
+"out of date"
+],
+"ex": "Typewriters are now obsolete."
+},
+{
+"id": "w252",
+"en": "obstacle",
+"tr": "engel",
+"syn": [
+"barrier",
+"hindrance"
+],
+"ex": "Lack of money is the main obstacle."
+},
+{
+"id": "w253",
+"en": "obtain",
+"tr": "elde etmek",
+"syn": [
+"acquire",
+"get"
+],
+"ex": "Further information can be obtained from the office."
+},
+{
+"id": "w254",
+"en": "obvious",
+"tr": "açık, belli",
+"syn": [
+"evident",
+"clear"
+],
+"ex": "The answer is obvious."
+},
+{
+"id": "w255",
+"en": "occur",
+"tr": "meydana gelmek",
+"syn": [
+"happen",
+"take place"
+],
+"ex": "Earthquakes occur frequently in this region."
+},
+{
+"id": "w256",
+"en": "offset",
+"tr": "dengelemek, telafi etmek",
+"syn": [
+"counterbalance",
+"compensate for"
+],
+"ex": "Higher prices were offset by better quality."
+},
+{
+"id": "w257",
+"en": "ongoing",
+"tr": "süregelen",
+"syn": [
+"continuing",
+"current"
+],
+"ex": "The investigation is ongoing."
+},
+{
+"id": "w258",
+"en": "optimal",
+"tr": "en uygun",
+"syn": [
+"best",
+"ideal"
+],
+"ex": "The optimal temperature for growth is 25°C."
+},
+{
+"id": "w259",
+"en": "originate",
+"tr": "ortaya çıkmak, kaynaklanmak",
+"syn": [
+"arise",
+"stem from"
+],
+"ex": "The disease originated in Africa."
+},
+{
+"id": "w260",
+"en": "outcome",
+"tr": "sonuç",
+"syn": [
+"result",
+"consequence"
+],
+"ex": "The outcome of the election was uncertain."
+},
+{
+"id": "w261",
+"en": "outstanding",
+"tr": "olağanüstü; ödenmemiş",
+"syn": [
+"excellent",
+"unpaid"
+],
+"ex": "She is an outstanding student."
+},
+{
+"id": "w262",
+"en": "overcome",
+"tr": "üstesinden gelmek",
+"syn": [
+"surmount",
+"conquer"
+],
+"ex": "He overcame many difficulties."
+},
+{
+"id": "w263",
+"en": "overlook",
+"tr": "gözden kaçırmak",
+"syn": [
+"miss",
+"neglect"
+],
+"ex": "The report overlooks several important facts."
+},
+{
+"id": "w264",
+"en": "overwhelming",
+"tr": "ezici, çok büyük",
+"syn": [
+"enormous",
+"crushing"
+],
+"ex": "The evidence is overwhelming."
+},
+{
+"id": "w265",
+"en": "paradox",
+"tr": "çelişki, paradoks",
+"syn": [
+"contradiction",
+"inconsistency"
+],
+"ex": "It is a paradox that such a rich country has so many poor people."
+},
+{
+"id": "w266",
+"en": "parallel",
+"tr": "paralel, benzer",
+"syn": [
+"similar",
+"analogous"
+],
+"ex": "There are parallels between the two cases."
+},
+{
+"id": "w267",
+"en": "particle",
+"tr": "parçacık",
+"syn": [
+"fragment",
+"speck"
+],
+"ex": "Dust particles can cause allergies."
+},
+{
+"id": "w268",
+"en": "perceive",
+"tr": "algılamak",
+"syn": [
+"notice",
+"regard"
+],
+"ex": "Children perceive the world differently."
+},
+{
+"id": "w269",
+"en": "permanent",
+"tr": "kalıcı",
+"syn": [
+"lasting",
+"enduring"
+],
+"ex": "The injury caused permanent damage."
+},
+{
+"id": "w270",
+"en": "persist",
+"tr": "sürmek, ısrar etmek",
+"syn": [
+"continue",
+"persevere"
+],
+"ex": "If symptoms persist, consult a doctor."
+},
+{
+"id": "w271",
+"en": "perspective",
+"tr": "bakış açısı",
+"syn": [
+"viewpoint",
+"outlook"
+],
+"ex": "Try to see the problem from a different perspective."
+},
+{
+"id": "w272",
+"en": "pervasive",
+"tr": "yaygın, her yere yayılmış",
+"syn": [
+"widespread",
+"prevalent"
+],
+"ex": "Corruption is pervasive in the system."
+},
+{
+"id": "w273",
+"en": "phenomenon",
+"tr": "olgu, fenomen",
+"syn": [
+"occurrence",
+"event"
+],
+"ex": "Global warming is a worldwide phenomenon."
+},
+{
+"id": "w274",
+"en": "plausible",
+"tr": "akla yatkın",
+"syn": [
+"reasonable",
+"credible"
+],
+"ex": "There is a plausible explanation for the results."
+},
+{
+"id": "w275",
+"en": "portray",
+"tr": "tasvir etmek",
+"syn": [
+"depict",
+"represent"
+],
+"ex": "The film portrays life in a small village."
+},
+{
+"id": "w276",
+"en": "pose",
+"tr": "oluşturmak (tehdit vb.)",
+"syn": [
+"present",
+"constitute"
+],
+"ex": "Pollution poses a serious threat to health."
+},
+{
+"id": "w277",
+"en": "potential",
+"tr": "potansiyel, olası",
+"syn": [
+"possible",
+"prospective"
+],
+"ex": "The drug has potential side effects."
+},
+{
+"id": "w278",
+"en": "precede",
+"tr": "önce gelmek",
+"syn": [
+"come before",
+"go before"
+],
+"ex": "Lightning precedes thunder."
+},
+{
+"id": "w279",
+"en": "precise",
+"tr": "kesin, tam",
+"syn": [
+"exact",
+"accurate"
+],
+"ex": "We need precise measurements."
+},
+{
+"id": "w280",
+"en": "predominant",
+"tr": "baskın, ağır basan",
+"syn": [
+"main",
+"prevailing"
+],
+"ex": "Rice is the predominant crop in the region."
+},
+{
+"id": "w281",
+"en": "preliminary",
+"tr": "ön, hazırlık niteliğinde",
+"syn": [
+"initial",
+"introductory"
+],
+"ex": "Preliminary results look promising."
+},
+{
+"id": "w282",
+"en": "presume",
+"tr": "varsaymak",
+"syn": [
+"assume",
+"suppose"
+],
+"ex": "I presume you have heard the news."
+},
+{
+"id": "w283",
+"en": "prevalent",
+"tr": "yaygın",
+"syn": [
+"widespread",
+"common"
+],
+"ex": "The disease is prevalent in tropical areas."
+},
+{
+"id": "w284",
+"en": "primarily",
+"tr": "esas olarak",
+"syn": [
+"mainly",
+"chiefly"
+],
+"ex": "The book is primarily about history."
+},
+{
+"id": "w285",
+"en": "principal",
+"tr": "başlıca, ana",
+"syn": [
+"main",
+"chief"
+],
+"ex": "The principal cause of death is heart disease."
+},
+{
+"id": "w286",
+"en": "prior to",
+"tr": "-den önce",
+"syn": [
+"before",
+"preceding"
+],
+"ex": "Prior to the meeting, we checked the data."
+},
+{
+"id": "w287",
+"en": "proceed",
+"tr": "devam etmek, ilerlemek",
+"syn": [
+"continue",
+"go on"
+],
+"ex": "Work will proceed as planned."
+},
+{
+"id": "w288",
+"en": "profound",
+"tr": "derin",
+"syn": [
+"deep",
+"intense"
+],
+"ex": "The war had a profound effect on him."
+},
+{
+"id": "w289",
+"en": "prohibit",
+"tr": "yasaklamak",
+"syn": [
+"ban",
+"forbid"
+],
+"ex": "Smoking is prohibited in public buildings."
+},
+{
+"id": "w290",
+"en": "prominent",
+"tr": "önemli, ünlü; belirgin",
+"syn": [
+"eminent",
+"noticeable"
+],
+"ex": "She is a prominent scientist."
+},
+{
+"id": "w291",
+"en": "promote",
+"tr": "teşvik etmek; terfi ettirmek",
+"syn": [
+"encourage",
+"advance"
+],
+"ex": "The campaign promotes healthy eating."
+},
+{
+"id": "w292",
+"en": "prone to",
+"tr": "-e yatkın",
+"syn": [
+"liable to",
+"inclined to"
+],
+"ex": "Older people are more prone to injury."
+},
+{
+"id": "w293",
+"en": "proportion",
+"tr": "oran",
+"syn": [
+"ratio",
+"share"
+],
+"ex": "A large proportion of the population is young."
+},
+{
+"id": "w294",
+"en": "prospect",
+"tr": "olasılık, beklenti",
+"syn": [
+"possibility",
+"outlook"
+],
+"ex": "There is little prospect of improvement."
+},
+{
+"id": "w295",
+"en": "provoke",
+"tr": "kışkırtmak, neden olmak",
+"syn": [
+"cause",
+"trigger"
+],
+"ex": "The decision provoked widespread anger."
+},
+{
+"id": "w296",
+"en": "pursue",
+"tr": "peşinden koşmak, sürdürmek",
+"syn": [
+"follow",
+"seek"
+],
+"ex": "She decided to pursue a career in medicine."
+},
+{
+"id": "w297",
+"en": "radical",
+"tr": "köklü, radikal",
+"syn": [
+"fundamental",
+"drastic"
+],
+"ex": "The system needs radical reform."
+},
+{
+"id": "w298",
+"en": "random",
+"tr": "rastgele",
+"syn": [
+"arbitrary",
+"haphazard"
+],
+"ex": "Participants were selected at random."
+},
+{
+"id": "w299",
+"en": "rational",
+"tr": "akılcı, mantıklı",
+"syn": [
+"logical",
+"reasonable"
+],
+"ex": "There must be a rational explanation."
+},
+{
+"id": "w300",
+"en": "readily",
+"tr": "kolayca, hemen",
+"syn": [
+"easily",
+"willingly"
+],
+"ex": "The information is readily available online."
+},
+{
+"id": "w301",
+"en": "recover",
+"tr": "iyileşmek; geri kazanmak",
+"syn": [
+"recuperate",
+"regain"
+],
+"ex": "She recovered quickly from the operation."
+},
+{
+"id": "w302",
+"en": "reduce",
+"tr": "azaltmak",
+"syn": [
+"decrease",
+"cut"
+],
+"ex": "We must reduce carbon emissions."
+},
+{
+"id": "w303",
+"en": "refine",
+"tr": "arıtmak, inceltmek",
+"syn": [
+"purify",
+"improve"
+],
+"ex": "Oil is refined to produce petrol."
+},
+{
+"id": "w304",
+"en": "reinforce",
+"tr": "güçlendirmek",
+"syn": [
+"strengthen",
+"support"
+],
+"ex": "The results reinforce our earlier findings."
+},
+{
+"id": "w305",
+"en": "reject",
+"tr": "reddetmek",
+"syn": [
+"refuse",
+"turn down"
+],
+"ex": "The proposal was rejected by the board."
+},
+{
+"id": "w306",
+"en": "release",
+"tr": "serbest bırakmak, yaymak",
+"syn": [
+"free",
+"emit"
+],
+"ex": "The factory releases waste into the river."
+},
+{
+"id": "w307",
+"en": "relevant",
+"tr": "ilgili, konuyla ilgili",
+"syn": [
+"pertinent",
+"related"
+],
+"ex": "Please include all relevant information."
+},
+{
+"id": "w308",
+"en": "reliable",
+"tr": "güvenilir",
+"syn": [
+"dependable",
+"trustworthy"
+],
+"ex": "We need reliable data."
+},
+{
+"id": "w309",
+"en": "reluctant",
+"tr": "isteksiz",
+"syn": [
+"unwilling",
+"hesitant"
+],
+"ex": "He was reluctant to admit his mistake."
+},
+{
+"id": "w310",
+"en": "rely on",
+"tr": "-e güvenmek, dayanmak",
+"syn": [
+"depend on",
+"count on"
+],
+"ex": "Many people rely on public transport."
+},
+{
+"id": "w311",
+"en": "remarkable",
+"tr": "dikkate değer, olağanüstü",
+"syn": [
+"extraordinary",
+"notable"
+],
+"ex": "She made a remarkable recovery."
+},
+{
+"id": "w312",
+"en": "remedy",
+"tr": "çare, ilaç",
+"syn": [
+"cure",
+"solution"
+],
+"ex": "There is no simple remedy for unemployment."
+},
+{
+"id": "w313",
+"en": "render",
+"tr": "kılmak, hale getirmek",
+"syn": [
+"make",
+"cause to be"
+],
+"ex": "The injury rendered him unable to walk."
+},
+{
+"id": "w314",
+"en": "replace",
+"tr": "yerine koymak",
+"syn": [
+"substitute",
+"supersede"
+],
+"ex": "Robots are replacing workers in many factories."
+},
+{
+"id": "w315",
+"en": "represent",
+"tr": "temsil etmek",
+"syn": [
+"stand for",
+"symbolize"
+],
+"ex": "The red line represents the temperature."
+},
+{
+"id": "w316",
+"en": "reproduce",
+"tr": "üremek; çoğaltmak",
+"syn": [
+"breed",
+"copy"
+],
+"ex": "Some plants reproduce without seeds."
+},
+{
+"id": "w317",
+"en": "require",
+"tr": "gerektirmek",
+"syn": [
+"need",
+"demand"
+],
+"ex": "The job requires good communication skills."
+},
+{
+"id": "w318",
+"en": "resemble",
+"tr": "benzemek",
+"syn": [
+"look like",
+"be similar to"
+],
+"ex": "She closely resembles her mother."
+},
+{
+"id": "w319",
+"en": "reside",
+"tr": "ikamet etmek",
+"syn": [
+"live",
+"dwell"
+],
+"ex": "He resides in Istanbul."
+},
+{
+"id": "w320",
+"en": "resilient",
+"tr": "dirençli, çabuk toparlanan",
+"syn": [
+"tough",
+"adaptable"
+],
+"ex": "Children are often more resilient than adults."
+},
+{
+"id": "w321",
+"en": "resolve",
+"tr": "çözmek; karar vermek",
+"syn": [
+"solve",
+"settle"
+],
+"ex": "The dispute was resolved peacefully."
+},
+{
+"id": "w322",
+"en": "restore",
+"tr": "onarmak, eski haline getirmek",
+"syn": [
+"repair",
+"renovate"
+],
+"ex": "The old church has been restored."
+},
+{
+"id": "w323",
+"en": "restrict",
+"tr": "kısıtlamak",
+"syn": [
+"limit",
+"confine"
+],
+"ex": "The new law restricts the sale of alcohol."
+},
+{
+"id": "w324",
+"en": "retain",
+"tr": "elinde tutmak, korumak",
+"syn": [
+"keep",
+"preserve"
+],
+"ex": "The soil retains water well."
+},
+{
+"id": "w325",
+"en": "reveal",
+"tr": "ortaya çıkarmak",
+"syn": [
+"disclose",
+"expose"
+],
+"ex": "The survey revealed some interesting facts."
+},
+{
+"id": "w326",
+"en": "reverse",
+"tr": "tersine çevirmek",
+"syn": [
+"invert",
+"undo"
+],
+"ex": "The court reversed its earlier decision."
+},
+{
+"id": "w327",
+"en": "rigid",
+"tr": "katı, esnek olmayan",
+"syn": [
+"stiff",
+"inflexible"
+],
+"ex": "The rules are too rigid."
+},
+{
+"id": "w328",
+"en": "robust",
+"tr": "sağlam, güçlü",
+"syn": [
+"strong",
+"sturdy"
+],
+"ex": "The economy remains robust."
+},
+{
+"id": "w329",
+"en": "rudimentary",
+"tr": "temel, ilkel",
+"syn": [
+"basic",
+"elementary"
+],
+"ex": "He has only a rudimentary knowledge of French."
+},
+{
+"id": "w330",
+"en": "scarce",
+"tr": "kıt, az bulunur",
+"syn": [
+"rare",
+"insufficient"
+],
+"ex": "Water is scarce in the desert."
+},
+{
+"id": "w331",
+"en": "scrutiny",
+"tr": "dikkatli inceleme",
+"syn": [
+"examination",
+"inspection"
+],
+"ex": "The plan came under close scrutiny."
+},
+{
+"id": "w332",
+"en": "seek",
+"tr": "aramak, peşinde olmak",
+"syn": [
+"look for",
+"pursue"
+],
+"ex": "Many refugees seek asylum in Europe."
+},
+{
+"id": "w333",
+"en": "segregate",
+"tr": "ayırmak",
+"syn": [
+"separate",
+"isolate"
+],
+"ex": "Waste should be segregated for recycling."
+},
+{
+"id": "w334",
+"en": "severe",
+"tr": "şiddetli, ciddi",
+"syn": [
+"serious",
+"harsh"
+],
+"ex": "The region suffered a severe drought."
+},
+{
+"id": "w335",
+"en": "shift",
+"tr": "değişim; kaydırmak",
+"syn": [
+"change",
+"move"
+],
+"ex": "There has been a shift in public opinion."
+},
+{
+"id": "w336",
+"en": "significant",
+"tr": "önemli, anlamlı",
+"syn": [
+"important",
+"considerable"
+],
+"ex": "There was a significant increase in sales."
+},
+{
+"id": "w337",
+"en": "simulate",
+"tr": "benzetimini yapmak",
+"syn": [
+"imitate",
+"replicate"
+],
+"ex": "The computer simulates real driving conditions."
+},
+{
+"id": "w338",
+"en": "simultaneously",
+"tr": "aynı anda",
+"syn": [
+"at the same time",
+"concurrently"
+],
+"ex": "The two events occurred simultaneously."
+},
+{
+"id": "w339",
+"en": "sole",
+"tr": "tek, yegâne",
+"syn": [
+"only",
+"single"
+],
+"ex": "He was the sole survivor of the crash."
+},
+{
+"id": "w340",
+"en": "sophisticated",
+"tr": "gelişmiş, karmaşık",
+"syn": [
+"advanced",
+"complex"
+],
+"ex": "The equipment is highly sophisticated."
+},
+{
+"id": "w341",
+"en": "sparse",
+"tr": "seyrek",
+"syn": [
+"scattered",
+"scanty"
+],
+"ex": "The population is sparse in mountain areas."
+},
+{
+"id": "w342",
+"en": "spontaneous",
+"tr": "kendiliğinden, doğal",
+"syn": [
+"unplanned",
+"impulsive"
+],
+"ex": "The audience burst into spontaneous applause."
+},
+{
+"id": "w343",
+"en": "stable",
+"tr": "istikrarlı, dengeli",
+"syn": [
+"steady",
+"secure"
+],
+"ex": "The patient's condition is stable."
+},
+{
+"id": "w344",
+"en": "stimulate",
+"tr": "uyarmak, teşvik etmek",
+"syn": [
+"encourage",
+"spur"
+],
+"ex": "Lower interest rates stimulate investment."
+},
+{
+"id": "w345",
+"en": "straightforward",
+"tr": "basit, açık",
+"syn": [
+"simple",
+"uncomplicated"
+],
+"ex": "The instructions are straightforward."
+},
+{
+"id": "w346",
+"en": "subsequent",
+"tr": "sonraki",
+"syn": [
+"following",
+"later"
+],
+"ex": "Subsequent studies confirmed the findings."
+},
+{
+"id": "w347",
+"en": "substantial",
+"tr": "önemli, büyük",
+"syn": [
+"considerable",
+"significant"
+],
+"ex": "They received a substantial amount of money."
+},
+{
+"id": "w348",
+"en": "substitute",
+"tr": "yerine koymak; ikame",
+"syn": [
+"replace",
+"alternative"
+],
+"ex": "You can substitute honey for sugar."
+},
+{
+"id": "w349",
+"en": "subtle",
+"tr": "ince, belli belirsiz",
+"syn": [
+"slight",
+"delicate"
+],
+"ex": "There are subtle differences between the two words."
+},
+{
+"id": "w350",
+"en": "succeed",
+"tr": "başarmak; ardından gelmek",
+"syn": [
+"achieve",
+"follow"
+],
+"ex": "She succeeded in passing the exam."
+},
+{
+"id": "w351",
+"en": "sufficient",
+"tr": "yeterli",
+"syn": [
+"adequate",
+"enough"
+],
+"ex": "There is sufficient evidence to convict him."
+},
+{
+"id": "w352",
+"en": "superficial",
+"tr": "yüzeysel",
+"syn": [
+"shallow",
+"surface"
+],
+"ex": "He has only a superficial knowledge of the subject."
+},
+{
+"id": "w353",
+"en": "supplement",
+"tr": "ek, takviye; desteklemek",
+"syn": [
+"addition",
+"add to"
+],
+"ex": "Vitamin supplements are popular."
+},
+{
+"id": "w354",
+"en": "suppress",
+"tr": "bastırmak",
+"syn": [
+"repress",
+"restrain"
+],
+"ex": "The government suppressed the protests."
+},
+{
+"id": "w355",
+"en": "surplus",
+"tr": "fazlalık",
+"syn": [
+"excess",
+"surfeit"
+],
+"ex": "The country has a trade surplus."
+},
+{
+"id": "w356",
+"en": "susceptible",
+"tr": "duyarlı, yatkın",
+"syn": [
+"vulnerable",
+"prone"
+],
+"ex": "Children are more susceptible to infection."
+},
+{
+"id": "w357",
+"en": "sustain",
+"tr": "sürdürmek; uğramak (zarar)",
+"syn": [
+"maintain",
+"suffer"
+],
+"ex": "The economy cannot sustain such growth."
+},
+{
+"id": "w358",
+"en": "tackle",
+"tr": "üstesinden gelmeye çalışmak",
+"syn": [
+"deal with",
+"address"
+],
+"ex": "The government must tackle unemployment."
+},
+{
+"id": "w359",
+"en": "temporary",
+"tr": "geçici",
+"syn": [
+"short-term",
+"transient"
+],
+"ex": "She found a temporary job."
+},
+{
+"id": "w360",
+"en": "tend",
+"tr": "eğiliminde olmak",
+"syn": [
+"be inclined",
+"be apt"
+],
+"ex": "Women tend to live longer than men."
+},
+{
+"id": "w361",
+"en": "thereby",
+"tr": "böylece",
+"syn": [
+"thus",
+"in that way"
+],
+"ex": "He signed the contract, thereby accepting the terms."
+},
+{
+"id": "w362",
+"en": "thorough",
+"tr": "kapsamlı, titiz",
+"syn": [
+"comprehensive",
+"meticulous"
+],
+"ex": "The police carried out a thorough search."
+},
+{
+"id": "w363",
+"en": "threaten",
+"tr": "tehdit etmek",
+"syn": [
+"endanger",
+"menace"
+],
+"ex": "Rising sea levels threaten coastal cities."
+},
+{
+"id": "w364",
+"en": "thrive",
+"tr": "gelişmek, başarılı olmak",
+"syn": [
+"flourish",
+"prosper"
+],
+"ex": "The business is thriving."
+},
+{
+"id": "w365",
+"en": "tolerate",
+"tr": "hoşgörmek, katlanmak",
+"syn": [
+"endure",
+"put up with"
+],
+"ex": "Some plants tolerate dry conditions."
+},
+{
+"id": "w366",
+"en": "trait",
+"tr": "özellik",
+"syn": [
+"characteristic",
+"feature"
+],
+"ex": "Honesty is an important personality trait."
+},
+{
+"id": "w367",
+"en": "transform",
+"tr": "dönüştürmek",
+"syn": [
+"change",
+"convert"
+],
+"ex": "The internet has transformed the way we live."
+},
+{
+"id": "w368",
+"en": "transmit",
+"tr": "iletmek, bulaştırmak",
+"syn": [
+"pass on",
+"convey"
+],
+"ex": "The disease is transmitted by mosquitoes."
+},
+{
+"id": "w369",
+"en": "trigger",
+"tr": "tetiklemek",
+"syn": [
+"cause",
+"spark"
+],
+"ex": "Stress can trigger headaches."
+},
+{
+"id": "w370",
+"en": "trivial",
+"tr": "önemsiz",
+"syn": [
+"insignificant",
+"minor"
+],
+"ex": "Don't worry about trivial details."
+},
+{
+"id": "w371",
+"en": "ultimately",
+"tr": "nihayetinde",
+"syn": [
+"finally",
+"eventually"
+],
+"ex": "Ultimately, the decision is yours."
+},
+{
+"id": "w372",
+"en": "undergo",
+"tr": "geçirmek, maruz kalmak",
+"syn": [
+"experience",
+"go through"
+],
+"ex": "She underwent surgery last week."
+},
+{
+"id": "w373",
+"en": "undermine",
+"tr": "baltalamak, zayıflatmak",
+"syn": [
+"weaken",
+"sabotage"
+],
+"ex": "The scandal undermined public trust."
+},
+{
+"id": "w374",
+"en": "undertake",
+"tr": "üstlenmek",
+"syn": [
+"take on",
+"assume"
+],
+"ex": "The company undertook a major project."
+},
+{
+"id": "w375",
+"en": "unprecedented",
+"tr": "eşi görülmemiş",
+"syn": [
+"unparalleled",
+"unheard-of"
+],
+"ex": "The pandemic caused unprecedented disruption."
+},
+{
+"id": "w376",
+"en": "uphold",
+"tr": "desteklemek, korumak",
+"syn": [
+"support",
+"maintain"
+],
+"ex": "The court upheld the decision."
+},
+{
+"id": "w377",
+"en": "utilize",
+"tr": "kullanmak, yararlanmak",
+"syn": [
+"use",
+"employ"
+],
+"ex": "We must utilize our resources efficiently."
+},
+{
+"id": "w378",
+"en": "valid",
+"tr": "geçerli",
+"syn": [
+"legitimate",
+"sound"
+],
+"ex": "Your ticket is valid for one month."
+},
+{
+"id": "w379",
+"en": "vary",
+"tr": "değişmek, farklılık göstermek",
+"syn": [
+"differ",
+"change"
+],
+"ex": "Prices vary from shop to shop."
+},
+{
+"id": "w380",
+"en": "vast",
+"tr": "engin, çok büyük",
+"syn": [
+"huge",
+"immense"
+],
+"ex": "A vast amount of money was spent."
+},
+{
+"id": "w381",
+"en": "verify",
+"tr": "doğrulamak",
+"syn": [
+"confirm",
+"check"
+],
+"ex": "The data need to be verified."
+},
+{
+"id": "w382",
+"en": "viable",
+"tr": "uygulanabilir",
+"syn": [
+"feasible",
+"workable"
+],
+"ex": "The plan is not economically viable."
+},
+{
+"id": "w383",
+"en": "vigorous",
+"tr": "güçlü, dinç",
+"syn": [
+"energetic",
+"strong"
+],
+"ex": "Vigorous exercise strengthens the heart."
+},
+{
+"id": "w384",
+"en": "vital",
+"tr": "hayati",
+"syn": [
+"essential",
+"crucial"
+],
+"ex": "Exercise is vital for good health."
+},
+{
+"id": "w385",
+"en": "volatile",
+"tr": "değişken, uçucu",
+"syn": [
+"unstable",
+"unpredictable"
+],
+"ex": "The stock market is very volatile."
+},
+{
+"id": "w386",
+"en": "vulnerable",
+"tr": "savunmasız, hassas",
+"syn": [
+"susceptible",
+"exposed"
+],
+"ex": "The elderly are vulnerable to heat."
+},
+{
+"id": "w387",
+"en": "widespread",
+"tr": "yaygın",
+"syn": [
+"extensive",
+"prevalent"
+],
+"ex": "There is widespread concern about pollution."
+},
+{
+"id": "w388",
+"en": "withdraw",
+"tr": "geri çekmek, çekilmek",
+"syn": [
+"remove",
+"retreat"
+],
+"ex": "The army withdrew from the region."
+},
+{
+"id": "w389",
+"en": "withstand",
+"tr": "dayanmak",
+"syn": [
+"resist",
+"endure"
+],
+"ex": "The building can withstand earthquakes."
+},
+{
+"id": "w390",
+"en": "yield",
+"tr": "vermek, sağlamak; boyun eğmek",
+"syn": [
+"produce",
+"surrender"
+],
+"ex": "The experiment yielded interesting results."
+},
+{
+"id": "w391",
+"en": "abide by",
+"tr": "uymak",
+"syn": [
+"comply with",
+"obey"
+],
+"ex": "All members must abide by the rules."
+},
+{
+"id": "w392",
+"en": "account for",
+"tr": "açıklamak; oluşturmak (oran)",
+"syn": [
+"explain",
+"constitute"
+],
+"ex": "Women account for 40 percent of the workforce."
+},
+{
+"id": "w393",
+"en": "bring about",
+"tr": "neden olmak",
+"syn": [
+"cause",
+"lead to"
+],
+"ex": "The war brought about great changes."
+},
+{
+"id": "w394",
+"en": "carry out",
+"tr": "yürütmek, gerçekleştirmek",
+"syn": [
+"conduct",
+"perform"
+],
+"ex": "The experiment was carried out in a laboratory."
+},
+{
+"id": "w395",
+"en": "come up with",
+"tr": "bulmak, ortaya atmak (fikir)",
+"syn": [
+"think of",
+"devise"
+],
+"ex": "She came up with a brilliant idea."
+},
+{
+"id": "w396",
+"en": "cope with",
+"tr": "başa çıkmak",
+"syn": [
+"deal with",
+"handle"
+],
+"ex": "Many students find it hard to cope with stress."
+},
+{
+"id": "w397",
+"en": "cut down on",
+"tr": "azaltmak",
+"syn": [
+"reduce",
+"decrease"
+],
+"ex": "Doctors advise people to cut down on salt."
+},
+{
+"id": "w398",
+"en": "deal with",
+"tr": "ele almak, ilgilenmek",
+"syn": [
+"handle",
+"tackle"
+],
+"ex": "The government must deal with the crisis."
+},
+{
+"id": "w399",
+"en": "do away with",
+"tr": "ortadan kaldırmak",
+"syn": [
+"abolish",
+"eliminate"
+],
+"ex": "They want to do away with the old system."
+},
+{
+"id": "w400",
+"en": "figure out",
+"tr": "anlamak, çözmek",
+"syn": [
+"understand",
+"work out"
+],
+"ex": "Scientists are trying to figure out how the virus spreads."
+},
+{
+"id": "w401",
+"en": "give rise to",
+"tr": "yol açmak",
+"syn": [
+"cause",
+"lead to"
+],
+"ex": "The policy gave rise to protests."
+},
+{
+"id": "w402",
+"en": "keep up with",
+"tr": "ayak uydurmak",
+"syn": [
+"keep pace with",
+"follow"
+],
+"ex": "It is difficult to keep up with technological change."
+},
+{
+"id": "w403",
+"en": "look into",
+"tr": "araştırmak",
+"syn": [
+"investigate",
+"examine"
+],
+"ex": "The police are looking into the matter."
+},
+{
+"id": "w404",
+"en": "make up for",
+"tr": "telafi etmek",
+"syn": [
+"compensate for",
+"offset"
+],
+"ex": "She worked late to make up for lost time."
+},
+{
+"id": "w405",
+"en": "phase out",
+"tr": "aşamalı olarak kaldırmak",
+"syn": [
+"discontinue",
+"eliminate gradually"
+],
+"ex": "The country plans to phase out coal power."
+},
+{
+"id": "w406",
+"en": "point out",
+"tr": "belirtmek",
+"syn": [
+"indicate",
+"mention"
+],
+"ex": "The author points out that the data are incomplete."
+},
+{
+"id": "w407",
+"en": "put off",
+"tr": "ertelemek",
+"syn": [
+"postpone",
+"delay"
+],
+"ex": "The meeting was put off until next week."
+},
+{
+"id": "w408",
+"en": "rule out",
+"tr": "olasılık dışı bırakmak",
+"syn": [
+"exclude",
+"eliminate"
+],
+"ex": "Doctors have ruled out cancer."
+},
+{
+"id": "w409",
+"en": "set up",
+"tr": "kurmak",
+"syn": [
+"establish",
+"found"
+],
+"ex": "The company was set up in 1995."
+},
+{
+"id": "w410",
+"en": "stem from",
+"tr": "kaynaklanmak",
+"syn": [
+"originate from",
+"arise from"
+],
+"ex": "Many problems stem from poverty."
+},
+{
+"id": "w411",
+"en": "take over",
+"tr": "devralmak",
+"syn": [
+"assume control",
+"acquire"
+],
+"ex": "A larger firm took over the company."
+},
+{
+"id": "w412",
+"en": "turn down",
+"tr": "reddetmek",
+"syn": [
+"reject",
+"refuse"
+],
+"ex": "She turned down the job offer."
+},
+{
+"id": "w413",
+"en": "wipe out",
+"tr": "yok etmek",
+"syn": [
+"destroy",
+"eradicate"
+],
+"ex": "The disease wiped out the entire population."
+},
+{
+"id": "w414",
+"en": "adverse",
+"tr": "olumsuz, ters",
+"syn": [
+"negative",
+"harmful"
+],
+"ex": "The drug has no adverse effects."
+},
+{
+"id": "w415",
+"en": "affluent",
+"tr": "varlıklı, zengin",
+"syn": [
+"wealthy",
+"prosperous"
+],
+"ex": "They live in an affluent neighbourhood."
+},
+{
+"id": "w416",
+"en": "agitate",
+"tr": "kışkırtmak; çalkalamak",
+"syn": [
+"stir up",
+"disturb"
+],
+"ex": "Workers agitated for better pay."
+},
+{
+"id": "w417",
+"en": "ailment",
+"tr": "rahatsızlık, hastalık",
+"syn": [
+"illness",
+"disorder"
+],
+"ex": "Colds are a common ailment."
+},
+{
+"id": "w418",
+"en": "alleged",
+"tr": "iddia edilen",
+"syn": [
+"supposed",
+"claimed"
+],
+"ex": "The alleged thief was arrested."
+},
+{
+"id": "w419",
+"en": "amplify",
+"tr": "güçlendirmek, yükseltmek",
+"syn": [
+"increase",
+"magnify"
+],
+"ex": "The microphone amplifies sound."
+},
+{
+"id": "w420",
+"en": "apprehend",
+"tr": "tutuklamak; kavramak",
+"syn": [
+"arrest",
+"comprehend"
+],
+"ex": "Police apprehended the suspect."
+},
+{
+"id": "w421",
+"en": "arouse",
+"tr": "uyandırmak (duygu vb.)",
+"syn": [
+"provoke",
+"stir"
+],
+"ex": "The case aroused public interest."
+},
+{
+"id": "w422",
+"en": "ascertain",
+"tr": "kesin olarak öğrenmek",
+"syn": [
+"determine",
+"establish"
+],
+"ex": "Investigators are trying to ascertain the cause."
+},
+{
+"id": "w423",
+"en": "aspire",
+"tr": "arzulamak, hedeflemek",
+"syn": [
+"aim",
+"desire"
+],
+"ex": "She aspires to become a doctor."
+},
+{
+"id": "w424",
+"en": "assemble",
+"tr": "toplamak; birleştirmek",
+"syn": [
+"gather",
+"put together"
+],
+"ex": "The workers assemble cars."
+},
+{
+"id": "w425",
+"en": "assist",
+"tr": "yardım etmek",
+"syn": [
+"help",
+"aid"
+],
+"ex": "Nurses assist doctors during operations."
+},
+{
+"id": "w426",
+"en": "barely",
+"tr": "zar zor, ancak",
+"syn": [
+"hardly",
+"scarcely"
+],
+"ex": "He could barely walk after the accident."
+},
+{
+"id": "w427",
+"en": "benevolent",
+"tr": "iyiliksever",
+"syn": [
+"kind",
+"charitable"
+],
+"ex": "A benevolent donor paid for the new hospital."
+},
+{
+"id": "w428",
+"en": "breakthrough",
+"tr": "çığır açan buluş",
+"syn": [
+"discovery",
+"advance"
+],
+"ex": "Scientists have made a breakthrough in cancer research."
+},
+{
+"id": "w429",
+"en": "cautious",
+"tr": "dikkatli, temkinli",
+"syn": [
+"careful",
+"wary"
+],
+"ex": "Investors are cautious about the market."
+},
+{
+"id": "w430",
+"en": "circumstance",
+"tr": "durum, koşul",
+"syn": [
+"condition",
+"situation"
+],
+"ex": "Under no circumstances should you open the door."
+},
+{
+"id": "w431",
+"en": "cite",
+"tr": "alıntı yapmak, göstermek",
+"syn": [
+"quote",
+"mention"
+],
+"ex": "The author cites several studies."
+},
+{
+"id": "w432",
+"en": "clarify",
+"tr": "açıklığa kavuşturmak",
+"syn": [
+"explain",
+"make clear"
+],
+"ex": "Could you clarify your point?"
+},
+{
+"id": "w433",
+"en": "cognitive",
+"tr": "bilişsel",
+"syn": [
+"mental",
+"intellectual"
+],
+"ex": "Sleep improves cognitive function."
+},
+{
+"id": "w434",
+"en": "commence",
+"tr": "başlamak",
+"syn": [
+"begin",
+"start"
+],
+"ex": "The ceremony will commence at noon."
+},
+{
+"id": "w435",
+"en": "commodity",
+"tr": "mal, ürün",
+"syn": [
+"product",
+"goods"
+],
+"ex": "Oil is a valuable commodity."
+},
+{
+"id": "w436",
+"en": "compelling",
+"tr": "ikna edici, zorlayıcı",
+"syn": [
+"convincing",
+"persuasive"
+],
+"ex": "There is compelling evidence of climate change."
+},
+{
+"id": "w437",
+"en": "complex",
+"tr": "karmaşık",
+"syn": [
+"complicated",
+"intricate"
+],
+"ex": "The brain is an extremely complex organ."
+},
+{
+"id": "w438",
+"en": "component",
+"tr": "bileşen",
+"syn": [
+"part",
+"element"
+],
+"ex": "Trust is a key component of any relationship."
+},
+{
+"id": "w439",
+"en": "concentrate",
+"tr": "yoğunlaşmak",
+"syn": [
+"focus",
+"centre"
+],
+"ex": "I can't concentrate with all this noise."
+},
+{
+"id": "w440",
+"en": "concur",
+"tr": "aynı fikirde olmak",
+"syn": [
+"agree",
+"coincide"
+],
+"ex": "Most experts concur with this view."
+},
+{
+"id": "w441",
+"en": "confront",
+"tr": "yüzleşmek",
+"syn": [
+"face",
+"tackle"
+],
+"ex": "We must confront the problem directly."
+},
+{
+"id": "w442",
+"en": "conscious",
+"tr": "bilinçli, farkında",
+"syn": [
+"aware",
+"mindful"
+],
+"ex": "She was conscious of the risks."
+},
+{
+"id": "w443",
+"en": "conserve",
+"tr": "korumak, tasarruf etmek",
+"syn": [
+"preserve",
+"save"
+],
+"ex": "We should conserve energy."
+},
+{
+"id": "w444",
+"en": "considerate",
+"tr": "düşünceli",
+"syn": [
+"thoughtful",
+"kind"
+],
+"ex": "It was considerate of you to call."
+},
+{
+"id": "w445",
+"en": "conspicuous",
+"tr": "göze çarpan",
+"syn": [
+"noticeable",
+"obvious"
+],
+"ex": "He felt conspicuous in his bright suit."
+},
+{
+"id": "w446",
+"en": "contend",
+"tr": "iddia etmek; mücadele etmek",
+"syn": [
+"argue",
+"compete"
+],
+"ex": "Some scientists contend that the theory is wrong."
+},
+{
+"id": "w447",
+"en": "contrary",
+"tr": "aksine, zıt",
+"syn": [
+"opposite",
+"contradictory"
+],
+"ex": "Contrary to popular belief, bats are not blind."
+},
+{
+"id": "w448",
+"en": "counterpart",
+"tr": "muadil, karşılık",
+"syn": [
+"equivalent",
+"peer"
+],
+"ex": "The minister met his French counterpart."
+},
+{
+"id": "w449",
+"en": "crude",
+"tr": "ham, kaba",
+"syn": [
+"raw",
+"rough"
+],
+"ex": "The price of crude oil has risen."
+},
+{
+"id": "w450",
+"en": "decisive",
+"tr": "belirleyici, kararlı",
+"syn": [
+"conclusive",
+"determined"
+],
+"ex": "The battle was a decisive victory."
+},
+{
+"id": "w451",
+"en": "deduce",
+"tr": "sonuç çıkarmak",
+"syn": [
+"infer",
+"conclude"
+],
+"ex": "What can we deduce from these results?"
+},
+{
+"id": "w452",
+"en": "defect",
+"tr": "kusur",
+"syn": [
+"flaw",
+"fault"
+],
+"ex": "The car was recalled because of a defect."
+},
+{
+"id": "w453",
+"en": "degrade",
+"tr": "bozmak, değerini düşürmek",
+"syn": [
+"deteriorate",
+"demean"
+],
+"ex": "Plastics degrade very slowly."
+},
+{
+"id": "w454",
+"en": "delay",
+"tr": "geciktirmek, ertelemek",
+"syn": [
+"postpone",
+"hold up"
+],
+"ex": "The flight was delayed by fog."
+},
+{
+"id": "w455",
+"en": "denote",
+"tr": "belirtmek, anlamına gelmek",
+"syn": [
+"indicate",
+"signify"
+],
+"ex": "The symbol denotes a dangerous substance."
+},
+{
+"id": "w456",
+"en": "depict",
+"tr": "tasvir etmek",
+"syn": [
+"portray",
+"describe"
+],
+"ex": "The painting depicts a battle."
+},
+{
+"id": "w457",
+"en": "deprive",
+"tr": "yoksun bırakmak",
+"syn": [
+"deny",
+"strip"
+],
+"ex": "Many children are deprived of education."
+},
+{
+"id": "w458",
+"en": "designate",
+"tr": "belirlemek, atamak",
+"syn": [
+"appoint",
+"specify"
+],
+"ex": "The area has been designated a national park."
+},
+{
+"id": "w459",
+"en": "detect",
+"tr": "tespit etmek",
+"syn": [
+"discover",
+"notice"
+],
+"ex": "The test can detect the disease early."
+},
+{
+"id": "w460",
+"en": "deter",
+"tr": "caydırmak",
+"syn": [
+"discourage",
+"prevent"
+],
+"ex": "High taxes deter investment."
+},
+{
+"id": "w461",
+"en": "devastating",
+"tr": "yıkıcı",
+"syn": [
+"destructive",
+"catastrophic"
+],
+"ex": "The storm had a devastating effect on the island."
+},
+{
+"id": "w462",
+"en": "dilemma",
+"tr": "ikilem",
+"syn": [
+"predicament",
+"quandary"
+],
+"ex": "She faced the dilemma of choosing between career and family."
+},
+{
+"id": "w463",
+"en": "dispute",
+"tr": "anlaşmazlık; itiraz etmek",
+"syn": [
+"disagreement",
+"challenge"
+],
+"ex": "The two countries are in a dispute over the border."
+},
+{
+"id": "w464",
+"en": "diverge",
+"tr": "ayrılmak, farklılaşmak",
+"syn": [
+"separate",
+"differ"
+],
+"ex": "Their opinions diverged on this issue."
+},
+{
+"id": "w465",
+"en": "domestic",
+"tr": "yerli, iç; evcil",
+"syn": [
+"internal",
+"household"
+],
+"ex": "Domestic demand has increased."
+},
+{
+"id": "w466",
+"en": "dubious",
+"tr": "şüpheli",
+"syn": [
+"doubtful",
+"questionable"
+],
+"ex": "The claims are dubious."
+},
+{
+"id": "w467",
+"en": "efficient",
+"tr": "verimli",
+"syn": [
+"effective",
+"productive"
+],
+"ex": "LED lights are more energy-efficient."
+},
+{
+"id": "w468",
+"en": "elevate",
+"tr": "yükseltmek",
+"syn": [
+"raise",
+"lift"
+],
+"ex": "Stress can elevate blood pressure."
+},
+{
+"id": "w469",
+"en": "encompass",
+"tr": "kapsamak",
+"syn": [
+"include",
+"cover"
+],
+"ex": "The course encompasses many topics."
+},
+{
+"id": "w470",
+"en": "endorse",
+"tr": "onaylamak, desteklemek",
+"syn": [
+"approve",
+"support"
+],
+"ex": "The plan was endorsed by the committee."
+},
+{
+"id": "w471",
+"en": "enrich",
+"tr": "zenginleştirmek",
+"syn": [
+"enhance",
+"improve"
+],
+"ex": "Travel enriches the mind."
+},
+{
+"id": "w472",
+"en": "erratic",
+"tr": "düzensiz",
+"syn": [
+"irregular",
+"unpredictable"
+],
+"ex": "His behaviour became increasingly erratic."
+},
+{
+"id": "w473",
+"en": "evoke",
+"tr": "uyandırmak, çağrıştırmak",
+"syn": [
+"arouse",
+"elicit"
+],
+"ex": "The music evoked memories of childhood."
+},
+{
+"id": "w474",
+"en": "exempt",
+"tr": "muaf",
+"syn": [
+"free",
+"excused"
+],
+"ex": "Children are exempt from the fee."
+},
+{
+"id": "w475",
+"en": "expedite",
+"tr": "hızlandırmak",
+"syn": [
+"speed up",
+"accelerate"
+],
+"ex": "We will expedite your order."
+},
+{
+"id": "w476",
+"en": "exterminate",
+"tr": "yok etmek",
+"syn": [
+"destroy",
+"eradicate"
+],
+"ex": "They hired someone to exterminate the rats."
+},
+{
+"id": "w477",
+"en": "fertile",
+"tr": "verimli, bereketli",
+"syn": [
+"productive",
+"fruitful"
+],
+"ex": "The valley has fertile soil."
+},
+{
+"id": "w478",
+"en": "forthcoming",
+"tr": "yaklaşan; hazır",
+"syn": [
+"upcoming",
+"available"
+],
+"ex": "The forthcoming elections will be important."
+},
+{
+"id": "w479",
+"en": "fragment",
+"tr": "parça",
+"syn": [
+"piece",
+"part"
+],
+"ex": "Fragments of pottery were found at the site."
+},
+{
+"id": "w480",
+"en": "frequent",
+"tr": "sık",
+"syn": [
+"common",
+"regular"
+],
+"ex": "Floods are frequent in this area."
+},
+{
+"id": "w481",
+"en": "gradual",
+"tr": "aşamalı, kademeli",
+"syn": [
+"steady",
+"progressive"
+],
+"ex": "There has been a gradual improvement."
+},
+{
+"id": "w482",
+"en": "halt",
+"tr": "durmak, durdurmak",
+"syn": [
+"stop",
+"cease"
+],
+"ex": "Production was halted for a week."
+},
+{
+"id": "w483",
+"en": "harsh",
+"tr": "sert, acımasız",
+"syn": [
+"severe",
+"cruel"
+],
+"ex": "They live in a harsh climate."
+},
+{
+"id": "w484",
+"en": "heritage",
+"tr": "miras",
+"syn": [
+"legacy",
+"tradition"
+],
+"ex": "The city is proud of its cultural heritage."
+},
+{
+"id": "w485",
+"en": "hostile",
+"tr": "düşmanca",
+"syn": [
+"unfriendly",
+"aggressive"
+],
+"ex": "The local population was hostile to the plan."
+},
+{
+"id": "w486",
+"en": "immune",
+"tr": "bağışık",
+"syn": [
+"resistant",
+"protected"
+],
+"ex": "Some people are immune to the disease."
+},
+{
+"id": "w487",
+"en": "impartial",
+"tr": "tarafsız",
+"syn": [
+"neutral",
+"unbiased"
+],
+"ex": "A judge must be impartial."
+},
+{
+"id": "w488",
+"en": "incessant",
+"tr": "aralıksız",
+"syn": [
+"constant",
+"continuous"
+],
+"ex": "The incessant noise kept me awake."
+},
+{
+"id": "w489",
+"en": "inconsistent",
+"tr": "tutarsız",
+"syn": [
+"contradictory",
+"incompatible"
+],
+"ex": "His story was inconsistent with the evidence."
+},
+{
+"id": "w490",
+"en": "indigenous",
+"tr": "yerli",
+"syn": [
+"native",
+"aboriginal"
+],
+"ex": "The indigenous people of the region have their own language."
+},
+{
+"id": "w491",
+"en": "ingenious",
+"tr": "zekice, yaratıcı",
+"syn": [
+"clever",
+"inventive"
+],
+"ex": "It was an ingenious solution to the problem."
+},
+{
+"id": "w492",
+"en": "inhabit",
+"tr": "ikamet etmek, yaşamak",
+"syn": [
+"live in",
+"occupy"
+],
+"ex": "Polar bears inhabit the Arctic."
+},
+{
+"id": "w493",
+"en": "intact",
+"tr": "bozulmamış, sağlam",
+"syn": [
+"undamaged",
+"whole"
+],
+"ex": "The vase survived the move intact."
+},
+{
+"id": "w494",
+"en": "intricate",
+"tr": "karmaşık, girift",
+"syn": [
+"complex",
+"complicated"
+],
+"ex": "The carpet has an intricate pattern."
+},
+{
+"id": "w495",
+"en": "irrelevant",
+"tr": "ilgisiz, konu dışı",
+"syn": [
+"unrelated",
+"immaterial"
+],
+"ex": "His comments were irrelevant to the discussion."
+},
+{
+"id": "w496",
+"en": "lucrative",
+"tr": "kârlı, kazançlı",
+"syn": [
+"profitable",
+"rewarding"
+],
+"ex": "Oil is a lucrative business."
+},
+{
+"id": "w497",
+"en": "meticulous",
+"tr": "titiz",
+"syn": [
+"careful",
+"thorough"
+],
+"ex": "She keeps meticulous records."
+},
+{
+"id": "w498",
+"en": "mitigate",
+"tr": "hafifletmek",
+"syn": [
+"alleviate",
+"reduce"
+],
+"ex": "Trees help mitigate the effects of pollution."
+},
+{
+"id": "w499",
+"en": "nourish",
+"tr": "beslemek",
+"syn": [
+"feed",
+"sustain"
+],
+"ex": "Rain nourishes the crops."
+},
+{
+"id": "w500",
+"en": "novel",
+"tr": "yeni, alışılmamış; roman",
+"syn": [
+"new",
+"original"
+],
+"ex": "Researchers proposed a novel approach."
+},
+{
+"id": "w501",
+"en": "obstruct",
+"tr": "engellemek, tıkamak",
+"syn": [
+"block",
+"hinder"
+],
+"ex": "A fallen tree obstructed the road."
+},
+{
+"id": "w502",
+"en": "peculiar",
+"tr": "tuhaf; özgü",
+"syn": [
+"strange",
+"particular"
+],
+"ex": "There was a peculiar smell in the room."
+},
+{
+"id": "w503",
+"en": "perpetual",
+"tr": "sürekli, ebedi",
+"syn": [
+"constant",
+"eternal"
+],
+"ex": "They live in perpetual fear."
+},
+{
+"id": "w504",
+"en": "precaution",
+"tr": "önlem",
+"syn": [
+"safeguard",
+"measure"
+],
+"ex": "Take precautions against fire."
+},
+{
+"id": "w505",
+"en": "predict",
+"tr": "tahmin etmek",
+"syn": [
+"forecast",
+"foresee"
+],
+"ex": "It is impossible to predict the future."
+},
+{
+"id": "w506",
+"en": "preserve",
+"tr": "korumak",
+"syn": [
+"protect",
+"conserve"
+],
+"ex": "We must preserve our natural environment."
+}
+]

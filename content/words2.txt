@@ -1,0 +1,99 @@
+deteriorate|kötüleşmek|worsen;decline|His health deteriorated rapidly after the accident.
+determine|belirlemek, saptamak|decide;establish|Genes partly determine a person's height.
+deviate|sapmak|diverge;depart from|The pilot was forced to deviate from the planned route.
+devote|adamak, ayırmak|dedicate;commit|He devoted most of his time to research.
+diminish|azalmak, azaltmak|decrease;reduce|The pain diminished after a few days.
+discard|atmak, ıskartaya çıkarmak|throw away;dispose of|Old batteries should not be discarded with household waste.
+discern|ayırt etmek, fark etmek|perceive;detect|It was hard to discern any difference between the two samples.
+disclose|açıklamak, ifşa etmek|reveal;make known|The company refused to disclose its profits.
+discrepancy|tutarsızlık, farklılık|inconsistency;difference|There is a discrepancy between the two reports.
+discrete|ayrı, farklı|separate;distinct|The process can be divided into discrete stages.
+disguise|gizlemek, kılık değiştirmek|conceal;mask|She could not disguise her anger.
+dismiss|reddetmek; işten çıkarmak|reject;fire|The judge dismissed the case for lack of evidence.
+disperse|dağıtmak, dağılmak|scatter;spread|The police dispersed the crowd.
+displace|yerinden etmek|dislodge;uproot|Thousands of people were displaced by the floods.
+dispose of|elden çıkarmak, atmak|get rid of;discard|Hazardous waste must be disposed of safely.
+disrupt|bozmak, sekteye uğratmak|interrupt;disturb|The strike disrupted public transport.
+distinct|farklı, belirgin|different;separate|There are two distinct types of the disease.
+distinguish|ayırt etmek|differentiate;tell apart|Some animals cannot distinguish colours.
+distort|çarpıtmak|twist;misrepresent|The media sometimes distort the facts.
+distribute|dağıtmak|hand out;allocate|Food was distributed to the refugees.
+diverse|çeşitli, farklı|varied;various|The city has a diverse population.
+dominant|baskın|leading;prevailing|English has become the dominant language of science.
+drastic|sert, köklü|extreme;radical|The government took drastic measures to reduce spending.
+durable|dayanıklı|long-lasting;sturdy|The bags are made of durable plastic.
+dwindle|azalmak, küçülmek|decrease;shrink|The population of the village has dwindled.
+elaborate|ayrıntılı; ayrıntıya girmek|detailed;expand on|Could you elaborate on your proposal?
+elicit|ortaya çıkarmak, almak (tepki vb.)|evoke;draw out|The question elicited a strong response.
+eliminate|ortadan kaldırmak, elemek|remove;get rid of|The aim is to eliminate poverty by 2030.
+eloquent|etkili konuşan, belagatli|articulate;expressive|She gave an eloquent speech.
+embrace|benimsemek; kucaklamak|adopt;accept|Many companies have embraced new technology.
+emerge|ortaya çıkmak|appear;arise|New evidence has emerged about the causes of the disease.
+emit|yaymak, salmak|release;discharge|Cars emit harmful gases.
+emphasize|vurgulamak|stress;highlight|The report emphasizes the need for reform.
+empirical|deneysel, gözleme dayalı|experimental;observational|There is little empirical evidence to support the theory.
+enable|olanak sağlamak|allow;permit|The internet enables people to work from home.
+encounter|karşılaşmak|come across;meet|Researchers encountered several problems.
+endanger|tehlikeye atmak|threaten;jeopardize|Pollution endangers marine life.
+endeavour|çaba, girişim|effort;attempt|Scientific research is a collective endeavour.
+endure|katlanmak, dayanmak|tolerate;bear|The prisoners endured terrible conditions.
+enhance|geliştirmek, artırmak|improve;increase|Music can enhance concentration.
+enormous|muazzam, çok büyük|huge;immense|The project was an enormous success.
+ensure|sağlamak, garanti etmek|guarantee;make sure|Please ensure that all doors are locked.
+entail|gerektirmek|involve;require|The job entails a lot of travelling.
+enterprise|girişim, işletme|venture;business|Small enterprises create most new jobs.
+entire|bütün, tüm|whole;complete|The entire village was destroyed.
+equivalent|eşdeğer|equal;comparable|A kilometre is roughly equivalent to 0.6 miles.
+eradicate|kökünü kazımak|eliminate;wipe out|Smallpox was eradicated in 1980.
+erode|aşınmak, aşındırmak|wear away;undermine|Wind and water erode the rocks.
+essential|gerekli, temel|vital;crucial|Water is essential for life.
+establish|kurmak; kanıtlamak|found;prove|The university was established in 1850.
+estimate|tahmin etmek|calculate;assess|It is estimated that 10 million people are affected.
+evaluate|değerlendirmek|assess;appraise|We need to evaluate the results carefully.
+eventually|sonunda|finally;ultimately|He eventually agreed to our proposal.
+evident|açık, belli|obvious;clear|It was evident that she was nervous.
+evolve|evrimleşmek, gelişmek|develop;progress|Birds evolved from dinosaurs.
+exaggerate|abartmak|overstate;magnify|The dangers of the drug have been exaggerated.
+exceed|aşmak|surpass;go beyond|The cost must not exceed 100 dollars.
+excessive|aşırı|extreme;undue|Excessive drinking damages the liver.
+exclude|hariç tutmak, dışlamak|omit;leave out|Children were excluded from the study.
+exhaust|tüketmek; yormak|use up;tire|We have exhausted all the possibilities.
+exhibit|sergilemek, göstermek|display;show|Patients exhibited symptoms of the disease.
+expand|genişlemek, genişletmek|enlarge;extend|The company plans to expand into Asia.
+explicit|açık, net|clear;direct|He gave explicit instructions.
+exploit|sömürmek, faydalanmak|take advantage of;utilize|Workers were exploited by their employers.
+expose|maruz bırakmak; ortaya çıkarmak|subject;reveal|Workers were exposed to dangerous chemicals.
+extinct|soyu tükenmiş|vanished;died out|Dinosaurs became extinct millions of years ago.
+extract|çıkarmak, elde etmek|remove;obtain|Oil is extracted from the seeds.
+facilitate|kolaylaştırmak|ease;assist|New technology facilitates communication.
+feasible|yapılabilir, uygulanabilir|possible;viable|The plan is technically feasible.
+flaw|kusur|defect;fault|There is a serious flaw in the argument.
+flourish|gelişmek, serpilmek|thrive;prosper|Trade flourished in the region.
+fluctuate|dalgalanmak|vary;change|Prices fluctuate according to demand.
+foster|beslemek, teşvik etmek|encourage;promote|The programme aims to foster creativity.
+fragile|kırılgan|delicate;frail|The economy is still fragile.
+fundamental|temel|basic;essential|There is a fundamental difference between the two approaches.
+generate|üretmek, oluşturmak|produce;create|Wind farms generate electricity.
+genuine|gerçek, samimi|authentic;sincere|He showed genuine interest in the project.
+grant|vermek, bahşetmek; burs|give;award|The government granted them permission.
+hamper|engellemek|hinder;impede|Bad weather hampered the rescue efforts.
+hazardous|tehlikeli|dangerous;risky|Hazardous chemicals must be stored carefully.
+hinder|engel olmak|obstruct;impede|Lack of funds hindered progress.
+hypothesis|hipotez|theory;assumption|The data support the hypothesis.
+identical|aynı, özdeş|the same;alike|Identical twins share the same genes.
+ignore|görmezden gelmek|disregard;overlook|We cannot ignore the warning signs.
+illustrate|örneklerle açıklamak|demonstrate;exemplify|The graph illustrates the rise in prices.
+imitate|taklit etmek|copy;mimic|Children imitate their parents.
+immense|muazzam|enormous;huge|The project was of immense importance.
+impact|etki|effect;influence|Technology has had a huge impact on education.
+impair|zayıflatmak, bozmak|damage;weaken|Alcohol impairs judgment.
+implement|uygulamak|carry out;execute|The new policy will be implemented next year.
+implication|sonuç, ima|consequence;suggestion|The study has important implications for public health.
+imply|ima etmek|suggest;indicate|His silence implied agreement.
+impose|dayatmak, uygulamak|enforce;levy|The government imposed a tax on sugar.
+inadequate|yetersiz|insufficient;deficient|The facilities are inadequate for the number of students.
+incentive|teşvik|motivation;encouragement|Tax incentives encourage investment.
+incidence|görülme sıklığı|frequency;rate|The incidence of heart disease has fallen.
+incline|eğilimli olmak|tend;be disposed|I am inclined to agree with you.
+incorporate|dahil etmek, içermek|include;integrate|The design incorporates many new features.
+indicate|göstermek, işaret etmek|show;point to|Studies indicate that smoking causes cancer.
