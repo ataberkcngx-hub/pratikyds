@@ -1,99 +1,99 @@
-indispensable|vazgeçilmez|essential;vital|Computers have become indispensable in modern offices.
-induce|neden olmak, teşvik etmek|cause;bring about|Certain drugs can induce sleep.
-inevitable|kaçınılmaz|unavoidable;certain|Conflict between the two groups seemed inevitable.
-infer|sonuç çıkarmak|deduce;conclude|From the data we can infer that the trend will continue.
-inherent|doğasında olan|intrinsic;innate|There are risks inherent in any surgery.
-inhibit|engellemek, bastırmak|restrain;suppress|The drug inhibits the growth of bacteria.
-initial|ilk, başlangıçtaki|first;early|The initial results were disappointing.
-initiate|başlatmak|begin;launch|The government initiated a series of reforms.
-innovative|yenilikçi|original;inventive|The company is known for its innovative products.
-inspect|denetlemek|examine;check|Officials inspect restaurants regularly.
-install|kurmak, yerleştirmek|set up;fit|Solar panels were installed on the roof.
-instance|örnek, durum|example;case|In some instances, the treatment failed.
-integrate|bütünleştirmek|combine;incorporate|Immigrants need help to integrate into society.
-intense|yoğun, şiddetli|extreme;severe|The athletes underwent intense training.
-interfere|müdahale etmek; engellemek|intervene;hinder|Noise can interfere with sleep.
-interpret|yorumlamak|explain;construe|The results can be interpreted in different ways.
-intervene|müdahale etmek|interfere;step in|The government intervened to stop the strike.
-intrinsic|esas, yapısında olan|inherent;essential|The painting has little intrinsic value.
-invaluable|paha biçilmez|priceless;precious|Her advice was invaluable.
-invariably|her zaman, değişmez şekilde|always;without exception|The disease is invariably fatal if untreated.
-investigate|araştırmak, soruşturmak|examine;explore|Police are investigating the cause of the fire.
-isolate|ayırmak, yalıtmak|separate;segregate|Patients with the virus were isolated.
-justify|haklı çıkarmak|defend;vindicate|Nothing can justify violence.
-launch|başlatmak; fırlatmak|start;initiate|The company launched a new product.
-legitimate|meşru, yasal|legal;lawful|They had a legitimate reason for being late.
-likewise|aynı şekilde|similarly;in the same way|Prices rose sharply; likewise, wages increased.
-linger|uzun süre kalmak|persist;remain|The smell of smoke lingered in the room.
-maintain|sürdürmek; iddia etmek|preserve;claim|It is important to maintain a healthy weight.
-manipulate|yönlendirmek, manipüle etmek|control;influence|Advertisers manipulate consumers' emotions.
-massive|devasa|huge;enormous|The earthquake caused massive damage.
-mature|olgun; olgunlaşmak|adult;develop|She is very mature for her age.
-mechanism|mekanizma|process;system|The body has mechanisms to fight infection.
-mediate|arabuluculuk yapmak|negotiate;arbitrate|The UN mediated between the two countries.
-merely|sadece, yalnızca|only;simply|It was merely a suggestion.
-migrate|göç etmek|move;relocate|Birds migrate south in winter.
-minimize|en aza indirmek|reduce;lessen|We must minimize the risk of infection.
-moderate|ılımlı, orta; hafifletmek|reasonable;temper|Moderate exercise is good for the heart.
-modify|değiştirmek|alter;adjust|The plants have been genetically modified.
-monitor|izlemek|observe;track|Doctors monitored the patient closely.
-mutual|karşılıklı|reciprocal;shared|The agreement was based on mutual trust.
-negligible|önemsiz, ihmal edilebilir|insignificant;trivial|The difference in cost is negligible.
-neglect|ihmal etmek|disregard;overlook|The building has been neglected for years.
-nevertheless|yine de|however;nonetheless|The task was difficult; nevertheless, they completed it.
-notable|kayda değer|remarkable;noteworthy|The city is notable for its architecture.
-notion|kavram, fikir|idea;concept|The notion that money brings happiness is questionable.
-notwithstanding|-e rağmen|despite;in spite of|Notwithstanding the bad weather, the event was a success.
-numerous|çok sayıda|many;countless|Numerous studies have confirmed these results.
-objective|nesnel; amaç|impartial;goal|Scientists try to be objective.
-obligatory|zorunlu|compulsory;mandatory|Military service is obligatory in some countries.
-obscure|belirsiz, anlaşılmaz; gizlemek|unclear;conceal|The origins of the custom are obscure.
-observe|gözlemlemek|watch;notice|Scientists observed the behaviour of the animals.
-obsolete|modası geçmiş, eskimiş|outdated;out of date|Typewriters are now obsolete.
-obstacle|engel|barrier;hindrance|Lack of money is the main obstacle.
-obtain|elde etmek|acquire;get|Further information can be obtained from the office.
-obvious|açık, belli|evident;clear|The answer is obvious.
-occur|meydana gelmek|happen;take place|Earthquakes occur frequently in this region.
-offset|dengelemek, telafi etmek|counterbalance;compensate for|Higher prices were offset by better quality.
-ongoing|süregelen|continuing;current|The investigation is ongoing.
-optimal|en uygun|best;ideal|The optimal temperature for growth is 25°C.
-originate|ortaya çıkmak, kaynaklanmak|arise;stem from|The disease originated in Africa.
-outcome|sonuç|result;consequence|The outcome of the election was uncertain.
-outstanding|olağanüstü; ödenmemiş|excellent;unpaid|She is an outstanding student.
-overcome|üstesinden gelmek|surmount;conquer|He overcame many difficulties.
-overlook|gözden kaçırmak|miss;neglect|The report overlooks several important facts.
-overwhelming|ezici, çok büyük|enormous;crushing|The evidence is overwhelming.
-paradox|çelişki, paradoks|contradiction;inconsistency|It is a paradox that such a rich country has so many poor people.
-parallel|paralel, benzer|similar;analogous|There are parallels between the two cases.
-particle|parçacık|fragment;speck|Dust particles can cause allergies.
-perceive|algılamak|notice;regard|Children perceive the world differently.
-permanent|kalıcı|lasting;enduring|The injury caused permanent damage.
-persist|sürmek, ısrar etmek|continue;persevere|If symptoms persist, consult a doctor.
-perspective|bakış açısı|viewpoint;outlook|Try to see the problem from a different perspective.
-pervasive|yaygın, her yere yayılmış|widespread;prevalent|Corruption is pervasive in the system.
-phenomenon|olgu, fenomen|occurrence;event|Global warming is a worldwide phenomenon.
-plausible|akla yatkın|reasonable;credible|There is a plausible explanation for the results.
-portray|tasvir etmek|depict;represent|The film portrays life in a small village.
-pose|oluşturmak (tehdit vb.)|present;constitute|Pollution poses a serious threat to health.
-potential|potansiyel, olası|possible;prospective|The drug has potential side effects.
-precede|önce gelmek|come before;go before|Lightning precedes thunder.
-precise|kesin, tam|exact;accurate|We need precise measurements.
-predominant|baskın, ağır basan|main;prevailing|Rice is the predominant crop in the region.
-preliminary|ön, hazırlık niteliğinde|initial;introductory|Preliminary results look promising.
-presume|varsaymak|assume;suppose|I presume you have heard the news.
-prevalent|yaygın|widespread;common|The disease is prevalent in tropical areas.
-primarily|esas olarak|mainly;chiefly|The book is primarily about history.
-principal|başlıca, ana|main;chief|The principal cause of death is heart disease.
-prior to|-den önce|before;preceding|Prior to the meeting, we checked the data.
-proceed|devam etmek, ilerlemek|continue;go on|Work will proceed as planned.
-profound|derin|deep;intense|The war had a profound effect on him.
-prohibit|yasaklamak|ban;forbid|Smoking is prohibited in public buildings.
-prominent|önemli, ünlü; belirgin|eminent;noticeable|She is a prominent scientist.
-promote|teşvik etmek; terfi ettirmek|encourage;advance|The campaign promotes healthy eating.
-prone to|-e yatkın|liable to;inclined to|Older people are more prone to injury.
-proportion|oran|ratio;share|A large proportion of the population is young.
-prospect|olasılık, beklenti|possibility;outlook|There is little prospect of improvement.
-provoke|kışkırtmak, neden olmak|cause;trigger|The decision provoked widespread anger.
-pursue|peşinden koşmak, sürdürmek|follow;seek|She decided to pursue a career in medicine.
-radical|köklü, radikal|fundamental;drastic|The system needs radical reform.
-random|rastgele|arbitrary;haphazard|Participants were selected at random.
+w200|indispensable|vazgeçilmez|essential;vital|Computers have become indispensable in modern offices.
+w201|induce|neden olmak, teşvik etmek|cause;bring about|Certain drugs can induce sleep.
+w202|inevitable|kaçınılmaz|unavoidable;certain|Conflict between the two groups seemed inevitable.
+w203|infer|sonuç çıkarmak|deduce;conclude|From the data we can infer that the trend will continue.
+w204|inherent|doğasında olan|intrinsic;innate|There are risks inherent in any surgery.
+w205|inhibit|engellemek, bastırmak|restrain;suppress|The drug inhibits the growth of bacteria.
+w206|initial|ilk, başlangıçtaki|first;early|The initial results were disappointing.
+w207|initiate|başlatmak|begin;launch|The government initiated a series of reforms.
+w208|innovative|yenilikçi|original;inventive|The company is known for its innovative products.
+w209|inspect|denetlemek|examine;check|Officials inspect restaurants regularly.
+w210|install|kurmak, yerleştirmek|set up;fit|Solar panels were installed on the roof.
+w211|instance|örnek, durum|example;case|In some instances, the treatment failed.
+w212|integrate|bütünleştirmek|combine;incorporate|Immigrants need help to integrate into society.
+w213|intense|yoğun, şiddetli|extreme;severe|The athletes underwent intense training.
+w214|interfere|müdahale etmek; engellemek|intervene;hinder|Noise can interfere with sleep.
+w215|interpret|yorumlamak|explain;construe|The results can be interpreted in different ways.
+w216|intervene|müdahale etmek|interfere;step in|The government intervened to stop the strike.
+w217|intrinsic|esas, yapısında olan|inherent;essential|The painting has little intrinsic value.
+w218|invaluable|paha biçilmez|priceless;precious|Her advice was invaluable.
+w219|invariably|her zaman, değişmez şekilde|always;without exception|The disease is invariably fatal if untreated.
+w220|investigate|araştırmak, soruşturmak|examine;explore|Police are investigating the cause of the fire.
+w221|isolate|ayırmak, yalıtmak|separate;segregate|Patients with the virus were isolated.
+w222|justify|haklı çıkarmak|defend;vindicate|Nothing can justify violence.
+w223|launch|başlatmak; fırlatmak|start;initiate|The company launched a new product.
+w224|legitimate|meşru, yasal|legal;lawful|They had a legitimate reason for being late.
+w225|likewise|aynı şekilde|similarly;in the same way|Prices rose sharply; likewise, wages increased.
+w226|linger|uzun süre kalmak|persist;remain|The smell of smoke lingered in the room.
+w227|maintain|sürdürmek; iddia etmek|preserve;claim|It is important to maintain a healthy weight.
+w228|manipulate|yönlendirmek, manipüle etmek|control;influence|Advertisers manipulate consumers' emotions.
+w229|massive|devasa|huge;enormous|The earthquake caused massive damage.
+w230|mature|olgun; olgunlaşmak|adult;develop|She is very mature for her age.
+w231|mechanism|mekanizma|process;system|The body has mechanisms to fight infection.
+w232|mediate|arabuluculuk yapmak|negotiate;arbitrate|The UN mediated between the two countries.
+w233|merely|sadece, yalnızca|only;simply|It was merely a suggestion.
+w234|migrate|göç etmek|move;relocate|Birds migrate south in winter.
+w235|minimize|en aza indirmek|reduce;lessen|We must minimize the risk of infection.
+w236|moderate|ılımlı, orta; hafifletmek|reasonable;temper|Moderate exercise is good for the heart.
+w237|modify|değiştirmek|alter;adjust|The plants have been genetically modified.
+w238|monitor|izlemek|observe;track|Doctors monitored the patient closely.
+w239|mutual|karşılıklı|reciprocal;shared|The agreement was based on mutual trust.
+w240|negligible|önemsiz, ihmal edilebilir|insignificant;trivial|The difference in cost is negligible.
+w241|neglect|ihmal etmek|disregard;overlook|The building has been neglected for years.
+w242|nevertheless|yine de|however;nonetheless|The task was difficult; nevertheless, they completed it.
+w243|notable|kayda değer|remarkable;noteworthy|The city is notable for its architecture.
+w244|notion|kavram, fikir|idea;concept|The notion that money brings happiness is questionable.
+w245|notwithstanding|-e rağmen|despite;in spite of|Notwithstanding the bad weather, the event was a success.
+w246|numerous|çok sayıda|many;countless|Numerous studies have confirmed these results.
+w247|objective|nesnel; amaç|impartial;goal|Scientists try to be objective.
+w248|obligatory|zorunlu|compulsory;mandatory|Military service is obligatory in some countries.
+w249|obscure|belirsiz, anlaşılmaz; gizlemek|unclear;conceal|The origins of the custom are obscure.
+w250|observe|gözlemlemek|watch;notice|Scientists observed the behaviour of the animals.
+w251|obsolete|modası geçmiş, eskimiş|outdated;out of date|Typewriters are now obsolete.
+w252|obstacle|engel|barrier;hindrance|Lack of money is the main obstacle.
+w253|obtain|elde etmek|acquire;get|Further information can be obtained from the office.
+w254|obvious|açık, belli|evident;clear|The answer is obvious.
+w255|occur|meydana gelmek|happen;take place|Earthquakes occur frequently in this region.
+w256|offset|dengelemek, telafi etmek|counterbalance;compensate for|Higher prices were offset by better quality.
+w257|ongoing|süregelen|continuing;current|The investigation is ongoing.
+w258|optimal|en uygun|best;ideal|The optimal temperature for growth is 25°C.
+w259|originate|ortaya çıkmak, kaynaklanmak|arise;stem from|The disease originated in Africa.
+w260|outcome|sonuç|result;consequence|The outcome of the election was uncertain.
+w261|outstanding|olağanüstü; ödenmemiş|excellent;unpaid|She is an outstanding student.
+w262|overcome|üstesinden gelmek|surmount;conquer|He overcame many difficulties.
+w263|overlook|gözden kaçırmak|miss;neglect|The report overlooks several important facts.
+w264|overwhelming|ezici, çok büyük|enormous;crushing|The evidence is overwhelming.
+w265|paradox|çelişki, paradoks|contradiction;inconsistency|It is a paradox that such a rich country has so many poor people.
+w266|parallel|paralel, benzer|similar;analogous|There are parallels between the two cases.
+w267|particle|parçacık|fragment;speck|Dust particles can cause allergies.
+w268|perceive|algılamak|notice;regard|Children perceive the world differently.
+w269|permanent|kalıcı|lasting;enduring|The injury caused permanent damage.
+w270|persist|sürmek, ısrar etmek|continue;persevere|If symptoms persist, consult a doctor.
+w271|perspective|bakış açısı|viewpoint;outlook|Try to see the problem from a different perspective.
+w272|pervasive|yaygın, her yere yayılmış|widespread;prevalent|Corruption is pervasive in the system.
+w273|phenomenon|olgu, fenomen|occurrence;event|Global warming is a worldwide phenomenon.
+w274|plausible|akla yatkın|reasonable;credible|There is a plausible explanation for the results.
+w275|portray|tasvir etmek|depict;represent|The film portrays life in a small village.
+w276|pose|oluşturmak (tehdit vb.)|present;constitute|Pollution poses a serious threat to health.
+w277|potential|potansiyel, olası|possible;prospective|The drug has potential side effects.
+w278|precede|önce gelmek|come before;go before|Lightning precedes thunder.
+w279|precise|kesin, tam|exact;accurate|We need precise measurements.
+w280|predominant|baskın, ağır basan|main;prevailing|Rice is the predominant crop in the region.
+w281|preliminary|ön, hazırlık niteliğinde|initial;introductory|Preliminary results look promising.
+w282|presume|varsaymak|assume;suppose|I presume you have heard the news.
+w283|prevalent|yaygın|widespread;common|The disease is prevalent in tropical areas.
+w284|primarily|esas olarak|mainly;chiefly|The book is primarily about history.
+w285|principal|başlıca, ana|main;chief|The principal cause of death is heart disease.
+w286|prior to|-den önce|before;preceding|Prior to the meeting, we checked the data.
+w287|proceed|devam etmek, ilerlemek|continue;go on|Work will proceed as planned.
+w288|profound|derin|deep;intense|The war had a profound effect on him.
+w289|prohibit|yasaklamak|ban;forbid|Smoking is prohibited in public buildings.
+w290|prominent|önemli, ünlü; belirgin|eminent;noticeable|She is a prominent scientist.
+w291|promote|teşvik etmek; terfi ettirmek|encourage;advance|The campaign promotes healthy eating.
+w292|prone to|-e yatkın|liable to;inclined to|Older people are more prone to injury.
+w293|proportion|oran|ratio;share|A large proportion of the population is young.
+w294|prospect|olasılık, beklenti|possibility;outlook|There is little prospect of improvement.
+w295|provoke|kışkırtmak, neden olmak|cause;trigger|The decision provoked widespread anger.
+w296|pursue|peşinden koşmak, sürdürmek|follow;seek|She decided to pursue a career in medicine.
+w297|radical|köklü, radikal|fundamental;drastic|The system needs radical reform.
+w298|random|rastgele|arbitrary;haphazard|Participants were selected at random.

@@ -1,5 +1,5 @@
 // İlerleme kaydı: önce cihaz (localStorage), mümkünse Claude hesabı (db).
-const K = { cards: 'yds1:cards', answers: 'yds1:answers', meta: 'yds1:meta', userWords: 'yds1:userWords' };
+const K = { cards: 'yds1:cards', answers: 'yds1:answers', meta: 'yds1:meta', userWords: 'yds1:userWords', deleted: 'yds1:deletedUserWords' };
 const emptyMeta = () => ({ streak: 0, lastStudy: null, newDone: { date: null, count: 0 } });
 
 function readLs(ls, key, fallback) {
@@ -43,8 +43,10 @@ export function createStore({ getDb, ls, timeoutMs = 10000 }) {
       answers: readLs(ls, K.answers, []),
       meta: readLs(ls, K.meta, emptyMeta()),
       userWords: readLs(ls, K.userWords, []),
+      deleted: readLs(ls, K.deleted, []),
     };
     let source = ok ? 'local' : 'memory';
+    const pendingDeletes = [];
     try {
       const got = await withTimeout(loadRemote(), timeoutMs);
       if (got) {
@@ -58,7 +60,8 @@ export function createStore({ getDb, ls, timeoutMs = 10000 }) {
           } else if (id.startsWith('ans-')) {
             for (const a of v.list || []) if (!seen.has(answerKey(a))) { seen.add(answerKey(a)); local.answers.push({ ...a }); }
           } else if (id.startsWith('uw-')) {
-            if (!uw.has(v.id)) uw.set(v.id, { ...v });
+            if (local.deleted.includes(v.id)) pendingDeletes.push(v.id);
+            else if (!uw.has(v.id)) uw.set(v.id, { ...v });
           } else if (id === 'meta') {
             if ((v.lastStudy || '') > (local.meta.lastStudy || '')) local.meta = structuredClone(v);
           }
@@ -66,6 +69,7 @@ export function createStore({ getDb, ls, timeoutMs = 10000 }) {
         local.userWords = [...uw.values()];
         local.answers.sort((a, b) => (a.t ?? 0) - (b.t ?? 0));
         for (const k of Object.keys(K)) writeLs(ls, K[k], local[k]);
+        for (const wid of pendingDeletes) remoteWrite('uw-' + wid, ref => ref.delete());
       }
     } catch { remote = null; }
     state = local;
@@ -88,6 +92,7 @@ export function createStore({ getDb, ls, timeoutMs = 10000 }) {
     remoteWrite('meta', ref => ref.set(meta));
   }
   function putUserWord(w) {
+    if (state.deleted.includes(w.id)) { state.deleted = state.deleted.filter(x => x !== w.id); writeLs(ls, K.deleted, state.deleted); }
     state.userWords = [...state.userWords.filter(x => x.id !== w.id), w];
     writeLs(ls, K.userWords, state.userWords);
     remoteWrite('uw-' + w.id, ref => ref.set(w));
@@ -95,6 +100,8 @@ export function createStore({ getDb, ls, timeoutMs = 10000 }) {
   function deleteUserWord(id) {
     state.userWords = state.userWords.filter(x => x.id !== id);
     writeLs(ls, K.userWords, state.userWords);
+    state.deleted = [...state.deleted.filter(x => x !== id), id];
+    writeLs(ls, K.deleted, state.deleted);
     remoteWrite('uw-' + id, ref => ref.delete());
   }
   return { load, putCard, addAnswer, putMeta, putUserWord, deleteUserWord };

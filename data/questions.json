@@ -439,13 +439,13 @@
 "stem": "The author ---- that social media has made people more isolated, although many critics disagree with this view.",
 "options": [
 "asserts",
-"denies",
+"inquires",
 "conceals",
 "overlooks",
 "neglects"
 ],
 "answer": 0,
-"exp": "\"critics disagree\" yazarın bir iddiada bulunduğunu gösterir: asserts (ileri sürmek)."
+"exp": "\"critics disagree\" yazarın bir iddiada bulunduğunu gösterir: asserts (ileri sürmek). \"inquires\" (sormak) \"that\" cümlesiyle bu anlamı vermez."
 },
 {
 "id": "q033",
@@ -776,7 +776,7 @@
 "options": [
 "reproduce",
 "reject",
-"refute",
+"remind",
 "reverse",
 "restrict"
 ],
@@ -1500,16 +1500,16 @@
 {
 "id": "q108",
 "type": "gramer-baglac",
-"stem": "---- the economy improves, unemployment is likely to remain high.",
+"stem": "Unemployment is likely to remain high ---- the economy starts to improve.",
 "options": [
-"Until",
-"Because",
-"Although",
-"As if",
-"So that"
+"until",
+"because",
+"so that",
+"as if",
+"in case"
 ],
 "answer": 0,
-"exp": "\"Until the economy improves\" (ekonomi düzelene kadar) işsizlik yüksek kalacak."
+"exp": "\"until\" (-e kadar): ekonomi düzelmeye başlayana kadar işsizlik yüksek kalacak. \"because\", \"so that\", \"in case\" ve \"as if\" anlamı bozar."
 },
 {
 "id": "q109",

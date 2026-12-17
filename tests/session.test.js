@@ -44,3 +44,10 @@ test('streak: same day unchanged, yesterday +1, gap resets, first study 1', () =
   const first = updateStreak({ streak: 0, lastStudy: null, newDone: { date: null, count: 0 } }, T);
   assert.equal(first.streak, 1); assert.equal(first.lastStudy, T);
 });
+
+import { newLimitFor } from '../src/session.js';
+test('extra words work again after an extra session', () => {
+  assert.equal(newLimitFor(0, 20, 0), 20);
+  assert.equal(newLimitFor(20, 20, 10), 30);
+  assert.equal(newLimitFor(30, 20, 10), 40);
+});

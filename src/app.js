@@ -1,6 +1,6 @@
 // YDS Çalışma — arayüz. Görünümler hash ile: #home #cards #quiz #wrong #stats #add
 import { newCard, schedule, addDays } from './srs.js';
-import { localToday, buildQueue, updateStreak } from './session.js';
+import { localToday, buildQueue, updateStreak, newLimitFor } from './session.js';
 import { shuffleQuestion, pickQuestions, wrongIds, accuracyByType, LETTERS, mulberry32 } from './quiz.js';
 import { createStore } from './store.js';
 
@@ -50,7 +50,7 @@ function touchMeta(isNew) {
 }
 
 function todayQueue(extra = 0) {
-  return buildQueue(allWords(), S.cards, localToday(), NEW_LIMIT + extra, newDoneToday());
+  return buildQueue(allWords(), S.cards, localToday(), newLimitFor(newDoneToday(), NEW_LIMIT, extra), newDoneToday());
 }
 
 // ---------- Ana sayfa ----------
@@ -92,6 +92,13 @@ function viewCards() {
   if (!session) session = { ids: todayQueue(), i: 0, shown: false, label: 'Bugünkü kartlar', done: 0 };
   const byId = Object.fromEntries(allWords().map(w => [w.id, w]));
   session.ids = session.ids.filter(id => byId[id]);
+  if (!session.ids.length) {
+    $view.innerHTML = `<h1>Bugünlük bitti</h1><p>Bugün çalışılacak kart kalmadı. Yarın tekrar zamanı gelen kelimeler hazır olacak.</p>
+      <button class="primary" id="extra">Ekstra 10 kelime</button>`;
+    session = null;
+    document.getElementById('extra').addEventListener('click', () => startCards(todayQueue(10)));
+    return;
+  }
   if (session.i >= session.ids.length) {
     $view.innerHTML = `<h1>Tebrikler!</h1><p>${session.done} kart çalıştın.</p>
       <div class="row"><a class="btn" href="#home">Ana sayfa</a><a class="btn" href="#quiz">Test çöz</a></div>`;

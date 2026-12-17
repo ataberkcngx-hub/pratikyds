@@ -96,3 +96,16 @@ test('day doc keeps every answer of that day', async () => {
   await flush();
   assert.equal(db.docs.get('data/users/u1/ans-2026-12-17').list.length, 2);
 });
+
+test('a user word deleted while db was unreachable does not come back', async () => {
+  const ls = fakeLs(); const db = fakeDb();
+  db.docs.set('data/users/u1/uw-u-1', { id: 'u-1', en: 'x', tr: 'y', user: true });
+  const offline = createStore({ getDb: async () => null, ls });
+  await offline.load();
+  offline.putUserWord({ id: 'u-1', en: 'x', tr: 'y', user: true });
+  offline.deleteUserWord('u-1');
+  const online = createStore({ getDb: async () => ({ db, uid: 'u1' }), ls });
+  const st = await online.load(); await flush();
+  assert.deepEqual(st.userWords, []);
+  assert.ok(!db.docs.has('data/users/u1/uw-u-1'), 'remote copy removed');
+});

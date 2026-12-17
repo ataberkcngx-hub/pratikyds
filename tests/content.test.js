@@ -36,3 +36,9 @@ test('questions: well formed', () => {
     assert.ok(q.exp && q.exp.length > 10, q.id + ' exp');
   }
 });
+
+test('content source lines carry their own stable ids', () => {
+  const src = f => readFileSync(new URL('../content/' + f, import.meta.url), 'utf8').split('\n').filter(Boolean);
+  for (const f of ['words1.txt', 'words2.txt', 'words3.txt', 'words4.txt', 'words5.txt']) for (const l of src(f)) assert.match(l, /^w\d{3,4}\|/, f + ': ' + l.slice(0, 30));
+  for (const f of ['q-kelime1.txt', 'q-kelime2.txt', 'q-zaman.txt', 'q-baglac.txt', 'q-edat.txt', 'q-diger.txt']) for (const l of src(f)) assert.match(l, /^q\d{3}\|/, f + ': ' + l.slice(0, 30));
+});

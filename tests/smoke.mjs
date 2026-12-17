@@ -54,6 +54,18 @@ try {
     const w = await page.evaluate(() => document.documentElement.scrollWidth);
     assert.ok(w <= 360, `${v} is ${w}px wide`);
   }
+  // Bugünlük kotası dolmuşken Kartlar sekmesi "Bugünlük bitti" demeli ve ekstra iki kez çalışmalı
+  await page.evaluate(() => {
+    const d = new Date(), p = n => String(n).padStart(2, '0');
+    const t = `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+    localStorage.setItem('yds1:meta', JSON.stringify({ streak: 1, lastStudy: t, newDone: { date: t, count: 30 } }));
+    localStorage.setItem('yds1:cards', '{}');
+  });
+  await page.goto(base + '#home'); await page.reload();
+  await page.goto(base + '#cards');
+  assert.match(await page.locator('main').textContent(), /Bugünlük bitti/);
+  await page.getByRole('button', { name: 'Ekstra 10 kelime' }).click();
+  assert.match(await page.locator('#progress').textContent(), /0 \/ 10/);
   assert.deepEqual(errors, []);
   console.log('SMOKE OK');
 } finally { await browser.close(); server.close(); }

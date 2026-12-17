@@ -1,97 +1,97 @@
-rational|akılcı, mantıklı|logical;reasonable|There must be a rational explanation.
-readily|kolayca, hemen|easily;willingly|The information is readily available online.
-recover|iyileşmek; geri kazanmak|recuperate;regain|She recovered quickly from the operation.
-reduce|azaltmak|decrease;cut|We must reduce carbon emissions.
-refine|arıtmak, inceltmek|purify;improve|Oil is refined to produce petrol.
-reinforce|güçlendirmek|strengthen;support|The results reinforce our earlier findings.
-reject|reddetmek|refuse;turn down|The proposal was rejected by the board.
-release|serbest bırakmak, yaymak|free;emit|The factory releases waste into the river.
-relevant|ilgili, konuyla ilgili|pertinent;related|Please include all relevant information.
-reliable|güvenilir|dependable;trustworthy|We need reliable data.
-reluctant|isteksiz|unwilling;hesitant|He was reluctant to admit his mistake.
-rely on|-e güvenmek, dayanmak|depend on;count on|Many people rely on public transport.
-remarkable|dikkate değer, olağanüstü|extraordinary;notable|She made a remarkable recovery.
-remedy|çare, ilaç|cure;solution|There is no simple remedy for unemployment.
-render|kılmak, hale getirmek|make;cause to be|The injury rendered him unable to walk.
-replace|yerine koymak|substitute;supersede|Robots are replacing workers in many factories.
-represent|temsil etmek|stand for;symbolize|The red line represents the temperature.
-reproduce|üremek; çoğaltmak|breed;copy|Some plants reproduce without seeds.
-require|gerektirmek|need;demand|The job requires good communication skills.
-resemble|benzemek|look like;be similar to|She closely resembles her mother.
-reside|ikamet etmek|live;dwell|He resides in Istanbul.
-resilient|dirençli, çabuk toparlanan|tough;adaptable|Children are often more resilient than adults.
-resolve|çözmek; karar vermek|solve;settle|The dispute was resolved peacefully.
-restore|onarmak, eski haline getirmek|repair;renovate|The old church has been restored.
-restrict|kısıtlamak|limit;confine|The new law restricts the sale of alcohol.
-retain|elinde tutmak, korumak|keep;preserve|The soil retains water well.
-reveal|ortaya çıkarmak|disclose;expose|The survey revealed some interesting facts.
-reverse|tersine çevirmek|invert;undo|The court reversed its earlier decision.
-rigid|katı, esnek olmayan|stiff;inflexible|The rules are too rigid.
-robust|sağlam, güçlü|strong;sturdy|The economy remains robust.
-rudimentary|temel, ilkel|basic;elementary|He has only a rudimentary knowledge of French.
-scarce|kıt, az bulunur|rare;insufficient|Water is scarce in the desert.
-scrutiny|dikkatli inceleme|examination;inspection|The plan came under close scrutiny.
-seek|aramak, peşinde olmak|look for;pursue|Many refugees seek asylum in Europe.
-segregate|ayırmak|separate;isolate|Waste should be segregated for recycling.
-severe|şiddetli, ciddi|serious;harsh|The region suffered a severe drought.
-shift|değişim; kaydırmak|change;move|There has been a shift in public opinion.
-significant|önemli, anlamlı|important;considerable|There was a significant increase in sales.
-simulate|benzetimini yapmak|imitate;replicate|The computer simulates real driving conditions.
-simultaneously|aynı anda|at the same time;concurrently|The two events occurred simultaneously.
-sole|tek, yegâne|only;single|He was the sole survivor of the crash.
-sophisticated|gelişmiş, karmaşık|advanced;complex|The equipment is highly sophisticated.
-sparse|seyrek|scattered;scanty|The population is sparse in mountain areas.
-spontaneous|kendiliğinden, doğal|unplanned;impulsive|The audience burst into spontaneous applause.
-stable|istikrarlı, dengeli|steady;secure|The patient's condition is stable.
-stimulate|uyarmak, teşvik etmek|encourage;spur|Lower interest rates stimulate investment.
-straightforward|basit, açık|simple;uncomplicated|The instructions are straightforward.
-subsequent|sonraki|following;later|Subsequent studies confirmed the findings.
-substantial|önemli, büyük|considerable;significant|They received a substantial amount of money.
-substitute|yerine koymak; ikame|replace;alternative|You can substitute honey for sugar.
-subtle|ince, belli belirsiz|slight;delicate|There are subtle differences between the two words.
-succeed|başarmak; ardından gelmek|achieve;follow|She succeeded in passing the exam.
-sufficient|yeterli|adequate;enough|There is sufficient evidence to convict him.
-superficial|yüzeysel|shallow;surface|He has only a superficial knowledge of the subject.
-supplement|ek, takviye; desteklemek|addition;add to|Vitamin supplements are popular.
-suppress|bastırmak|repress;restrain|The government suppressed the protests.
-surplus|fazlalık|excess;surfeit|The country has a trade surplus.
-susceptible|duyarlı, yatkın|vulnerable;prone|Children are more susceptible to infection.
-sustain|sürdürmek; uğramak (zarar)|maintain;suffer|The economy cannot sustain such growth.
-tackle|üstesinden gelmeye çalışmak|deal with;address|The government must tackle unemployment.
-temporary|geçici|short-term;transient|She found a temporary job.
-tend|eğiliminde olmak|be inclined;be apt|Women tend to live longer than men.
-thereby|böylece|thus;in that way|He signed the contract, thereby accepting the terms.
-thorough|kapsamlı, titiz|comprehensive;meticulous|The police carried out a thorough search.
-threaten|tehdit etmek|endanger;menace|Rising sea levels threaten coastal cities.
-thrive|gelişmek, başarılı olmak|flourish;prosper|The business is thriving.
-tolerate|hoşgörmek, katlanmak|endure;put up with|Some plants tolerate dry conditions.
-trait|özellik|characteristic;feature|Honesty is an important personality trait.
-transform|dönüştürmek|change;convert|The internet has transformed the way we live.
-transmit|iletmek, bulaştırmak|pass on;convey|The disease is transmitted by mosquitoes.
-trigger|tetiklemek|cause;spark|Stress can trigger headaches.
-trivial|önemsiz|insignificant;minor|Don't worry about trivial details.
-ultimately|nihayetinde|finally;eventually|Ultimately, the decision is yours.
-undergo|geçirmek, maruz kalmak|experience;go through|She underwent surgery last week.
-undermine|baltalamak, zayıflatmak|weaken;sabotage|The scandal undermined public trust.
-undertake|üstlenmek|take on;assume|The company undertook a major project.
-unprecedented|eşi görülmemiş|unparalleled;unheard-of|The pandemic caused unprecedented disruption.
-uphold|desteklemek, korumak|support;maintain|The court upheld the decision.
-utilize|kullanmak, yararlanmak|use;employ|We must utilize our resources efficiently.
-valid|geçerli|legitimate;sound|Your ticket is valid for one month.
-vary|değişmek, farklılık göstermek|differ;change|Prices vary from shop to shop.
-vast|engin, çok büyük|huge;immense|A vast amount of money was spent.
-verify|doğrulamak|confirm;check|The data need to be verified.
-viable|uygulanabilir|feasible;workable|The plan is not economically viable.
-vigorous|güçlü, dinç|energetic;strong|Vigorous exercise strengthens the heart.
-vital|hayati|essential;crucial|Exercise is vital for good health.
-volatile|değişken, uçucu|unstable;unpredictable|The stock market is very volatile.
-vulnerable|savunmasız, hassas|susceptible;exposed|The elderly are vulnerable to heat.
-widespread|yaygın|extensive;prevalent|There is widespread concern about pollution.
-withdraw|geri çekmek, çekilmek|remove;retreat|The army withdrew from the region.
-withstand|dayanmak|resist;endure|The building can withstand earthquakes.
-yield|vermek, sağlamak; boyun eğmek|produce;surrender|The experiment yielded interesting results.
-abide by|uymak|comply with;obey|All members must abide by the rules.
-account for|açıklamak; oluşturmak (oran)|explain;constitute|Women account for 40 percent of the workforce.
-bring about|neden olmak|cause;lead to|The war brought about great changes.
-carry out|yürütmek, gerçekleştirmek|conduct;perform|The experiment was carried out in a laboratory.
-come up with|bulmak, ortaya atmak (fikir)|think of;devise|She came up with a brilliant idea.
+w299|rational|akılcı, mantıklı|logical;reasonable|There must be a rational explanation.
+w300|readily|kolayca, hemen|easily;willingly|The information is readily available online.
+w301|recover|iyileşmek; geri kazanmak|recuperate;regain|She recovered quickly from the operation.
+w302|reduce|azaltmak|decrease;cut|We must reduce carbon emissions.
+w303|refine|arıtmak, inceltmek|purify;improve|Oil is refined to produce petrol.
+w304|reinforce|güçlendirmek|strengthen;support|The results reinforce our earlier findings.
+w305|reject|reddetmek|refuse;turn down|The proposal was rejected by the board.
+w306|release|serbest bırakmak, yaymak|free;emit|The factory releases waste into the river.
+w307|relevant|ilgili, konuyla ilgili|pertinent;related|Please include all relevant information.
+w308|reliable|güvenilir|dependable;trustworthy|We need reliable data.
+w309|reluctant|isteksiz|unwilling;hesitant|He was reluctant to admit his mistake.
+w310|rely on|-e güvenmek, dayanmak|depend on;count on|Many people rely on public transport.
+w311|remarkable|dikkate değer, olağanüstü|extraordinary;notable|She made a remarkable recovery.
+w312|remedy|çare, ilaç|cure;solution|There is no simple remedy for unemployment.
+w313|render|kılmak, hale getirmek|make;cause to be|The injury rendered him unable to walk.
+w314|replace|yerine koymak|substitute;supersede|Robots are replacing workers in many factories.
+w315|represent|temsil etmek|stand for;symbolize|The red line represents the temperature.
+w316|reproduce|üremek; çoğaltmak|breed;copy|Some plants reproduce without seeds.
+w317|require|gerektirmek|need;demand|The job requires good communication skills.
+w318|resemble|benzemek|look like;be similar to|She closely resembles her mother.
+w319|reside|ikamet etmek|live;dwell|He resides in Istanbul.
+w320|resilient|dirençli, çabuk toparlanan|tough;adaptable|Children are often more resilient than adults.
+w321|resolve|çözmek; karar vermek|solve;settle|The dispute was resolved peacefully.
+w322|restore|onarmak, eski haline getirmek|repair;renovate|The old church has been restored.
+w323|restrict|kısıtlamak|limit;confine|The new law restricts the sale of alcohol.
+w324|retain|elinde tutmak, korumak|keep;preserve|The soil retains water well.
+w325|reveal|ortaya çıkarmak|disclose;expose|The survey revealed some interesting facts.
+w326|reverse|tersine çevirmek|invert;undo|The court reversed its earlier decision.
+w327|rigid|katı, esnek olmayan|stiff;inflexible|The rules are too rigid.
+w328|robust|sağlam, güçlü|strong;sturdy|The economy remains robust.
+w329|rudimentary|temel, ilkel|basic;elementary|He has only a rudimentary knowledge of French.
+w330|scarce|kıt, az bulunur|rare;insufficient|Water is scarce in the desert.
+w331|scrutiny|dikkatli inceleme|examination;inspection|The plan came under close scrutiny.
+w332|seek|aramak, peşinde olmak|look for;pursue|Many refugees seek asylum in Europe.
+w333|segregate|ayırmak|separate;isolate|Waste should be segregated for recycling.
+w334|severe|şiddetli, ciddi|serious;harsh|The region suffered a severe drought.
+w335|shift|değişim; kaydırmak|change;move|There has been a shift in public opinion.
+w336|significant|önemli, anlamlı|important;considerable|There was a significant increase in sales.
+w337|simulate|benzetimini yapmak|imitate;replicate|The computer simulates real driving conditions.
+w338|simultaneously|aynı anda|at the same time;concurrently|The two events occurred simultaneously.
+w339|sole|tek, yegâne|only;single|He was the sole survivor of the crash.
+w340|sophisticated|gelişmiş, karmaşık|advanced;complex|The equipment is highly sophisticated.
+w341|sparse|seyrek|scattered;scanty|The population is sparse in mountain areas.
+w342|spontaneous|kendiliğinden, doğal|unplanned;impulsive|The audience burst into spontaneous applause.
+w343|stable|istikrarlı, dengeli|steady;secure|The patient's condition is stable.
+w344|stimulate|uyarmak, teşvik etmek|encourage;spur|Lower interest rates stimulate investment.
+w345|straightforward|basit, açık|simple;uncomplicated|The instructions are straightforward.
+w346|subsequent|sonraki|following;later|Subsequent studies confirmed the findings.
+w347|substantial|önemli, büyük|considerable;significant|They received a substantial amount of money.
+w348|substitute|yerine koymak; ikame|replace;alternative|You can substitute honey for sugar.
+w349|subtle|ince, belli belirsiz|slight;delicate|There are subtle differences between the two words.
+w350|succeed|başarmak; ardından gelmek|achieve;follow|She succeeded in passing the exam.
+w351|sufficient|yeterli|adequate;enough|There is sufficient evidence to convict him.
+w352|superficial|yüzeysel|shallow;surface|He has only a superficial knowledge of the subject.
+w353|supplement|ek, takviye; desteklemek|addition;add to|Vitamin supplements are popular.
+w354|suppress|bastırmak|repress;restrain|The government suppressed the protests.
+w355|surplus|fazlalık|excess;surfeit|The country has a trade surplus.
+w356|susceptible|duyarlı, yatkın|vulnerable;prone|Children are more susceptible to infection.
+w357|sustain|sürdürmek; uğramak (zarar)|maintain;suffer|The economy cannot sustain such growth.
+w358|tackle|üstesinden gelmeye çalışmak|deal with;address|The government must tackle unemployment.
+w359|temporary|geçici|short-term;transient|She found a temporary job.
+w360|tend|eğiliminde olmak|be inclined;be apt|Women tend to live longer than men.
+w361|thereby|böylece|thus;in that way|He signed the contract, thereby accepting the terms.
+w362|thorough|kapsamlı, titiz|comprehensive;meticulous|The police carried out a thorough search.
+w363|threaten|tehdit etmek|endanger;menace|Rising sea levels threaten coastal cities.
+w364|thrive|gelişmek, başarılı olmak|flourish;prosper|The business is thriving.
+w365|tolerate|hoşgörmek, katlanmak|endure;put up with|Some plants tolerate dry conditions.
+w366|trait|özellik|characteristic;feature|Honesty is an important personality trait.
+w367|transform|dönüştürmek|change;convert|The internet has transformed the way we live.
+w368|transmit|iletmek, bulaştırmak|pass on;convey|The disease is transmitted by mosquitoes.
+w369|trigger|tetiklemek|cause;spark|Stress can trigger headaches.
+w370|trivial|önemsiz|insignificant;minor|Don't worry about trivial details.
+w371|ultimately|nihayetinde|finally;eventually|Ultimately, the decision is yours.
+w372|undergo|geçirmek, maruz kalmak|experience;go through|She underwent surgery last week.
+w373|undermine|baltalamak, zayıflatmak|weaken;sabotage|The scandal undermined public trust.
+w374|undertake|üstlenmek|take on;assume|The company undertook a major project.
+w375|unprecedented|eşi görülmemiş|unparalleled;unheard-of|The pandemic caused unprecedented disruption.
+w376|uphold|desteklemek, korumak|support;maintain|The court upheld the decision.
+w377|utilize|kullanmak, yararlanmak|use;employ|We must utilize our resources efficiently.
+w378|valid|geçerli|legitimate;sound|Your ticket is valid for one month.
+w379|vary|değişmek, farklılık göstermek|differ;change|Prices vary from shop to shop.
+w380|vast|engin, çok büyük|huge;immense|A vast amount of money was spent.
+w381|verify|doğrulamak|confirm;check|The data need to be verified.
+w382|viable|uygulanabilir|feasible;workable|The plan is not economically viable.
+w383|vigorous|güçlü, dinç|energetic;strong|Vigorous exercise strengthens the heart.
+w384|vital|hayati|essential;crucial|Exercise is vital for good health.
+w385|volatile|değişken, uçucu|unstable;unpredictable|The stock market is very volatile.
+w386|vulnerable|savunmasız, hassas|susceptible;exposed|The elderly are vulnerable to heat.
+w387|widespread|yaygın|extensive;prevalent|There is widespread concern about pollution.
+w388|withdraw|geri çekmek, çekilmek|remove;retreat|The army withdrew from the region.
+w389|withstand|dayanmak|resist;endure|The building can withstand earthquakes.
+w390|yield|vermek, sağlamak; boyun eğmek|produce;surrender|The experiment yielded interesting results.
+w391|abide by|uymak|comply with;obey|All members must abide by the rules.
+w392|account for|açıklamak; oluşturmak (oran)|explain;constitute|Women account for 40 percent of the workforce.
+w393|bring about|neden olmak|cause;lead to|The war brought about great changes.
+w394|carry out|yürütmek, gerçekleştirmek|conduct;perform|The experiment was carried out in a laboratory.
+w395|come up with|bulmak, ortaya atmak (fikir)|think of;devise|She came up with a brilliant idea.

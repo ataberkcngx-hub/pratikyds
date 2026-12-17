@@ -1,100 +1,100 @@
-abandon|terk etmek, vazgeçmek|desert;give up|The researchers had to abandon the project due to a lack of funding.
-abolish|kaldırmak, yürürlükten kaldırmak|eliminate;do away with|Many countries abolished the death penalty in the twentieth century.
-abrupt|ani, beklenmedik|sudden;unexpected|The meeting came to an abrupt end when the fire alarm rang.
-absorb|emmek, özümsemek|soak up;take in|Plants absorb carbon dioxide from the atmosphere.
-abstract|soyut|theoretical;conceptual|Justice is an abstract concept that is difficult to define.
-abundant|bol, bereketli|plentiful;ample|The region has abundant natural resources such as oil and gas.
-accelerate|hızlandırmak|speed up;hasten|Rising temperatures accelerate the melting of glaciers.
-accommodate|barındırmak, uyum sağlamak|house;adapt to|The new stadium can accommodate up to 50,000 spectators.
-accompany|eşlik etmek|go with;escort|Children under twelve must be accompanied by an adult.
-accomplish|başarmak, gerçekleştirmek|achieve;fulfil|The team accomplished its goals ahead of schedule.
-accumulate|biriktirmek, birikmek|gather;amass|Toxic chemicals can accumulate in the bodies of fish.
-accurate|doğru, kesin|precise;exact|Accurate measurements are essential in scientific experiments.
-acknowledge|kabul etmek, onaylamak|admit;recognize|The government acknowledged that mistakes had been made.
-acquire|edinmek, kazanmak|obtain;gain|Children acquire language skills remarkably quickly.
-adapt|uyarlamak, uyum sağlamak|adjust;modify|Species that cannot adapt to new conditions may become extinct.
-adequate|yeterli|sufficient;enough|Many people in the region lack access to adequate health care.
-adjacent|bitişik, yakın|neighbouring;next to|The hospital is adjacent to the university campus.
-advocate|savunmak, desteklemek|support;champion|Many doctors advocate a diet rich in vegetables.
-affect|etkilemek|influence;have an impact on|Lack of sleep can seriously affect concentration.
-aggravate|kötüleştirmek, ağırlaştırmak|worsen;exacerbate|Smoking can aggravate breathing problems.
-allocate|tahsis etmek, ayırmak|assign;distribute|The government allocated more funds to education this year.
-alter|değiştirmek|change;modify|Climate change may alter the migration patterns of birds.
-alleviate|hafifletmek, azaltmak|relieve;ease|This drug helps to alleviate pain after surgery.
-ambiguous|belirsiz, iki anlamlı|unclear;vague|The wording of the contract was ambiguous.
-amend|değiştirmek, düzeltmek|revise;modify|Parliament voted to amend the constitution.
-ample|bol, yeterince|plenty of;abundant|There is ample evidence that exercise improves mood.
-analyse|incelemek, çözümlemek|examine;study|Scientists analysed samples of the water.
-ancient|antik, eski|old;archaic|Ancient civilizations developed complex systems of writing.
-anticipate|beklemek, öngörmek|expect;foresee|Economists anticipate a slowdown in growth next year.
-apparent|açık, belli; görünürdeki|obvious;evident|For no apparent reason, the machine stopped working.
-appropriate|uygun|suitable;proper|Please wear clothing appropriate for the weather.
-approximately|yaklaşık olarak|roughly;about|The journey takes approximately three hours.
-arbitrary|keyfi, gelişigüzel|random;capricious|The decision seemed arbitrary and unfair.
-assert|ileri sürmek, iddia etmek|claim;maintain|The author asserts that technology has made us lonelier.
-assess|değerlendirmek|evaluate;judge|Teachers assess students' progress regularly.
-assign|görevlendirmek, atamak|allocate;appoint|Each student was assigned a research topic.
-assume|varsaymak; üstlenmek|suppose;presume|We cannot assume that the results will be the same everywhere.
-attain|ulaşmak, elde etmek|achieve;reach|Few athletes attain such a high level of performance.
-attribute|atfetmek, -e bağlamak|ascribe;credit|The rise in obesity is often attributed to poor diet.
-augment|artırmak, çoğaltmak|increase;enhance|He took a second job to augment his income.
-authentic|gerçek, orijinal|genuine;real|Experts confirmed that the painting was authentic.
-avert|önlemek, engel olmak|prevent;avoid|Quick action averted a major disaster.
-beneficial|faydalı|advantageous;helpful|Regular exercise is beneficial to health.
-bias|önyargı, taraflılık|prejudice;partiality|Researchers must avoid bias when collecting data.
-boost|artırmak, desteklemek|increase;enhance|The new policy is expected to boost tourism.
-brief|kısa|short;concise|She gave a brief summary of the findings.
-burden|yük|load;weight|Rising prices place a heavy burden on low-income families.
-capacity|kapasite, yetenek|ability;volume|The brain has an enormous capacity for learning.
-cease|durmak, sona ermek|stop;end|The factory ceased production in 2010.
-challenge|meydan okumak; zorluk|question;difficulty|Climate change is one of the greatest challenges of our time.
-coherent|tutarlı, anlaşılır|consistent;logical|The essay presents a coherent argument.
-coincide|aynı zamana denk gelmek|occur simultaneously;concur|The festival coincides with the national holiday.
-collapse|çökmek, yıkılmak|fall down;break down|The bridge collapsed during the earthquake.
-compatible|uyumlu|consistent;harmonious|This software is not compatible with older computers.
-compel|zorlamak, mecbur etmek|force;oblige|Lack of money compelled him to leave school.
-compensate|telafi etmek, tazmin etmek|make up for;offset|Nothing can compensate for the loss of a loved one.
-competent|yetkin, ehil|capable;skilled|She is a highly competent engineer.
-compile|derlemek|collect;assemble|The data were compiled from several surveys.
-complement|tamamlamak|supplement;complete|The two approaches complement each other well.
-comply|uymak|obey;conform|All companies must comply with safety regulations.
-comprehensive|kapsamlı|thorough;extensive|The report provides a comprehensive analysis of the problem.
-comprise|oluşmak, kapsamak|consist of;include|The committee comprises ten members.
-conceal|gizlemek|hide;cover up|He tried to conceal his disappointment.
-concede|kabul etmek (istemeyerek)|admit;acknowledge|The minister conceded that the plan had failed.
-conceive|tasarlamak, düşünmek; gebe kalmak|devise;imagine|It is hard to conceive of life without electricity.
-concise|kısa ve öz|brief;succinct|Write a concise summary of no more than 100 words.
-conclude|sonuçlandırmak, sonucuna varmak|deduce;finish|The study concluded that the drug was safe.
-conduct|yürütmek, yapmak|carry out;perform|The survey was conducted among 2,000 adults.
-confine|sınırlamak, hapsetmek|restrict;limit|Please confine your comments to the topic.
-conform|uymak, uygun olmak|comply;follow|The building does not conform to safety standards.
-consecutive|ardışık|successive;in a row|It rained for five consecutive days.
-consent|onay, izin|permission;agreement|Patients must give their consent before treatment.
-consequently|sonuç olarak|therefore;as a result|He missed the bus and consequently arrived late.
-considerable|önemli, hatırı sayılır|significant;substantial|The project required a considerable amount of time.
-consistent|tutarlı|coherent;steady|The results are consistent with earlier studies.
-constitute|oluşturmak, teşkil etmek|form;make up|Women constitute nearly half of the workforce.
-constrain|kısıtlamak|restrict;limit|Lack of funding constrained the research.
-consume|tüketmek|use up;eat|The average household consumes more energy than ever.
-contaminate|kirletmek, bulaştırmak|pollute;infect|The river was contaminated with industrial waste.
-contemporary|çağdaş, günümüze ait|modern;current|The museum specializes in contemporary art.
-contradict|çelişmek|oppose;conflict with|The new evidence contradicts the earlier theory.
-contribute|katkıda bulunmak|add to;play a part in|Many factors contributed to the crisis.
-controversial|tartışmalı|debatable;disputed|Genetic engineering remains a controversial issue.
-convert|dönüştürmek|transform;change|Solar panels convert sunlight into electricity.
-convey|iletmek, aktarmak|communicate;transmit|Facial expressions convey emotions.
-convince|ikna etmek|persuade;assure|She convinced the committee to support the project.
-crucial|çok önemli, kritik|vital;essential|Early diagnosis is crucial for successful treatment.
-cumulative|birikimli, toplam|accumulated;collective|The cumulative effect of small changes can be enormous.
-curb|dizginlemek, frenlemek|restrain;control|The government introduced measures to curb inflation.
-debate|tartışma, tartışmak|discussion;argue|There is a heated debate over the use of nuclear energy.
-decay|çürümek, bozulmak|rot;decompose|Sugar causes tooth decay.
-decline|azalmak; reddetmek|decrease;refuse|The birth rate has declined steadily.
-dedicate|adamak|devote;commit|She dedicated her life to helping the poor.
-deficiency|eksiklik, yetersizlik|shortage;lack|Vitamin D deficiency is common in northern countries.
-define|tanımlamak|describe;specify|It is difficult to define intelligence precisely.
-deliberate|kasıtlı; dikkatli|intentional;careful|The fire was a deliberate act of vandalism.
-demonstrate|göstermek, kanıtlamak|show;prove|The experiment demonstrated that the theory was correct.
-deny|inkâr etmek, reddetmek|reject;refute|The company denied all the allegations.
-deplete|tüketmek, azaltmak|exhaust;use up|Overfishing has depleted fish stocks.
-derive|elde etmek, türemek|obtain;originate|Many medicines are derived from plants.
+w001|abandon|terk etmek, vazgeçmek|desert;give up|The researchers had to abandon the project due to a lack of funding.
+w002|abolish|kaldırmak, yürürlükten kaldırmak|eliminate;do away with|Many countries abolished the death penalty in the twentieth century.
+w003|abrupt|ani, beklenmedik|sudden;unexpected|The meeting came to an abrupt end when the fire alarm rang.
+w004|absorb|emmek, özümsemek|soak up;take in|Plants absorb carbon dioxide from the atmosphere.
+w005|abstract|soyut|theoretical;conceptual|Justice is an abstract concept that is difficult to define.
+w006|abundant|bol, bereketli|plentiful;ample|The region has abundant natural resources such as oil and gas.
+w007|accelerate|hızlandırmak|speed up;hasten|Rising temperatures accelerate the melting of glaciers.
+w008|accommodate|barındırmak, uyum sağlamak|house;adapt to|The new stadium can accommodate up to 50,000 spectators.
+w009|accompany|eşlik etmek|go with;escort|Children under twelve must be accompanied by an adult.
+w010|accomplish|başarmak, gerçekleştirmek|achieve;fulfil|The team accomplished its goals ahead of schedule.
+w011|accumulate|biriktirmek, birikmek|gather;amass|Toxic chemicals can accumulate in the bodies of fish.
+w012|accurate|doğru, kesin|precise;exact|Accurate measurements are essential in scientific experiments.
+w013|acknowledge|kabul etmek, onaylamak|admit;recognize|The government acknowledged that mistakes had been made.
+w014|acquire|edinmek, kazanmak|obtain;gain|Children acquire language skills remarkably quickly.
+w015|adapt|uyarlamak, uyum sağlamak|adjust;modify|Species that cannot adapt to new conditions may become extinct.
+w016|adequate|yeterli|sufficient;enough|Many people in the region lack access to adequate health care.
+w017|adjacent|bitişik, yakın|neighbouring;next to|The hospital is adjacent to the university campus.
+w018|advocate|savunmak, desteklemek|support;champion|Many doctors advocate a diet rich in vegetables.
+w019|affect|etkilemek|influence;have an impact on|Lack of sleep can seriously affect concentration.
+w020|aggravate|kötüleştirmek, ağırlaştırmak|worsen;exacerbate|Smoking can aggravate breathing problems.
+w021|allocate|tahsis etmek, ayırmak|assign;distribute|The government allocated more funds to education this year.
+w022|alter|değiştirmek|change;modify|Climate change may alter the migration patterns of birds.
+w023|alleviate|hafifletmek, azaltmak|relieve;ease|This drug helps to alleviate pain after surgery.
+w024|ambiguous|belirsiz, iki anlamlı|unclear;vague|The wording of the contract was ambiguous.
+w025|amend|değiştirmek, düzeltmek|revise;modify|Parliament voted to amend the constitution.
+w026|ample|bol, yeterince|plenty of;abundant|There is ample evidence that exercise improves mood.
+w027|analyse|incelemek, çözümlemek|examine;study|Scientists analysed samples of the water.
+w028|ancient|antik, eski|old;archaic|Ancient civilizations developed complex systems of writing.
+w029|anticipate|beklemek, öngörmek|expect;foresee|Economists anticipate a slowdown in growth next year.
+w030|apparent|açık, belli; görünürdeki|obvious;evident|For no apparent reason, the machine stopped working.
+w031|appropriate|uygun|suitable;proper|Please wear clothing appropriate for the weather.
+w032|approximately|yaklaşık olarak|roughly;about|The journey takes approximately three hours.
+w033|arbitrary|keyfi, gelişigüzel|random;capricious|The decision seemed arbitrary and unfair.
+w034|assert|ileri sürmek, iddia etmek|claim;maintain|The author asserts that technology has made us lonelier.
+w035|assess|değerlendirmek|evaluate;judge|Teachers assess students' progress regularly.
+w036|assign|görevlendirmek, atamak|allocate;appoint|Each student was assigned a research topic.
+w037|assume|varsaymak; üstlenmek|suppose;presume|We cannot assume that the results will be the same everywhere.
+w038|attain|ulaşmak, elde etmek|achieve;reach|Few athletes attain such a high level of performance.
+w039|attribute|atfetmek, -e bağlamak|ascribe;credit|The rise in obesity is often attributed to poor diet.
+w040|augment|artırmak, çoğaltmak|increase;enhance|He took a second job to augment his income.
+w041|authentic|gerçek, orijinal|genuine;real|Experts confirmed that the painting was authentic.
+w042|avert|önlemek, engel olmak|prevent;avoid|Quick action averted a major disaster.
+w043|beneficial|faydalı|advantageous;helpful|Regular exercise is beneficial to health.
+w044|bias|önyargı, taraflılık|prejudice;partiality|Researchers must avoid bias when collecting data.
+w045|boost|artırmak, desteklemek|increase;enhance|The new policy is expected to boost tourism.
+w046|brief|kısa|short;concise|She gave a brief summary of the findings.
+w047|burden|yük|load;weight|Rising prices place a heavy burden on low-income families.
+w048|capacity|kapasite, yetenek|ability;volume|The brain has an enormous capacity for learning.
+w049|cease|durmak, sona ermek|stop;end|The factory ceased production in 2010.
+w050|challenge|meydan okumak; zorluk|question;difficulty|Climate change is one of the greatest challenges of our time.
+w051|coherent|tutarlı, anlaşılır|consistent;logical|The essay presents a coherent argument.
+w052|coincide|aynı zamana denk gelmek|occur simultaneously;concur|The festival coincides with the national holiday.
+w053|collapse|çökmek, yıkılmak|fall down;break down|The bridge collapsed during the earthquake.
+w054|compatible|uyumlu|consistent;harmonious|This software is not compatible with older computers.
+w055|compel|zorlamak, mecbur etmek|force;oblige|Lack of money compelled him to leave school.
+w056|compensate|telafi etmek, tazmin etmek|make up for;offset|Nothing can compensate for the loss of a loved one.
+w057|competent|yetkin, ehil|capable;skilled|She is a highly competent engineer.
+w058|compile|derlemek|collect;assemble|The data were compiled from several surveys.
+w059|complement|tamamlamak|supplement;complete|The two approaches complement each other well.
+w060|comply|uymak|obey;conform|All companies must comply with safety regulations.
+w061|comprehensive|kapsamlı|thorough;extensive|The report provides a comprehensive analysis of the problem.
+w062|comprise|oluşmak, kapsamak|consist of;include|The committee comprises ten members.
+w063|conceal|gizlemek|hide;cover up|He tried to conceal his disappointment.
+w064|concede|kabul etmek (istemeyerek)|admit;acknowledge|The minister conceded that the plan had failed.
+w065|conceive|tasarlamak, düşünmek; gebe kalmak|devise;imagine|It is hard to conceive of life without electricity.
+w066|concise|kısa ve öz|brief;succinct|Write a concise summary of no more than 100 words.
+w067|conclude|sonuçlandırmak, sonucuna varmak|deduce;finish|The study concluded that the drug was safe.
+w068|conduct|yürütmek, yapmak|carry out;perform|The survey was conducted among 2,000 adults.
+w069|confine|sınırlamak, hapsetmek|restrict;limit|Please confine your comments to the topic.
+w070|conform|uymak, uygun olmak|comply;follow|The building does not conform to safety standards.
+w071|consecutive|ardışık|successive;in a row|It rained for five consecutive days.
+w072|consent|onay, izin|permission;agreement|Patients must give their consent before treatment.
+w073|consequently|sonuç olarak|therefore;as a result|He missed the bus and consequently arrived late.
+w074|considerable|önemli, hatırı sayılır|significant;substantial|The project required a considerable amount of time.
+w075|consistent|tutarlı|coherent;steady|The results are consistent with earlier studies.
+w076|constitute|oluşturmak, teşkil etmek|form;make up|Women constitute nearly half of the workforce.
+w077|constrain|kısıtlamak|restrict;limit|Lack of funding constrained the research.
+w078|consume|tüketmek|use up;eat|The average household consumes more energy than ever.
+w079|contaminate|kirletmek, bulaştırmak|pollute;infect|The river was contaminated with industrial waste.
+w080|contemporary|çağdaş, günümüze ait|modern;current|The museum specializes in contemporary art.
+w081|contradict|çelişmek|oppose;conflict with|The new evidence contradicts the earlier theory.
+w082|contribute|katkıda bulunmak|add to;play a part in|Many factors contributed to the crisis.
+w083|controversial|tartışmalı|debatable;disputed|Genetic engineering remains a controversial issue.
+w084|convert|dönüştürmek|transform;change|Solar panels convert sunlight into electricity.
+w085|convey|iletmek, aktarmak|communicate;transmit|Facial expressions convey emotions.
+w086|convince|ikna etmek|persuade;assure|She convinced the committee to support the project.
+w087|crucial|çok önemli, kritik|vital;essential|Early diagnosis is crucial for successful treatment.
+w088|cumulative|birikimli, toplam|accumulated;collective|The cumulative effect of small changes can be enormous.
+w089|curb|dizginlemek, frenlemek|restrain;control|The government introduced measures to curb inflation.
+w090|debate|tartışma, tartışmak|discussion;argue|There is a heated debate over the use of nuclear energy.
+w091|decay|çürümek, bozulmak|rot;decompose|Sugar causes tooth decay.
+w092|decline|azalmak; reddetmek|decrease;refuse|The birth rate has declined steadily.
+w093|dedicate|adamak|devote;commit|She dedicated her life to helping the poor.
+w094|deficiency|eksiklik, yetersizlik|shortage;lack|Vitamin D deficiency is common in northern countries.
+w095|define|tanımlamak|describe;specify|It is difficult to define intelligence precisely.
+w096|deliberate|kasıtlı; dikkatli|intentional;careful|The fire was a deliberate act of vandalism.
+w097|demonstrate|göstermek, kanıtlamak|show;prove|The experiment demonstrated that the theory was correct.
+w098|deny|inkâr etmek, reddetmek|reject;refute|The company denied all the allegations.
+w099|deplete|tüketmek, azaltmak|exhaust;use up|Overfishing has depleted fish stocks.
+w100|derive|elde etmek, türemek|obtain;originate|Many medicines are derived from plants.

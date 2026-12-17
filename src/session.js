@@ -24,3 +24,8 @@ export function updateStreak(meta, today) {
   const streak = meta.lastStudy && addDays(meta.lastStudy, 1) === today ? meta.streak + 1 : 1;
   return { ...meta, streak, lastStudy: today };
 }
+
+// "Ekstra" her basışta bugünkü yeni kelime sayısının üstüne eklenir.
+export function newLimitFor(newDoneToday, base = 20, extra = 0) {
+  return Math.max(base, newDoneToday) + extra;
+}
