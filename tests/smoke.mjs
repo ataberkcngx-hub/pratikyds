@@ -1,0 +1,59 @@
+// Tarayıcıda uçtan uca duman testi: node tests/smoke.mjs
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+import http from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { extname, join, normalize } from 'node:path';
+import assert from 'node:assert/strict';
+
+const root = new URL('..', import.meta.url).pathname;
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
+const server = http.createServer(async (req, res) => {
+  const p = normalize(decodeURIComponent(req.url.split('?')[0])).replace(/^\/+/, '') || 'index.html';
+  try { const body = await readFile(join(root, p)); res.writeHead(200, { 'content-type': types[extname(p)] || 'text/plain' }); res.end(body); }
+  catch { res.writeHead(404); res.end(); }
+}).listen(0);
+const base = `http://localhost:${server.address().port}/index.html`;
+const browser = await chromium.launch();
+const errors = [];
+try {
+  const page = await browser.newPage({ viewport: { width: 360, height: 740 } });
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', m => m.type() === 'error' && errors.push(m.text()));
+  await page.goto(base + '#home');
+  await page.getByRole('button', { name: 'Çalışmaya başla' }).click();
+  for (let i = 0; i < 3; i++) {
+    await page.getByRole('button', { name: 'Göster' }).click();
+    await page.getByRole('button', { name: 'Bildim' }).click();
+  }
+  assert.match(await page.locator('#progress').textContent(), /3 \/ \d+/);
+
+  await page.goto(base + '#quiz');
+  for (let i = 0; i < 2; i++) {
+    await page.locator('.opt').first().click();
+    await page.locator('#exp').waitFor();
+    await page.getByRole('button', { name: /Sonraki|Bitir/ }).click();
+  }
+
+  await page.goto(base + '#add');
+  await page.fill('#f-en', 'serendipity');
+  await page.fill('#f-tr', 'şans eseri güzel bir şey bulma');
+  await page.getByRole('button', { name: 'Kaydet' }).click();
+  await page.goto(base + '#cards');
+  assert.equal((await page.locator('#front').textContent()).trim(), 'serendipity');
+  await page.getByRole('button', { name: 'Göster' }).click();
+  assert.ok(!(await page.locator('main').textContent()).includes('undefined'), 'undefined shown');
+
+  await page.reload();
+  await page.goto(base + '#stats');
+  assert.match(await page.locator('#total-answers').textContent(), /^2$/);
+  await page.goto(base + '#home');
+  assert.equal((await page.locator('#streak').textContent()).trim(), '1');
+  for (const v of ['#home', '#cards', '#quiz', '#wrong', '#stats', '#add']) {
+    await page.goto(base + v);
+    const w = await page.evaluate(() => document.documentElement.scrollWidth);
+    assert.ok(w <= 360, `${v} is ${w}px wide`);
+  }
+  assert.deepEqual(errors, []);
+  console.log('SMOKE OK');
+} finally { await browser.close(); server.close(); }
