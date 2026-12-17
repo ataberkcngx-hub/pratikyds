@@ -38,7 +38,8 @@ export function wrongIds(answers) {
 
 export function pickQuestions(questions, answers, n = 10, type = null, rng = Math.random) {
   const latest = latestByQuestion(answers);
-  const pool = questions.filter(q => !type || q.type === type);
+  const types = type == null ? null : [].concat(type);
+  const pool = questions.filter(q => !types || types.includes(q.type));
   const fresh = [], wrong = [], right = [];
   for (const q of pool) (!latest[q.id] ? fresh : latest[q.id].correct ? right : wrong).push(q);
   return [...shuffle(fresh, rng), ...shuffle(wrong, rng), ...shuffle(right, rng)].slice(0, n);
@@ -57,14 +58,24 @@ export function accuracyByType(questions, answers) {
   return out;
 }
 
+// Şıkta gösterilecek anlam: parantez içindeki kullanım notları (çoğu İngilizce kelimeyi içerir) atılır.
+export function shortMeaning(tr) {
+  const noParens = String(tr).replace(/\s*\([^()]*\)/g, '');
+  // "1) ... 2) ..." parçalarından "İngilizce = Türkçe" kalıbı içerenler atılır
+  const parts = noParens.split(/(?=\d\)\s)/).filter(p => !p.includes('='));
+  return parts.join(' ').replace(/\s+([;,.])/g, '$1').replace(/\s+/g, ' ').trim();
+}
+
 // Kelime kartı için Türkçe şıklar: doğru anlam + başka kelimelerden farklı anlamlar.
 export function cardChoices(word, words, rng = Math.random, n = 4) {
-  const pool = shuffle(words.filter(w => w.id !== word.id && w.tr && w.tr !== word.tr), rng);
+  const right = shortMeaning(word.tr);
+  const pool = shuffle(words.filter(w => w.id !== word.id && w.tr), rng);
   const picks = [];
   for (const w of pool) {
     if (picks.length >= n - 1) break;
-    if (!picks.includes(w.tr)) picks.push(w.tr);
+    const m = shortMeaning(w.tr);
+    if (m && m !== right && !picks.includes(m)) picks.push(m);
   }
-  const options = shuffle([word.tr, ...picks], rng);
-  return { options, answer: options.indexOf(word.tr) };
+  const options = shuffle([right, ...picks], rng);
+  return { options, answer: options.indexOf(right) };
 }

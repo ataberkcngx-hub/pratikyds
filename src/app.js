@@ -6,8 +6,21 @@ import { createStore } from './store.js';
 
 const $view = document.getElementById('view');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const TYPE_NAMES = { kelime: 'Kelime', 'gramer-zaman': 'Zamanlar', 'gramer-baglac': 'Bağlaçlar', 'gramer-edat': 'Edatlar', 'gramer-diger': 'Diğer gramer' };
+const TYPE_NAMES = {
+  'kelime-gramer': 'Kelime ve gramer', cloze: 'Cloze test', 'cumle-tamamlama': 'Cümle tamamlama', ceviri: 'Çeviri',
+  'yakin-anlam': 'Yakın anlamlı cümle', okuma: 'Okuma', 'paragraf-tamamlama': 'Paragraf tamamlama',
+  'anlam-bozan': 'Anlamı bozan cümle', diyalog: 'Diyalog tamamlama', 'soru-bulma': 'Diyalogda soru', durum: 'Durum',
+};
+// Test ekranındaki filtreler: tipler bölümlere göre gruplandı.
+const CHIPS = [
+  ['hepsi', 'Hepsi', null],
+  ['gramer', 'Kelime-Gramer', ['kelime-gramer', 'cloze']],
+  ['cumle', 'Cümle', ['cumle-tamamlama', 'ceviri', 'yakin-anlam']],
+  ['okuma', 'Okuma', ['okuma', 'paragraf-tamamlama', 'anlam-bozan']],
+  ['diyalog', 'Diyalog', ['diyalog', 'soru-bulma', 'durum']],
+];
 const NEW_LIMIT = 20;
+const CREDIT = `<p class="credit">Kelime listesi ve deneme soruları: <b>Zafer Hoca Dil Akademisi</b> (zaferhoca.com.tr) ücretsiz kaynaklarından.</p>`;
 
 function safeLs() { try { const ls = window.localStorage; ls.getItem('x'); return ls; } catch { return null; } }
 
@@ -37,6 +50,12 @@ function allWords() {
   return [...S.userWords, ...S.words];
 }
 
+// Eski içerikten kalan kartlar sayılmaz.
+function myCards() {
+  const ids = new Set(allWords().map(w => w.id));
+  return Object.values(S.cards).filter(c => ids.has(c.id));
+}
+
 function newDoneToday() {
   const t = localToday();
   return S.meta.newDone?.date === t ? S.meta.newDone.count : 0;
@@ -59,7 +78,7 @@ function viewHome() {
   const q = todayQueue();
   const due = q.filter(id => S.cards[id]).length;
   const fresh = q.length - due;
-  const learned = Object.values(S.cards).filter(c => c.reps >= 2).length;
+  const learned = myCards().filter(c => c.reps >= 2).length;
   $view.innerHTML = `
     <section class="hero">
       <h1>Bugün ne çalışıyoruz?</h1>
@@ -74,10 +93,11 @@ function viewHome() {
     </section>
     <div class="tiles">
       <a href="#quiz"><b>Test çöz</b><span>YDS formatında 10 soru</span></a>
-      <a href="#wrong"><b>Yanlışlarım</b><span>${wrongIds(S.answers).length} soru, ${Object.values(S.cards).filter(c => c.lapses > 0).length} kelime</span></a>
+      <a href="#wrong"><b>Yanlışlarım</b><span>${wrongIds(S.answers).filter(id => S.questions.some(q => q.id === id)).length} soru, ${myCards().filter(c => c.lapses > 0).length} kelime</span></a>
       <a href="#stats"><b>İstatistik</b><span>${learned} kelime öğrenildi</span></a>
       <a href="#add"><b>Kelime ekle</b><span>Kendi kelimelerin</span></a>
-    </div>`;
+    </div>
+    ${CREDIT}`;
   document.getElementById('start')?.addEventListener('click', () => startCards(todayQueue()));
   document.getElementById('extra')?.addEventListener('click', () => startCards(todayQueue(10)));
 }
@@ -118,7 +138,9 @@ function viewCards() {
       <div id="front">${esc(w.en)}</div>
       ${options.map((o, k) => `<button class="opt copt ${!done ? '' : k === answer ? 'right' : k === p ? 'wrong' : ''}" data-k="${k}" ${done ? 'disabled' : ''}><b>${LETTERS[k]})</b><span>${esc(o)}</span></button>`).join('')}
       ${done ? `
-        <div id="exp">${p === answer ? '<b>Doğru!</b>' : `<b>Doğrusu:</b> ${esc(w.tr)}`}
+        <div id="exp">${p === answer ? '<b>Doğru!</b>' : `<b>Doğrusu:</b> ${esc(options[answer])}`}
+        ${w.say ? `<p class="say">Okunuşu: ${esc(w.say)}</p>` : ''}
+        ${w.tr !== options[answer] ? `<p class="full">${esc(w.tr)}</p>` : ''}
         ${w.ex ? `<p class="ex">${esc(w.ex)}</p>` : ''}
         ${w.syn?.length ? `<p class="syn"><b>Eş anlamlı:</b> ${esc(w.syn.join(', '))}</p>` : ''}</div>` : ''}
     </div>
@@ -148,17 +170,17 @@ function pickCard(id, k) {
 }
 
 // ---------- Test ----------
-function startQuiz(type = null, ids = null) {
+function startQuiz(type = 'hepsi', ids = null) {
   const pool = ids ? S.questions.filter(q => ids.includes(q.id)) : S.questions;
-  const qs = pickQuestions(pool, S.answers, 10, type).map(q => shuffleQuestion(q).q);
+  const types = CHIPS.find(c => c[0] === type)?.[2] ?? null;
+  const qs = pickQuestions(pool, S.answers, 10, types).map(q => shuffleQuestion(q).q);
   quiz = { type, ids, qs, i: 0, picked: null, right: 0 };
 }
 
 function viewQuiz() {
   if (!quiz) startQuiz();
-  const chips = [[null, 'Hepsi'], ['kelime', 'Kelime'], ['gramer-zaman', 'Zaman'], ['gramer-baglac', 'Bağlaç'], ['gramer-edat', 'Edat'], ['gramer-diger', 'Diğer']];
   const head = quiz.ids ? `<p class="meta">Yanlışlarını tekrar çözüyorsun</p>` :
-    `<div class="chips">${chips.map(([k, n]) => `<button data-type="${k ?? ''}" class="${quiz.type === k ? 'on' : ''}">${n}</button>`).join('')}</div>`;
+    `<div class="chips">${CHIPS.map(([k, n]) => `<button data-type="${k}" class="${quiz.type === k ? 'on' : ''}">${n}</button>`).join('')}</div>`;
   if (!quiz.qs.length) {
     $view.innerHTML = head + `<p class="empty">Burada çözülecek soru yok.</p><a class="btn" href="#home">Ana sayfa</a>`;
   } else if (quiz.i >= quiz.qs.length) {
@@ -170,15 +192,16 @@ function viewQuiz() {
     $view.innerHTML = head + `
       <p class="meta">${TYPE_NAMES[q.type] || ''} · Soru ${quiz.i + 1} / ${quiz.qs.length}</p>
       <div class="card">
+        ${q.passage ? `<div class="passage">${esc(q.passage)}</div>` : ''}
         <p class="stem">${esc(q.stem)}</p>
         ${q.options.map((o, k) => `<button class="opt ${p == null ? '' : k === q.answer ? 'right' : k === p ? 'wrong' : ''}" data-k="${k}" ${p == null ? '' : 'disabled'}><b>${LETTERS[k]})</b><span>${esc(o)}</span></button>`).join('')}
-        ${p == null ? '' : `<div id="exp">${p === q.answer ? '<b>Doğru!</b> ' : `<b>Doğru cevap ${LETTERS[q.answer]}.</b> `}${esc(q.exp)}</div>
+        ${p == null ? '' : `<div id="exp">${p === q.answer ? '<b>Doğru!</b>' : `<b>Doğru cevap ${LETTERS[q.answer]}.</b>`}${q.exp ? `<p>${esc(q.exp)}</p>` : ''}</div>
           <button class="primary" id="next">${quiz.i + 1 < quiz.qs.length ? 'Sonraki' : 'Bitir'}</button>`}
       </div>`;
     $view.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => answer(Number(b.dataset.k))));
     document.getElementById('next')?.addEventListener('click', () => { quiz.i++; quiz.picked = null; render(); });
   }
-  $view.querySelectorAll('[data-type]').forEach(b => b.addEventListener('click', () => { startQuiz(b.dataset.type || null); render(); }));
+  $view.querySelectorAll('[data-type]').forEach(b => b.addEventListener('click', () => { startQuiz(b.dataset.type); render(); }));
 }
 
 function answer(k) {
@@ -196,7 +219,8 @@ function answer(k) {
 
 // ---------- Yanlışlar ----------
 function viewWrong() {
-  const wq = wrongIds(S.answers);
+  const qids = new Set(S.questions.map(q => q.id));
+  const wq = wrongIds(S.answers).filter(id => qids.has(id));
   const byId = Object.fromEntries(allWords().map(w => [w.id, w]));
   const ww = Object.values(S.cards).filter(c => c.lapses > 0 && byId[c.id]).sort((a, b) => b.lapses - a.lapses);
   $view.innerHTML = `<h1>Yanlışlarım</h1>
@@ -213,8 +237,8 @@ function viewWrong() {
 // ---------- İstatistik ----------
 function viewStats() {
   const acc = accuracyByType(S.questions, S.answers);
-  const learned = Object.values(S.cards).filter(c => c.reps >= 2).length;
-  const seen = Object.keys(S.cards).length;
+  const learned = myCards().filter(c => c.reps >= 2).length;
+  const seen = myCards().length;
   $view.innerHTML = `<h1>İstatistik</h1>
     <div class="big">
       <div><b>${learned}</b>öğrenilen kelime</div>
@@ -226,7 +250,8 @@ function viewStats() {
       const a = acc[t]; const pct = a ? Math.round((a.right / a.total) * 100) : 0;
       return `<div class="stat"><span>${TYPE_NAMES[t]}</span><div class="bar"><i style="width:${pct}%"></i></div><span>${a ? `%${pct}` : '—'}</span></div>`;
     }).join('')}
-    <p class="meta">Seri: ${S.meta.streak} gün · Toplam ${S.words.length + S.userWords.length} kelime, ${S.questions.length} soru</p>`;
+    <p class="meta">Seri: ${S.meta.streak} gün · Toplam ${S.words.length + S.userWords.length} kelime, ${S.questions.length} soru</p>
+    ${CREDIT}`;
 }
 
 // ---------- Kelime ekle ----------

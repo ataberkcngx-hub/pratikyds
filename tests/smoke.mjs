@@ -5,6 +5,7 @@ import http from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import assert from 'node:assert/strict';
+import { shortMeaning } from '../src/quiz.js';
 
 const root = new URL('..', import.meta.url).pathname;
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
@@ -14,7 +15,7 @@ const server = http.createServer(async (req, res) => {
   catch { res.writeHead(404); res.end(); }
 }).listen(0);
 const base = `http://localhost:${server.address().port}/index.html`;
-const trOf = Object.fromEntries(JSON.parse(await readFile(join(root, 'data/words.json'), 'utf8')).map(w => [w.en, w.tr]));
+const trOf = Object.fromEntries(JSON.parse(await readFile(join(root, 'data/words.json'), 'utf8')).map(w => [w.en, shortMeaning(w.tr)]));
 const browser = await chromium.launch();
 const errors = [];
 try {
@@ -24,12 +25,16 @@ try {
   await page.goto(base + '#home');
   assert.equal(await page.title(), 'PratikYDS');
   assert.equal((await page.locator('.brand').textContent()).trim(), 'PratikYDS');
+  await page.locator('.credit').waitFor();
+  assert.match(await page.locator('.credit').textContent(), /Zafer Hoca Dil Akademisi/);
   await page.getByRole('button', { name: 'Çalışmaya başla' }).click();
   for (let i = 0; i < 3; i++) {
     await page.locator('.copt').first().waitFor();
     assert.equal(await page.locator('.copt').count(), 4);
     const en = (await page.locator('#front').textContent()).trim();
-    await page.locator('.copt', { hasText: trOf[en] }).first().click();
+    const k = await page.$$eval('.copt span', (els, t) => els.findIndex(e => e.textContent === t), trOf[en]);
+    assert.ok(k >= 0, `no option for ${en}`);
+    await page.locator('.copt').nth(k).click();
     assert.match(await page.locator('#exp').textContent(), /Doğru!/);
     await page.locator('.copt.right').waitFor();
     await page.getByRole('button', { name: 'Sonraki' }).click();
@@ -37,6 +42,14 @@ try {
   assert.match(await page.locator('#progress').textContent(), /3 \/ \d+/);
 
   await page.goto(base + '#quiz');
+  await page.getByRole('button', { name: 'Okuma' }).click();
+  let answered = 2;
+  for (let i = 0; i < 10 && !(await page.locator('p.meta').textContent()).startsWith('Okuma ·'); i++) {
+    await page.locator('.opt').first().click(); answered++;
+    await page.getByRole('button', { name: /Sonraki|Bitir/ }).click();
+  }
+  assert.ok((await page.locator('.passage').textContent()).length > 200, 'reading passage shown');
+  await page.getByRole('button', { name: 'Hepsi' }).click();
   for (let i = 0; i < 2; i++) {
     await page.locator('.opt').first().click();
     await page.locator('#exp').waitFor();
@@ -56,7 +69,7 @@ try {
 
   await page.reload();
   await page.goto(base + '#stats');
-  assert.match(await page.locator('#total-answers').textContent(), /^2$/);
+  assert.equal((await page.locator('#total-answers').textContent()).trim(), String(answered));
   await page.goto(base + '#home');
   assert.equal((await page.locator('#streak').textContent()).trim(), '1');
   for (const v of ['#home', '#cards', '#quiz', '#wrong', '#stats', '#add']) {

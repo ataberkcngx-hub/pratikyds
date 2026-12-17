@@ -55,3 +55,19 @@ test('cardChoices: fewer words than 4 still works', () => {
   assert.equal(c.options.length, 2);
   assert.equal(c.options[c.answer], 'bir');
 });
+
+import { shortMeaning } from '../src/quiz.js';
+test('shortMeaning drops parenthetical usage notes', () => {
+  assert.equal(shortMeaning('Oda (Chamber Of Commerce = Ticaret Odası Vb.)'), 'Oda');
+  assert.equal(shortMeaning('1) Tetik (Who Pulled The Trigger?) 2) Tetiklemek, Yol Açmak'), '1) Tetik 2) Tetiklemek, Yol Açmak');
+  assert.equal(shortMeaning('Bu Arada, Aklıma Gelmişken (=By The Way); Tesadüfen'), 'Bu Arada, Aklıma Gelmişken; Tesadüfen');
+  assert.equal(shortMeaning('Kumaş'), 'Kumaş');
+  assert.equal(shortMeaning('1) Çorap 2) Vurmak, Kırmak 3) Put A Sock In It = Susmak'), '1) Çorap 2) Vurmak, Kırmak');
+  assert.equal(shortMeaning('1) Saloon Car = Normal Araba 2) Salon 3) Gemi Salonu'), '2) Salon 3) Gemi Salonu');
+});
+
+test('pickQuestions accepts a list of types', () => {
+  const qs = [{ id: 'a', type: 'okuma' }, { id: 'b', type: 'cloze' }, { id: 'c', type: 'diyalog' }];
+  const got = pickQuestions(qs, [], 10, ['okuma', 'cloze']).map(q => q.id).sort();
+  assert.deepEqual(got, ['a', 'b']);
+});
