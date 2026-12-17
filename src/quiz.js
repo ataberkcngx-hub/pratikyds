@@ -56,3 +56,15 @@ export function accuracyByType(questions, answers) {
   }
   return out;
 }
+
+// Kelime kartı için Türkçe şıklar: doğru anlam + başka kelimelerden farklı anlamlar.
+export function cardChoices(word, words, rng = Math.random, n = 4) {
+  const pool = shuffle(words.filter(w => w.id !== word.id && w.tr && w.tr !== word.tr), rng);
+  const picks = [];
+  for (const w of pool) {
+    if (picks.length >= n - 1) break;
+    if (!picks.includes(w.tr)) picks.push(w.tr);
+  }
+  const options = shuffle([word.tr, ...picks], rng);
+  return { options, answer: options.indexOf(word.tr) };
+}

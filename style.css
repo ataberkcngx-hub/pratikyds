@@ -32,6 +32,7 @@ button:disabled{opacity:.5;cursor:default}
 .tr{font-size:20px;font-weight:600;text-align:center;margin:0 0 12px}
 .ex{font-style:italic;color:var(--muted);margin:8px 0}
 .syn{font-size:14px;margin:8px 0 0}
+.wide{width:100%}
 .grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .grades button{padding:10px 6px;font-size:15px}
 .g-again{border-color:var(--bad);color:var(--bad)}.g-hard{border-color:var(--hard);color:var(--hard)}.g-good{border-color:var(--good);color:var(--good)}

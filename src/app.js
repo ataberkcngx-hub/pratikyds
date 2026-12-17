@@ -1,7 +1,7 @@
-// YDS Çalışma — arayüz. Görünümler hash ile: #home #cards #quiz #wrong #stats #add
+// PratikYDS — arayüz. Görünümler hash ile: #home #cards #quiz #wrong #stats #add
 import { newCard, schedule, addDays } from './srs.js';
 import { localToday, buildQueue, updateStreak, newLimitFor } from './session.js';
-import { shuffleQuestion, pickQuestions, wrongIds, accuracyByType, LETTERS, mulberry32 } from './quiz.js';
+import { shuffleQuestion, pickQuestions, wrongIds, accuracyByType, LETTERS, mulberry32, cardChoices } from './quiz.js';
 import { createStore } from './store.js';
 
 const $view = document.getElementById('view');
@@ -84,12 +84,12 @@ function viewHome() {
 
 // ---------- Kartlar ----------
 function startCards(ids, label = 'Bugünkü kartlar') {
-  session = { ids: [...ids], i: 0, shown: false, label, done: 0 };
+  session = { ids: [...ids], i: 0, label, done: 0 };
   if (location.hash !== '#cards') location.hash = '#cards'; else render();
 }
 
 function viewCards() {
-  if (!session) session = { ids: todayQueue(), i: 0, shown: false, label: 'Bugünkü kartlar', done: 0 };
+  if (!session) session = { ids: todayQueue(), i: 0, label: 'Bugünkü kartlar', done: 0 };
   const byId = Object.fromEntries(allWords().map(w => [w.id, w]));
   session.ids = session.ids.filter(id => byId[id]);
   if (!session.ids.length) {
@@ -107,28 +107,34 @@ function viewCards() {
   }
   const w = byId[session.ids[session.i]];
   const total = session.ids.length;
+  if (!session.choice) session.choice = cardChoices(w, allWords());
+  const { options, answer } = session.choice;
+  const p = session.picked; // undefined: cevap yok, -1: Bilmiyorum
+  const done = p !== undefined;
   $view.innerHTML = `
     <p class="meta">${esc(session.label)} · <span id="progress">${session.i} / ${total}</span></p>
     <div class="bar"><i style="width:${(session.i / total) * 100}%"></i></div>
     <div class="card">
       <div id="front">${esc(w.en)}</div>
-      ${session.shown ? `
-        <p class="tr">${esc(w.tr)}</p>
+      ${options.map((o, k) => `<button class="opt copt ${!done ? '' : k === answer ? 'right' : k === p ? 'wrong' : ''}" data-k="${k}" ${done ? 'disabled' : ''}><b>${LETTERS[k]})</b><span>${esc(o)}</span></button>`).join('')}
+      ${done ? `
+        <div id="exp">${p === answer ? '<b>Doğru!</b>' : `<b>Doğrusu:</b> ${esc(w.tr)}`}
         ${w.ex ? `<p class="ex">${esc(w.ex)}</p>` : ''}
-        ${w.syn?.length ? `<p class="syn"><b>Eş anlamlı:</b> ${esc(w.syn.join(', '))}</p>` : ''}` : ''}
+        ${w.syn?.length ? `<p class="syn"><b>Eş anlamlı:</b> ${esc(w.syn.join(', '))}</p>` : ''}</div>` : ''}
     </div>
-    ${session.shown
-      ? `<div class="grades">
-          <button class="g-again" data-g="again">Bilmedim</button>
-          <button class="g-hard" data-g="hard">Zorlandım</button>
-          <button class="g-good" data-g="good">Bildim</button></div>`
-      : `<button class="primary" id="show">Göster</button>`}`;
-  document.getElementById('show')?.addEventListener('click', () => { session.shown = true; render(); });
-  $view.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => grade(w.id, b.dataset.g)));
+    ${done ? `<button class="primary" id="next">Sonraki</button>` : `<button id="dunno" class="g-again wide">Bilmiyorum</button>`}`;
+  $view.querySelectorAll('.copt').forEach(b => b.addEventListener('click', () => pickCard(w.id, Number(b.dataset.k))));
+  document.getElementById('dunno')?.addEventListener('click', () => pickCard(w.id, -1));
+  document.getElementById('next')?.addEventListener('click', () => {
+    session.i++; session.choice = null; session.picked = undefined; render();
+  });
 }
 
-function grade(id, g) {
-  $view.querySelectorAll('[data-g]').forEach(b => (b.disabled = true));
+// Şık seçilince kart hemen değerlendirilir: doğru = Bildim, yanlış/Bilmiyorum = Bilmedim.
+function pickCard(id, k) {
+  if (session.picked !== undefined) return;
+  session.picked = k;
+  const g = k === session.choice.answer ? 'good' : 'again';
   const t = localToday();
   const prev = S.cards[id];
   const isNew = !prev || prev.due == null;
@@ -137,7 +143,7 @@ function grade(id, g) {
   store.putCard(card);
   touchMeta(isNew);
   if (g === 'again') session.ids.push(id); // aynı oturumda tekrar gelsin
-  session.i++; session.done++; session.shown = false;
+  session.done++;
   render();
 }
 

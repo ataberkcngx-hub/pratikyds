@@ -14,6 +14,7 @@ const server = http.createServer(async (req, res) => {
   catch { res.writeHead(404); res.end(); }
 }).listen(0);
 const base = `http://localhost:${server.address().port}/index.html`;
+const trOf = Object.fromEntries(JSON.parse(await readFile(join(root, 'data/words.json'), 'utf8')).map(w => [w.en, w.tr]));
 const browser = await chromium.launch();
 const errors = [];
 try {
@@ -21,10 +22,17 @@ try {
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => m.type() === 'error' && errors.push(m.text()));
   await page.goto(base + '#home');
+  assert.equal(await page.title(), 'PratikYDS');
+  assert.equal((await page.locator('.brand').textContent()).trim(), 'PratikYDS');
   await page.getByRole('button', { name: 'Çalışmaya başla' }).click();
   for (let i = 0; i < 3; i++) {
-    await page.getByRole('button', { name: 'Göster' }).click();
-    await page.getByRole('button', { name: 'Bildim' }).click();
+    await page.locator('.copt').first().waitFor();
+    assert.equal(await page.locator('.copt').count(), 4);
+    const en = (await page.locator('#front').textContent()).trim();
+    await page.locator('.copt', { hasText: trOf[en] }).first().click();
+    assert.match(await page.locator('#exp').textContent(), /Doğru!/);
+    await page.locator('.copt.right').waitFor();
+    await page.getByRole('button', { name: 'Sonraki' }).click();
   }
   assert.match(await page.locator('#progress').textContent(), /3 \/ \d+/);
 
@@ -41,7 +49,9 @@ try {
   await page.getByRole('button', { name: 'Kaydet' }).click();
   await page.goto(base + '#cards');
   assert.equal((await page.locator('#front').textContent()).trim(), 'serendipity');
-  await page.getByRole('button', { name: 'Göster' }).click();
+  await page.getByRole('button', { name: 'Bilmiyorum' }).click();
+  await page.locator('.copt.right').waitFor();
+  assert.match(await page.locator('#exp').textContent(), /Doğrusu: şans eseri/);
   assert.ok(!(await page.locator('main').textContent()).includes('undefined'), 'undefined shown');
 
   await page.reload();

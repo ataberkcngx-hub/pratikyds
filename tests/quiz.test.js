@@ -37,3 +37,21 @@ test('accuracy counts every answer per type', () => {
   assert.deepEqual(accuracyByType(qs, a), { kelime: { right: 1, total: 2 }, 'gramer-zaman': { right: 1, total: 1 } });
 });
 test('LETTERS are A-E', () => assert.deepEqual(LETTERS, ['A', 'B', 'C', 'D', 'E']));
+
+import { cardChoices } from '../src/quiz.js';
+test('cardChoices: 4 distinct Turkish options including the right one', () => {
+  const ws = Array.from({ length: 10 }, (_, i) => ({ id: 'w' + i, en: 'e' + i, tr: 'anlam ' + i }));
+  ws.push({ id: 'dup', en: 'x', tr: 'anlam 1' }); // aynı anlam iki kez seçilmemeli
+  for (let s = 1; s < 30; s++) {
+    const c = cardChoices(ws[1], ws, mulberry32(s));
+    assert.equal(c.options.length, 4);
+    assert.equal(new Set(c.options).size, 4);
+    assert.equal(c.options[c.answer], 'anlam 1');
+  }
+});
+test('cardChoices: fewer words than 4 still works', () => {
+  const ws = [{ id: 'a', tr: 'bir' }, { id: 'b', tr: 'iki' }];
+  const c = cardChoices(ws[0], ws, mulberry32(1));
+  assert.equal(c.options.length, 2);
+  assert.equal(c.options[c.answer], 'bir');
+});
